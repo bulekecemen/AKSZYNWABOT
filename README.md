@@ -52,7 +52,7 @@ Bot ini berisi **46 plugin bawaan** (buatan sendiri, format ESM) dan **1.355 plu
 
    Bot akan menampilkan 8 karakter kode. Di ponsel, buka WhatsApp → **Perangkat tertaut** → **Tautkan dengan nomor telepon**, lalu masukkan kode tersebut.
 
-   Kode pairing berlaku sekitar 1 menit dan harus dimasukkan segera. Bot meminta kode baru otomatis bila kode lama kedaluwarsa. Jika muncul `408 Connection was lost`, bot menyambung ulang sendiri dan menampilkan kode baru. Pastikan nomor di `PAIRING_NUMBER` aktif di WhatsApp dan sama dengan nomor yang dipakai saat memasukkan kode.
+   Kode pairing berlaku sekitar 1 menit dan harus dimasukkan segera. Bot meminta kode baru otomatis bila kode lama kedaluwarsa. Jika muncul `408 Connection was lost`, bot menyambung ulang sendiri dan menampilkan kode baru. Jika muncul `515 Stream Errored (restart required)`, berarti pairing diterima dan bot sedang menyambung ulang; tunggu sampai muncul `Bot terhubung`. Pastikan nomor di `PAIRING_NUMBER` aktif di WhatsApp dan sama dengan nomor yang dipakai saat memasukkan kode. Jangan jalankan dua bot sekaligus dengan sesi yang sama, karena bisa memicu `conflict` / `Connection replaced`.
 
 Sesi tersimpan di folder `auth_info/`. Setelah berhasil tertaut, bot tersambung ulang sendiri saat dijalankan lagi. Jangan bagikan folder ini.
 

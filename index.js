@@ -59,9 +59,39 @@ function shutdown(signal) {
 process.on('SIGINT', () => shutdown('SIGINT'))
 process.on('SIGTERM', () => shutdown('SIGTERM'))
 
+let activeSock = null
 let reconnectTimer = null
+let pluginStore = null
 
-async function startSocket(store) {
+function cleanupSocket(sock) {
+  if (activeSock === sock) activeSock = null
+  try {
+    sock.ev.removeAllListeners()
+  } catch {}
+  try {
+    sock.end(undefined)
+  } catch {}
+  try {
+    sock.ws?.close?.()
+  } catch {}
+}
+
+function scheduleReconnect(delay = RECONNECT_DELAY) {
+  if (reconnectTimer) return
+  console.log(`Menyambung ulang dalam ${Math.round(delay / 1000)} detik...`)
+  reconnectTimer = setTimeout(async () => {
+    reconnectTimer = null
+    try {
+      await startSocket()
+    } catch (err) {
+      console.error('Gagal menyambung ulang:', err?.message || err)
+      scheduleReconnect(RECONNECT_DELAY)
+    }
+  }, delay)
+}
+
+async function startSocket() {
+  if (activeSock) return
   const { state, saveCreds } = await useMultiFileAuthState(config.authDir)
 
   // autoConnect: false membuat Baileys bisa menyambung ulang sendiri
@@ -71,10 +101,28 @@ async function startSocket(store) {
     autoConnect: false,
     logger: pino({ level: 'warn' }),
   })
+  activeSock = sock
   patchSocket(sock)
 
   let pairingRequestedAt = 0
   let closed = false
+
+  const handleClose = (statusCode, reason) => {
+    if (closed) return
+    closed = true
+    cleanupSocket(sock)
+    console.log('Koneksi tertutup:', statusCode, reason)
+    if (statusCode === DisconnectReason.loggedOut) {
+      console.log(`Sesi keluar. Hapus folder "${config.authDir}", lalu jalankan ulang bot untuk pairing lagi.`)
+      return
+    }
+    // 515 = pairing diterima / sesi perlu dimulai ulang.
+    if (statusCode === DisconnectReason.restartRequired || statusCode === DisconnectReason.connectionReplaced) {
+      scheduleReconnect(1500)
+    } else {
+      scheduleReconnect(RECONNECT_DELAY)
+    }
+  }
 
   sock.ev.on('creds.update', async () => {
     try {
@@ -113,27 +161,9 @@ async function startSocket(store) {
     }
 
     if (connection === 'close') {
-      if (closed) return
-      closed = true
       const statusCode = lastDisconnect?.error?.output?.statusCode
       const reason = lastDisconnect?.error?.message || 'tanpa keterangan'
-      console.log('Koneksi tertutup:', statusCode, reason)
-      if (statusCode === DisconnectReason.loggedOut) {
-        console.log(`Sesi keluar. Hapus folder "${config.authDir}", lalu jalankan ulang bot untuk pairing lagi.`)
-        return
-      }
-      if (statusCode === DisconnectReason.restartRequired || statusCode === DisconnectReason.connectionReplaced) {
-        console.log('Menyambung ulang...')
-      } else {
-        console.log(`Menyambung ulang dalam ${RECONNECT_DELAY / 1000} detik...`)
-      }
-      clearTimeout(reconnectTimer)
-      reconnectTimer = setTimeout(() => {
-        startSocket(store).catch((err) => {
-          console.error('Gagal menyambung ulang:', err?.message || err)
-          reconnectTimer = setTimeout(() => startSocket(store).catch(() => {}), RECONNECT_DELAY)
-        })
-      }, RECONNECT_DELAY)
+      handleClose(statusCode, reason)
     }
   })
 
@@ -141,7 +171,7 @@ async function startSocket(store) {
     if (type !== 'notify') return
     for (const msg of messages) {
       try {
-        await handleMessage(sock, msg, store, config)
+        await handleMessage(sock, msg, pluginStore, config)
       } catch (err) {
         // Error di listener async bisa mematikan proses Node.
         console.error('Gagal memproses pesan:', err?.message || err)
@@ -162,9 +192,8 @@ async function startSocket(store) {
   try {
     await sock.connect()
   } catch (err) {
-    console.error('Gagal terhubung:', err.message)
-    console.log('Jalankan ulang bot untuk scan QR atau meminta kode pairing baru.')
-    process.exit(1)
+    const statusCode = err?.output?.statusCode
+    handleClose(statusCode, err?.message || String(err))
   }
 }
 
@@ -176,13 +205,13 @@ async function main() {
   } catch (err) {
     console.error('Gagal menyiapkan database plugin pindahan:', err?.message || err)
   }
-  const store = await loadPlugins(fileURLToPath(new URL('./plugins', import.meta.url)), {
+  pluginStore = await loadPlugins(fileURLToPath(new URL('./plugins', import.meta.url)), {
     legacyDir: fileURLToPath(new URL('./vendor/plugins', import.meta.url)),
     stateFile: config.pluginStateFile,
   })
-  logBanner(store)
+  logBanner(pluginStore)
 
-  await startSocket(store)
+  await startSocket()
 }
 
 main().catch((err) => {
