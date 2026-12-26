@@ -4,7 +4,7 @@ import pino from 'pino'
 import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
 import { config } from './src/config.js'
-import { initDatabase, flushDatabase, getData } from './src/database.js'
+import { initDatabase, flushDatabase } from './src/database.js'
 import { loadPlugins, disabledPlugins } from './src/loader.js'
 import { handleMessage } from './src/handler.js'
 import { handleParticipantsUpdate } from './src/group-events.js'
@@ -14,6 +14,8 @@ const require = createRequire(import.meta.url)
 const runtimeDb = require('./vendor/src/lib/database.js')
 
 const startedAt = Date.now()
+const RECONNECT_DELAY = 3000
+const PAIRING_CODE_REFRESH = 45000
 
 function logBanner(store) {
   const own = [...store.categories.values()]
@@ -57,20 +59,9 @@ function shutdown(signal) {
 process.on('SIGINT', () => shutdown('SIGINT'))
 process.on('SIGTERM', () => shutdown('SIGTERM'))
 
-async function main() {
-  initDatabase(config.databaseFile)
-  // Database bawaan plugin pindahan (file JSON di database/main).
-  try {
-    await runtimeDb.initDatabase(process.env.LEGACY_DB_DIR || './database/main')
-  } catch (err) {
-    console.error('Gagal menyiapkan database plugin pindahan:', err?.message || err)
-  }
-  const store = await loadPlugins(fileURLToPath(new URL('./plugins', import.meta.url)), {
-    legacyDir: fileURLToPath(new URL('./vendor/plugins', import.meta.url)),
-    stateFile: config.pluginStateFile,
-  })
-  logBanner(store)
+let reconnectTimer = null
 
+async function startSocket(store) {
   const { state, saveCreds } = await useMultiFileAuthState(config.authDir)
 
   // autoConnect: false membuat Baileys bisa menyambung ulang sendiri
@@ -82,6 +73,9 @@ async function main() {
   })
   patchSocket(sock)
 
+  let pairingRequestedAt = 0
+  let closed = false
+
   sock.ev.on('creds.update', async () => {
     try {
       await saveCreds()
@@ -90,41 +84,56 @@ async function main() {
     }
   })
 
-  let pairingRequested = false
-
   sock.ev.on('connection.update', async ({ connection, lastDisconnect, qr }) => {
-    if (qr) {
-      if (config.pairingNumber && !state.creds.registered) {
-        if (!pairingRequested) {
-          pairingRequested = true
-          try {
-            const code = await sock.requestPairingCode(config.pairingNumber)
-            console.log(`\nKode pairing: ${code}`)
-            console.log('Buka WhatsApp > Perangkat tertaut > Tautkan dengan nomor telepon, lalu masukkan kode tersebut.\n')
-          } catch (err) {
-            pairingRequested = false
-            console.error('Gagal meminta kode pairing:', err.message)
-          }
+    if (qr && config.pairingNumber && !state.creds.registered) {
+      // Kode pairing hanya berlaku sekitar 1 menit. Minta kode baru
+      // saat QR berganti supaya kode di layar tidak kedaluwarsa.
+      if (Date.now() - pairingRequestedAt >= PAIRING_CODE_REFRESH) {
+        pairingRequestedAt = Date.now()
+        try {
+          const code = await sock.requestPairingCode(config.pairingNumber)
+          console.log(`\nKode pairing: ${code}`)
+          console.log('Buka WhatsApp > Perangkat tertaut > Tautkan dengan nomor telepon, lalu masukkan kode tersebut.')
+          console.log('Kode berlaku sekitar 1 menit. Masukkan segera, tanpa tanda hubung.\n')
+        } catch (err) {
+          pairingRequestedAt = 0
+          console.error('Gagal meminta kode pairing:', err.message)
         }
-      } else if (!config.pairingNumber) {
-        console.log('\nScan QR ini lewat WhatsApp > Perangkat tertaut > Tautkan perangkat:\n')
-        qrcode.generate(qr, { small: true })
       }
+    } else if (qr && !config.pairingNumber) {
+      console.log('\nScan QR ini lewat WhatsApp > Perangkat tertaut > Tautkan perangkat:\n')
+      qrcode.generate(qr, { small: true })
     }
 
     if (connection === 'open') {
+      closed = false
       const name = sock.user?.name || sock.user?.id || 'bot'
       console.log(`✅ Bot terhubung sebagai ${name}`)
       console.log(`⏱  Siap dalam ${Date.now() - startedAt} ms`)
     }
 
     if (connection === 'close') {
+      if (closed) return
+      closed = true
       const statusCode = lastDisconnect?.error?.output?.statusCode
       const reason = lastDisconnect?.error?.message || 'tanpa keterangan'
       console.log('Koneksi tertutup:', statusCode, reason)
       if (statusCode === DisconnectReason.loggedOut) {
         console.log(`Sesi keluar. Hapus folder "${config.authDir}", lalu jalankan ulang bot untuk pairing lagi.`)
+        return
       }
+      if (statusCode === DisconnectReason.restartRequired || statusCode === DisconnectReason.connectionReplaced) {
+        console.log('Menyambung ulang...')
+      } else {
+        console.log(`Menyambung ulang dalam ${RECONNECT_DELAY / 1000} detik...`)
+      }
+      clearTimeout(reconnectTimer)
+      reconnectTimer = setTimeout(() => {
+        startSocket(store).catch((err) => {
+          console.error('Gagal menyambung ulang:', err?.message || err)
+          reconnectTimer = setTimeout(() => startSocket(store).catch(() => {}), RECONNECT_DELAY)
+        })
+      }, RECONNECT_DELAY)
     }
   })
 
@@ -157,6 +166,23 @@ async function main() {
     console.log('Jalankan ulang bot untuk scan QR atau meminta kode pairing baru.')
     process.exit(1)
   }
+}
+
+async function main() {
+  initDatabase(config.databaseFile)
+  // Database bawaan plugin pindahan (file JSON di database/main).
+  try {
+    await runtimeDb.initDatabase(process.env.LEGACY_DB_DIR || './database/main')
+  } catch (err) {
+    console.error('Gagal menyiapkan database plugin pindahan:', err?.message || err)
+  }
+  const store = await loadPlugins(fileURLToPath(new URL('./plugins', import.meta.url)), {
+    legacyDir: fileURLToPath(new URL('./vendor/plugins', import.meta.url)),
+    stateFile: config.pluginStateFile,
+  })
+  logBanner(store)
+
+  await startSocket(store)
 }
 
 main().catch((err) => {

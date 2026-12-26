@@ -52,6 +52,8 @@ Bot ini berisi **46 plugin bawaan** (buatan sendiri, format ESM) dan **1.355 plu
 
    Bot akan menampilkan 8 karakter kode. Di ponsel, buka WhatsApp → **Perangkat tertaut** → **Tautkan dengan nomor telepon**, lalu masukkan kode tersebut.
 
+   Kode pairing berlaku sekitar 1 menit dan harus dimasukkan segera. Bot meminta kode baru otomatis bila kode lama kedaluwarsa. Jika muncul `408 Connection was lost`, bot menyambung ulang sendiri dan menampilkan kode baru. Pastikan nomor di `PAIRING_NUMBER` aktif di WhatsApp dan sama dengan nomor yang dipakai saat memasukkan kode.
+
 Sesi tersimpan di folder `auth_info/`. Setelah berhasil tertaut, bot tersambung ulang sendiri saat dijalankan lagi. Jangan bagikan folder ini.
 
 Jika nomor keluar dari perangkat tertaut, hapus folder `auth_info/` lalu jalankan bot lagi untuk pairing ulang.
@@ -103,7 +105,7 @@ Bot bisa dijalankan di HP Android lewat Termux.
 
    Jalankan bot di dalam tmux. Keluar dengan `Ctrl+B` lalu `D`, kembali dengan `tmux attach -t bot`.
 
-> Beberapa paket gambar/kanvas (`sharp`, `skia-canvas`) sering gagal dipasang di Android. Jika `npm install` gagal di bagian itu, jalankan `npm install --legacy-peer-deps --ignore-scripts`. Bot inti dan perintah teks tetap jalan, tetapi plugin sticker/canvas dan beberapa downloader bisa gagal. Matikan juga optimasi baterai untuk Termux agar proses tidak dibunuh sistem.
+> Beberapa paket gambar/kanvas (`sharp`, `skia-canvas`) sering gagal dipasang di Android. Jika `npm install` gagal di bagian itu, jalankan `npm install --legacy-peer-deps --ignore-scripts`. Bot inti dan perintah teks tetap jalan, tetapi plugin sticker/canvas dan beberapa downloader bisa gagal. Pesan `[IMGTOPDF] sharp tidak ditemukan` saat start hanya peringatan dari plugin `imgtopdf`; bot tetap jalan. Matikan optimasi baterai untuk Termux agar proses tidak dibunuh sistem.
 
 ## Konfigurasi
 
