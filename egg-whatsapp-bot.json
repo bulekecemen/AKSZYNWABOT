@@ -1,0 +1,254 @@
+{
+    "_comment": "Egg untuk bot WhatsApp Itsu Lite (Baileys). Impor lewat Admin Panel > Nests > Import Egg.",
+    "meta": {
+        "version": "PTDL_v2",
+        "update_url": null
+    },
+    "exported_at": "2026-12-25T00:00:00+00:00",
+    "name": "WhatsApp Bot (Baileys)",
+    "author": "itsu-lite@example.com",
+    "description": "Bot WhatsApp berbasis @whiskeysockets/baileys dengan 1.401 perintah plugin (46 bawaan + 1.355 pindahan). Plugin bisa dimatikan/diaktifkan tanpa hapus file lewat perintah owner .plugin on/off.\r\n\r\nFitur: manajemen grup, RPG, game, AI, canvas, downloader, sticker, tools, dan lainnya.\r\n\r\nInstalasi menjalankan npm install (butuh internet, sekitar 800 MB). File bot diambil dari GIT_ADDRESS atau diupload lewat File Manager.\r\n\r\nSetelah server jalan, scan QR di console atau isi PAIRING_NUMBER untuk kode pairing. Sesi tersimpan di folder AUTH_DIR.",
+    "features": null,
+    "docker_images": {
+        "Node.js 22": "ghcr.io/ptero-eggs/yolks:nodejs_22",
+        "Node.js 20": "ghcr.io/ptero-eggs/yolks:nodejs_20",
+        "Node.js 20 (pterodactyl)": "ghcr.io/pterodactyl/yolks:nodejs_20"
+    },
+    "file_denylist": [],
+    "startup": "if [[ -d .git ]] && [[ {{AUTO_UPDATE}} == \"1\" ]]; then git pull; fi; if [ ! -d /home/container/node_modules ]; then /usr/local/bin/npm install --legacy-peer-deps --no-audit --no-fund; fi; /usr/local/bin/node /home/container/{{MAIN_FILE}}",
+    "config": {
+        "files": "{}",
+        "startup": "{\r\n    \"done\": [\r\n        \"Menghubungkan ke WhatsApp\"\r\n    ]\r\n}",
+        "logs": "{}",
+        "stop": "^C"
+    },
+    "scripts": {
+        "installation": {
+            "script": "#!/bin/bash\nset -e\n\nexport DEBIAN_FRONTEND=noninteractive\necho \"Memasang alat yang dibutuhkan (git, ffmpeg, alat build)...\"\napt-get update -y\napt-get install -y --no-install-recommends git curl ca-certificates ffmpeg python3 make g++\n\nmkdir -p /mnt/server\ncd /mnt/server\n\nif [ -z \"$(ls -A .)\" ]; then\n  if [ -n \"${GIT_ADDRESS}\" ]; then\n    if [ -z \"${BRANCH}\" ]; then\n      echo \"Mengambil kode dari ${GIT_ADDRESS}...\"\n      git clone \"${GIT_ADDRESS}\" .\n    else\n      echo \"Mengambil kode dari ${GIT_ADDRESS} (branch ${BRANCH})...\"\n      git clone --single-branch --branch \"${BRANCH}\" \"${GIT_ADDRESS}\" .\n    fi\n  else\n    echo \"Folder server kosong dan GIT_ADDRESS belum diisi.\"\n    echo \"Upload file bot lewat File Manager, lalu jalankan ulang instalasi.\"\n  fi\nfi\n\nif [ -f /mnt/server/package.json ]; then\n  echo \"Memasang dependensi Node.js (bisa 1-5 menit)...\"\n  npm install --legacy-peer-deps --no-audit --no-fund\nelse\n  echo \"package.json tidak ditemukan. Lewati npm install.\"\nfi\n\nmkdir -p /mnt/server/database /mnt/server/auth_info\necho \"Instalasi selesai.\"\nexit 0\n",
+            "container": "node:22-bookworm-slim",
+            "entrypoint": "bash"
+        }
+    },
+    "variables": [
+        {
+            "name": "Alamat Repo Git",
+            "description": "URL repo git untuk mengambil file bot. Kosongkan jika ingin upload manual lewat File Manager.",
+            "env_variable": "GIT_ADDRESS",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "Branch Git",
+            "description": "Branch yang diambil dari repo. Kosong = branch utama.",
+            "env_variable": "BRANCH",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "Auto Update",
+            "description": "Tarik update git setiap kali server start.\r\n1 = ya, 0 = tidak",
+            "env_variable": "AUTO_UPDATE",
+            "default_value": "0",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|boolean",
+            "field_type": "text"
+        },
+        {
+            "name": "File Utama",
+            "description": "File yang dijalankan Node.js.",
+            "env_variable": "MAIN_FILE",
+            "default_value": "index.js",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:32",
+            "field_type": "text"
+        },
+        {
+            "name": "Nama Bot",
+            "description": "Nama bot di menu dan info.",
+            "env_variable": "BOT_NAME",
+            "default_value": "Itsu Lite",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:40",
+            "field_type": "text"
+        },
+        {
+            "name": "Prefix",
+            "description": "Awalan perintah (contoh: . atau !).",
+            "env_variable": "PREFIX",
+            "default_value": ".",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:2",
+            "field_type": "text"
+        },
+        {
+            "name": "Nomor Owner",
+            "description": "Nomor owner bot, pisahkan dengan koma. Contoh: 6281234567890",
+            "env_variable": "OWNER_NUMBER",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "Nomor Pairing",
+            "description": "Nomor WhatsApp bot untuk kode pairing. Kosong = pakai QR code.\r\nContoh: 6281234567890",
+            "env_variable": "PAIRING_NUMBER",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "Zona Waktu",
+            "description": "Zona waktu untuk jam, kalender, dan daily.",
+            "env_variable": "TIMEZONE",
+            "default_value": "Asia/Jakarta",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:64",
+            "field_type": "text"
+        },
+        {
+            "name": "Folder Sesi",
+            "description": "Folder penyimpanan sesi WhatsApp. Jangan dibagikan.",
+            "env_variable": "AUTH_DIR",
+            "default_value": "auth_info",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:64",
+            "field_type": "text"
+        },
+        {
+            "name": "Database Bawaan",
+            "description": "Lokasi database JSON plugin bawaan.",
+            "env_variable": "DATABASE_FILE",
+            "default_value": "database/db.json",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:128",
+            "field_type": "text"
+        },
+        {
+            "name": "Database Plugin Pindahan",
+            "description": "Folder database plugin pindahan.",
+            "env_variable": "LEGACY_DB_DIR",
+            "default_value": "database/main",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:128",
+            "field_type": "text"
+        },
+        {
+            "name": "File Status Plugin",
+            "description": "Lokasi file JSON daftar plugin yang dinonaktifkan.\r\nBisa juga diubah lewat perintah .plugin on/off dari WhatsApp owner.",
+            "env_variable": "PLUGIN_STATE_FILE",
+            "default_value": "database/plugins.json",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:128",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key VamxAPI",
+            "description": "Key untuk 443 plugin pindahan (AI, canvas, downloader, tools, search). Daftar di vamxapi.my.id.",
+            "env_variable": "VAMX_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key Gemini",
+            "description": "Key Google AI Studio untuk fitur Gemini.",
+            "env_variable": "GEMINI_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key Google",
+            "description": "Key Google API (YouTube, translator, dll).",
+            "env_variable": "GOOGLE_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key Groq",
+            "description": "Key Groq API untuk fitur AI.",
+            "env_variable": "GROQ_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key Lolhuman",
+            "description": "Key API Lolhuman untuk sebagian fitur.",
+            "env_variable": "LOLHUMAN_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key Neoxr",
+            "description": "Key API Neoxr untuk sebagian fitur.",
+            "env_variable": "NEOXR_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key Betabotz",
+            "description": "Key API Betabotz untuk sebagian fitur.",
+            "env_variable": "BETABOTZ_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key FishAudio",
+            "description": "Key fish.audio untuk fitur suara AI.",
+            "env_variable": "FISHAUDIO_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "API Key YouTube",
+            "description": "Key YouTube Data API untuk fitur pencarian/notify YouTube.",
+            "env_variable": "YOUTUBE_API_KEY",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string",
+            "field_type": "text"
+        }
+    ]
+}
