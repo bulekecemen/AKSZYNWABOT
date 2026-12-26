@@ -417,6 +417,9 @@ const config = {
 }
 
 
+// Supaya vendor/config.js (plugin pindahan) ikut membaca nilai dari file ini.
+globalThis.__BOT_CONFIG__ = config
+
 // ╭┈┈⬡ HELPER FUNCTIONS ✨
 // Jangan diubah-ubah ya, nanti いつき～なかの✨ ngambek loh~
 // ╰┈┈⬡
