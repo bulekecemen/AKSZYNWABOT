@@ -112,7 +112,7 @@ async function enforceAntilink(sock, msg, data) {
 export async function handleMessage(sock, msg, store, config) {
   const key = msg.key
   const jid = key?.remoteJid
-  if (!jid || key.fromMe) return
+  if (!jid) return
   if (jid === 'status@broadcast' || jid.endsWith('@broadcast') || jid.endsWith('@newsletter')) return
 
   const content = getContent(msg)
@@ -123,18 +123,27 @@ export async function handleMessage(sock, msg, store, config) {
   const text = extractText(content).trim()
   const ctxInfo = getContextInfo(content)
   const isGroup = isGroupJid(jid)
+  const prefix = config.prefix || ''
+  const fromMe = Boolean(key.fromMe)
+  const selfIds = uniqueBares(botIds(sock))
 
-  const senderRaw = isGroup
-    ? key.participant || key.participantAlt || ''
-    : key.remoteJidAlt || jid
+  // Pesan dari nomor bot sendiri hanya diproses jika itu perintah owner
+  // (misalnya chat ke diri sendiri). Balasan bot tidak diawali prefix, jadi aman.
+  if (fromMe) {
+    const ownerSelf = selfIds.some((id) => config.ownerNumbers.includes(id))
+    if (!ownerSelf || !prefix || !text.startsWith(prefix)) return
+  }
+
+  const senderRaw = fromMe
+    ? selfIds[0] || ''
+    : isGroup
+      ? key.participant || key.participantAlt || ''
+      : key.remoteJidAlt || jid
   if (!senderRaw) return
 
-  const senderCandidates = uniqueBares([
-    key.participant,
-    key.participantAlt,
-    jid,
-    key.remoteJidAlt,
-  ])
+  const senderCandidates = fromMe
+    ? selfIds
+    : uniqueBares([key.participant, key.participantAlt, jid, key.remoteJidAlt])
   if (!senderCandidates.length) return
 
   const isOwner =
@@ -218,7 +227,6 @@ export async function handleMessage(sock, msg, store, config) {
 
   if (!text) return
 
-  const prefix = config.prefix || ''
   const isCommand = Boolean(prefix) && text.startsWith(prefix)
 
   if (!isCommand) {
