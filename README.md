@@ -140,7 +140,8 @@ Nilai di `config.js` juga dipakai plugin pindahan (`vendor/config.js` membaca ni
 | Variable | Default | Fungsi |
 | --- | --- | --- |
 | `BOT_NAME` | `Itsu Lite` | Nama bot di menu dan info |
-| `PREFIX` | `.` | Awalan perintah |
+| `PREFIX` | `.` | Awalan perintah (di Termux env `PREFIX` milik sistem diabaikan; pakai `BOT_PREFIX` bila perlu) |
+| `BOT_PREFIX` | kosong | Awalan perintah, menang atas `PREFIX` |
 | `OWNER_NUMBER` | kosong | Nomor owner, pisahkan dengan koma untuk lebih dari satu |
 | `AUTH_DIR` | `auth_info` | Folder penyimpanan sesi |
 | `PAIRING_NUMBER` | kosong | Nomor bot untuk mode pairing code |

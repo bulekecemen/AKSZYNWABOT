@@ -1,4 +1,9 @@
 // ╭┈┈⬡ baca dulu ya~ semua pengaturan いつき～なかの✨ ada di bawah ini, jangan buru-buru~ ✨
+
+// Termux memakai env PREFIX untuk path sistem (/data/data/.../usr). Nilai path diabaikan.
+const envPrefix = String(process.env.BOT_PREFIX || process.env.PREFIX || '').trim()
+const safeEnvPrefix = envPrefix && !envPrefix.startsWith('/') ? envPrefix : ''
+
 const config = {
 
     info: {
@@ -166,7 +171,7 @@ const config = {
     mode: 'public',
 
     command: {
-        prefix: process.env.PREFIX || '.'
+        prefix: safeEnvPrefix || '.'
     },
 
     

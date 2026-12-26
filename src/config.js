@@ -18,6 +18,10 @@ const pairingNumberSource = process.env.PAIRING_NUMBER || rootConfig.session?.pa
 const pairingNumber = usePairing ? digits(pairingNumberSource) : ''
 const pairingCode = String(process.env.PAIRING_CODE || rootConfig.session?.pairingCode || '').trim()
 
+// Termux memakai env PREFIX untuk path sistem (/data/data/.../usr). Nilai path diabaikan.
+const envPrefix = String(process.env.BOT_PREFIX || process.env.PREFIX || '').trim()
+const safeEnvPrefix = envPrefix && !envPrefix.startsWith('/') ? envPrefix : ''
+
 // Teruskan nilai dari config.js ke plugin pindahan yang membaca environment.
 if (!process.env.OWNER_NUMBER && ownerFromConfig.length) {
   process.env.OWNER_NUMBER = ownerFromConfig.join(',')
@@ -34,7 +38,7 @@ if (!process.env.PAIRING_CODE && pairingCode) {
 
 export const config = {
   botName: process.env.BOT_NAME || rootConfig.bot?.name || 'Itsu Lite',
-  prefix: process.env.PREFIX || rootConfig.command?.prefix || '.',
+  prefix: safeEnvPrefix || rootConfig.command?.prefix || '.',
   ownerNumbers: cleanList(process.env.OWNER_NUMBER || ownerFromConfig),
   authDir: process.env.AUTH_DIR || rootConfig.authDir || 'auth_info',
   pairingNumber,

@@ -99,7 +99,8 @@ async function startSocket() {
   const sock = makeWASocket({
     auth: state,
     autoConnect: false,
-    logger: pino({ level: 'warn' }),
+    // level 'error' menyembunyikan peringatan app-state sync yang berulang dan tidak fatal.
+    logger: pino({ level: 'error' }),
   })
   activeSock = sock
   patchSocket(sock)
