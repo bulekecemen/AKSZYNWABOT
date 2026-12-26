@@ -7,15 +7,14 @@
     "exported_at": "2026-12-25T00:00:00+00:00",
     "name": "WhatsApp Bot (Baileys)",
     "author": "itsu-lite@example.com",
-    "description": "Bot WhatsApp berbasis @whiskeysockets/baileys dengan 1.401 perintah plugin (46 bawaan + 1.355 pindahan). Plugin bisa dimatikan/diaktifkan tanpa hapus file lewat perintah owner .plugin on/off.\r\n\r\nFitur: manajemen grup, RPG, game, AI, canvas, downloader, sticker, tools, dan lainnya.\r\n\r\nInstalasi menjalankan npm install (butuh internet, sekitar 800 MB). File bot diambil dari GIT_ADDRESS atau diupload lewat File Manager.\r\n\r\nSetelah server jalan, scan QR di console atau isi PAIRING_NUMBER untuk kode pairing. Sesi tersimpan di folder AUTH_DIR.",
+    "description": "Bot WhatsApp berbasis @whiskeysockets/baileys dengan 1.401 perintah plugin (46 bawaan + 1.355 pindahan). Plugin bisa dimatikan/diaktifkan tanpa hapus file lewat perintah owner .plugin on/off.\n\nFitur: manajemen grup, RPG, game, AI, canvas, downloader, sticker, tools, dan lainnya.\n\nInstalasi mengambil kode dari GIT_ADDRESS (sudah diisi repo bot) atau memakai file yang diupload lewat File Manager, lalu menjalankan npm install (butuh internet, sekitar 800 MB).\n\nSetelah server jalan, scan QR di console atau isi PAIRING_NUMBER untuk kode pairing. Jika PAIRING_NUMBER kosong, nilai dari config.js yang dipakai. Sesi tersimpan di folder AUTH_DIR.",
     "features": null,
     "docker_images": {
         "Node.js 22": "ghcr.io/ptero-eggs/yolks:nodejs_22",
-        "Node.js 20": "ghcr.io/ptero-eggs/yolks:nodejs_20",
-        "Node.js 20 (pterodactyl)": "ghcr.io/pterodactyl/yolks:nodejs_20"
+        "Node.js 24": "ghcr.io/ptero-eggs/yolks:nodejs_24"
     },
     "file_denylist": [],
-    "startup": "if [[ -d .git ]] && [[ {{AUTO_UPDATE}} == \"1\" ]]; then git pull; fi; if [ ! -d /home/container/node_modules ]; then /usr/local/bin/npm install --legacy-peer-deps --no-audit --no-fund; fi; /usr/local/bin/node /home/container/{{MAIN_FILE}}",
+    "startup": "if [[ -d .git ]] && [[ {{AUTO_UPDATE}} == \"1\" ]]; then git pull || echo \"Gagal menarik update git, lanjut pakai file yang ada.\"; fi; if [ ! -d /home/container/node_modules ]; then echo \"node_modules belum ada, memasang dependensi...\"; /usr/local/bin/npm install --legacy-peer-deps --no-audit --no-fund; fi; exec /usr/local/bin/node /home/container/{{MAIN_FILE}}",
     "config": {
         "files": "{}",
         "startup": "{\r\n    \"done\": [\r\n        \"Menghubungkan ke WhatsApp\"\r\n    ]\r\n}",
@@ -24,7 +23,7 @@
     },
     "scripts": {
         "installation": {
-            "script": "#!/bin/bash\nset -e\n\nexport DEBIAN_FRONTEND=noninteractive\necho \"Memasang alat yang dibutuhkan (git, ffmpeg, alat build)...\"\napt-get update -y\napt-get install -y --no-install-recommends git curl ca-certificates ffmpeg python3 make g++\n\nmkdir -p /mnt/server\ncd /mnt/server\n\nif [ -z \"$(ls -A .)\" ]; then\n  if [ -n \"${GIT_ADDRESS}\" ]; then\n    if [ -z \"${BRANCH}\" ]; then\n      echo \"Mengambil kode dari ${GIT_ADDRESS}...\"\n      git clone \"${GIT_ADDRESS}\" .\n    else\n      echo \"Mengambil kode dari ${GIT_ADDRESS} (branch ${BRANCH})...\"\n      git clone --single-branch --branch \"${BRANCH}\" \"${GIT_ADDRESS}\" .\n    fi\n  else\n    echo \"Folder server kosong dan GIT_ADDRESS belum diisi.\"\n    echo \"Upload file bot lewat File Manager, lalu jalankan ulang instalasi.\"\n  fi\nfi\n\nif [ -f /mnt/server/package.json ]; then\n  echo \"Memasang dependensi Node.js (bisa 1-5 menit)...\"\n  npm install --legacy-peer-deps --no-audit --no-fund\nelse\n  echo \"package.json tidak ditemukan. Lewati npm install.\"\nfi\n\nmkdir -p /mnt/server/database /mnt/server/auth_info\necho \"Instalasi selesai.\"\nexit 0\n",
+            "script": "#!/bin/bash\nset -e\n\nexport DEBIAN_FRONTEND=noninteractive\necho \"Memasang alat yang dibutuhkan (git, ffmpeg, alat build)...\"\napt-get update -y\napt-get install -y --no-install-recommends git curl ca-certificates ffmpeg python3 make g++\n\nmkdir -p /mnt/server\ncd /mnt/server\n\nif [ -z \"$(ls -A .)\" ]; then\n  if [ -n \"${GIT_ADDRESS}\" ]; then\n    if [ -z \"${BRANCH}\" ]; then\n      echo \"Mengambil kode dari ${GIT_ADDRESS}...\"\n      git clone \"${GIT_ADDRESS}\" . || echo \"Gagal clone repo. Pastikan repo publik, atau upload file bot lewat File Manager lalu jalankan Reinstall Server.\"\n    else\n      echo \"Mengambil kode dari ${GIT_ADDRESS} (branch ${BRANCH})...\"\n      git clone --single-branch --branch \"${BRANCH}\" \"${GIT_ADDRESS}\" . || echo \"Gagal clone repo. Pastikan repo publik dan branch benar, atau upload file bot lewat File Manager lalu jalankan Reinstall Server.\"\n    fi\n  else\n    echo \"Folder server kosong dan GIT_ADDRESS belum diisi.\"\n    echo \"Upload file bot lewat File Manager, lalu jalankan Reinstall Server.\"\n  fi\nfi\n\nif [ -f /mnt/server/package.json ]; then\n  echo \"Memasang dependensi Node.js (bisa 1-5 menit)...\"\n  if /usr/local/bin/npm install --legacy-peer-deps --no-audit --no-fund; then\n    echo \"Dependensi selesai dipasang.\"\n  else\n    echo \"npm install gagal. Baca pesan error di atas, lalu jalankan Reinstall Server lagi.\"\n  fi\nelse\n  echo \"package.json tidak ditemukan. Lewati npm install.\"\n  echo \"Upload file bot lewat File Manager, lalu jalankan Reinstall Server.\"\nfi\n\nmkdir -p /mnt/server/database /mnt/server/auth_info\necho \"Instalasi selesai.\"\nexit 0\n",
             "container": "node:22-bookworm-slim",
             "entrypoint": "bash"
         }
@@ -32,9 +31,9 @@
     "variables": [
         {
             "name": "Alamat Repo Git",
-            "description": "URL repo git untuk mengambil file bot. Kosongkan jika ingin upload manual lewat File Manager.",
+            "description": "URL repo git untuk mengambil file bot. Sudah diisi repo bot ini. Untuk repo privat, upload file lewat File Manager lalu jalankan Reinstall Server.",
             "env_variable": "GIT_ADDRESS",
-            "default_value": "",
+            "default_value": "https://github.com/bulekecemen/AKSZYNWABOT.git",
             "user_viewable": true,
             "user_editable": true,
             "rules": "nullable|string",
@@ -44,7 +43,7 @@
             "name": "Branch Git",
             "description": "Branch yang diambil dari repo. Kosong = branch utama.",
             "env_variable": "BRANCH",
-            "default_value": "",
+            "default_value": "main",
             "user_viewable": true,
             "user_editable": true,
             "rules": "nullable|string",
@@ -92,7 +91,7 @@
         },
         {
             "name": "Nomor Owner",
-            "description": "Nomor owner bot, pisahkan dengan koma. Contoh: 6281234567890",
+            "description": "Nomor owner bot, pisahkan dengan koma. Kosong = pakai nilai di config.js.\nContoh: 6281234567890",
             "env_variable": "OWNER_NUMBER",
             "default_value": "",
             "user_viewable": true,
@@ -101,13 +100,33 @@
             "field_type": "text"
         },
         {
+            "name": "Nama Owner",
+            "description": "Nama owner untuk menu dan plugin pindahan. Kosong = pakai nilai di config.js.",
+            "env_variable": "OWNER_NAME",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string|max:40",
+            "field_type": "text"
+        },
+        {
             "name": "Nomor Pairing",
-            "description": "Nomor WhatsApp bot untuk kode pairing. Kosong = pakai QR code.\r\nContoh: 6281234567890",
+            "description": "Nomor WhatsApp bot untuk kode pairing. Kosong = pakai nilai di config.js.\nContoh: 6281234567890",
             "env_variable": "PAIRING_NUMBER",
             "default_value": "",
             "user_viewable": true,
             "user_editable": true,
             "rules": "nullable|string",
+            "field_type": "text"
+        },
+        {
+            "name": "Kode Pairing",
+            "description": "Kode pairing custom, wajib 8 huruf/angka. Kosong = pakai nilai di config.js atau kode acak dari WhatsApp.",
+            "env_variable": "PAIRING_CODE",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "nullable|string|max:8",
             "field_type": "text"
         },
         {

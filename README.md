@@ -322,20 +322,27 @@ Jalankan `npm run review` untuk melihat laporan lengkap: jumlah termuat, yang di
 File egg ada di [`egg-whatsapp-bot.json`](egg-whatsapp-bot.json).
 
 1. Buka **Admin Panel → Nests → Import Egg**, pilih `egg-whatsapp-bot.json`.
-2. Buat server baru dengan nest/egg tersebut. Pilih image **Node.js 22** (disarankan) atau **Node.js 20**.
-3. Isi variabel berikut di halaman Startup server:
-   - `GIT_ADDRESS` (opsional) — URL repo git bot. Kosongkan jika file diupload manual lewat File Manager.
-   - `OWNER_NUMBER`, `PAIRING_NUMBER` (opsional), `PREFIX`, `BOT_NAME`.
+2. Buat server baru dengan nest/egg tersebut. Pilih image **Node.js 22** (disarankan) atau **Node.js 24**.
+3. Isi variabel di halaman Startup server (semua opsional, sudah ada nilai di `config.js`):
+   - `GIT_ADDRESS` — sudah terisi `https://github.com/bulekecemen/AKSZYNWABOT.git`.
+   - `BRANCH` — sudah terisi `main`.
+   - `OWNER_NUMBER`, `OWNER_NAME`, `PAIRING_NUMBER`, `PAIRING_CODE`, `PREFIX`, `BOT_NAME`.
    - `VAMX_API_KEY` dan API key lain bila perlu.
-4. Jalankan **Reinstall Server**. Installer akan memasang `git`, `ffmpeg`, alat build, lalu menjalankan `npm install --legacy-peer-deps`.
-5. Start server. Console menampilkan QR atau kode pairing. Status server menjadi **Running** saat muncul `Menghubungkan ke WhatsApp`.
+4. Jalankan **Reinstall Server**. Installer memasang `git`, `ffmpeg`, alat build, mengambil kode bot, lalu menjalankan `npm install --legacy-peer-deps`. Proses ini bisa 1–5 menit.
+5. Start server. Console menampilkan kode pairing atau QR. Kalau muncul `Menghubungkan ke WhatsApp...`, server sudah berjalan.
+6. Buka kode pairing di console, lalu di HP: WhatsApp → **Perangkat tertaut** → **Tautkan dengan nomor telepon**. Tunggu sampai muncul `✅ Bot terhubung`. Jika muncul `515 Stream Errored (restart required)`, tunggu saja; bot menyambung ulang sendiri.
+
+Kalau repo bot privat, clone otomatis akan gagal. Upload file bot lewat **File Manager** (bisa berupa zip lalu extract), lalu jalankan **Reinstall Server** lagi.
 
 Catatan egg:
 
-- Installer butuh internet dan waktu beberapa menit (unduhan dependensi sekitar 800 MB). Pastikan disk server cukup (minimal 2 GB).
-- RAM disarankan minimal 512 MB, lebih baik 1 GB.
-- Hentikan server dengan tombol Stop (mengirim `^C`); bot menyimpan database sebelum keluar.
-- Variabel `AUTO_UPDATE=1` menarik update git saat start bila folder server adalah repo git.
+- Installer butuh internet dan disk minimal 2 GB (dependensi sekitar 800 MB).
+- RAM minimal 1 GB, lebih aman 2 GB karena 1.400 plugin dimuat saat start.
+- Semua data ada di `/home/container`: sesi di `auth_info/`, database di `database/`. Jangan hapus folder itu saat bot sudah tertaut.
+- Kalau muncul `conflict` / `device_removed` / sesi rusak: Stop server, hapus folder `auth_info` lewat File Manager, lalu Start lagi untuk pairing ulang.
+- Hentikan server dengan tombol **Stop**; bot menerima `SIGINT`, menyimpan database, lalu keluar.
+- `AUTO_UPDATE=1` menarik update git saat start bila folder server adalah repo git.
+- `config.js` bisa diedit langsung lewat File Manager. Variabel di halaman Startup menang atas isi `config.js`.
 
 ## Menambah plugin
 
