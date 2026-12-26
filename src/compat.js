@@ -40,6 +40,30 @@ const MEDIA_KINDS = {
 
 const DEFAULT_AVATAR = 'https://i.ibb.co/6JbCkq0/avatar-placeholder.png'
 
+// Simpan ID pesan yang dikirim bot sendiri, supaya pantulan pesan bot
+// (fromMe) tidak diproses ulang sebagai perintah dan tidak membuat loop.
+const sentMessageIds = new Map()
+const SENT_ID_TTL = 10 * 60 * 1000
+
+function rememberSentId(id) {
+  if (!id) return
+  const now = Date.now()
+  sentMessageIds.set(String(id), now)
+  if (sentMessageIds.size > 500) {
+    for (const [key, at] of sentMessageIds) {
+      if (now - at > SENT_ID_TTL) sentMessageIds.delete(key)
+    }
+    while (sentMessageIds.size > 500) {
+      sentMessageIds.delete(sentMessageIds.keys().next().value)
+    }
+  }
+}
+
+export function wasSentByBot(id) {
+  if (!id) return false
+  return sentMessageIds.has(String(id))
+}
+
 function extractText(content) {
   if (!content) return ''
   return (
@@ -72,6 +96,15 @@ function unwrapQuoted(quoted) {
 export function patchSocket(sock) {
   if (sock.__compatPatched) return sock
   sock.__compatPatched = true
+
+  const nativeSendMessage = typeof sock.sendMessage === 'function' ? sock.sendMessage.bind(sock) : null
+  if (nativeSendMessage) {
+    sock.sendMessage = async (...args) => {
+      const result = await nativeSendMessage(...args)
+      rememberSentId(result?.key?.id)
+      return result
+    }
+  }
 
   sock.sendText = async (jid, text, quoted, options = {}) =>
     sock.sendMessage(

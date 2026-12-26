@@ -2,7 +2,7 @@ import { normalizeMessageContent } from '@whiskeysockets/baileys'
 import * as db from './database.js'
 import { findAfk, removeAfk } from './afk.js'
 import { findCommand, allCommandNames } from './loader.js'
-import { enrichMessage, getLegacyDb } from './compat.js'
+import { enrichMessage, getLegacyDb, wasSentByBot } from './compat.js'
 import {
   bare,
   isGroupJid,
@@ -127,12 +127,10 @@ export async function handleMessage(sock, msg, store, config) {
   const fromMe = Boolean(key.fromMe)
   const selfIds = uniqueBares(botIds(sock))
 
-  // Pesan dari nomor bot sendiri hanya diproses jika itu perintah owner
-  // (misalnya chat ke diri sendiri). Balasan bot tidak diawali prefix, jadi aman.
-  if (fromMe) {
-    const ownerSelf = selfIds.some((id) => config.ownerNumbers.includes(id))
-    if (!ownerSelf || !prefix || !text.startsWith(prefix)) return
-  }
+  // Pesan dari nomor bot sendiri tetap diproses (chat ke diri sendiri,
+  // atau owner mengetik dari HP nomor bot). Hanya pantulan pesan yang
+  // dikirim bot sendiri yang diabaikan supaya tidak loop.
+  if (fromMe && wasSentByBot(key.id)) return
 
   const senderRaw = fromMe
     ? selfIds[0] || ''

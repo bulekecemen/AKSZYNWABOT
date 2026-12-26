@@ -99,6 +99,11 @@ async function startSocket() {
   const sock = makeWASocket({
     auth: state,
     autoConnect: false,
+    // Jaga koneksi tetap hidup dan beri waktu lebih longgar saat jaringan lambat.
+    keepAliveIntervalMs: 30_000,
+    connectTimeoutMs: 60_000,
+    defaultQueryTimeoutMs: 60_000,
+    retryRequestDelayMs: 2_000,
     // level 'error' menyembunyikan peringatan app-state sync yang berulang dan tidak fatal.
     logger: pino({ level: 'error' }),
   })
@@ -114,11 +119,17 @@ async function startSocket() {
     cleanupSocket(sock)
     console.log('Koneksi tertutup:', statusCode, reason)
     if (statusCode === DisconnectReason.loggedOut) {
-      console.log(`Sesi keluar. Hapus folder "${config.authDir}", lalu jalankan ulang bot untuk pairing lagi.`)
+      console.log(`Sesi keluar atau perangkat dihapus dari HP. Hapus folder "${config.authDir}", lalu jalankan ulang bot untuk pairing lagi.`)
+      return
+    }
+    if (statusCode === DisconnectReason.connectionReplaced) {
+      console.log('Sesi ini dipakai di tempat lain (bot lain atau HP lain dengan nomor yang sama).')
+      console.log('Tutup bot lain yang memakai nomor ini. Mencoba menyambung lagi dalam 15 detik...')
+      scheduleReconnect(15_000)
       return
     }
     // 515 = pairing diterima / sesi perlu dimulai ulang.
-    if (statusCode === DisconnectReason.restartRequired || statusCode === DisconnectReason.connectionReplaced) {
+    if (statusCode === DisconnectReason.restartRequired) {
       scheduleReconnect(1500)
     } else {
       scheduleReconnect(RECONNECT_DELAY)
