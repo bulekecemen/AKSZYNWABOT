@@ -1,15 +1,42 @@
-const digits = (value) => String(value || '').replace(/\D/g, '')
+import rootConfig from '../config.js'
 
-export const config = {
-  botName: process.env.BOT_NAME || 'Itsu Lite',
-  prefix: process.env.PREFIX || '.',
-  ownerNumbers: (process.env.OWNER_NUMBER || '')
+const digits = (value) => String(value || '').replace(/\D/g, '')
+const cleanList = (value) =>
+  (Array.isArray(value) ? value.join(',') : String(value || ''))
     .split(',')
     .map(digits)
-    .filter(Boolean),
-  authDir: process.env.AUTH_DIR || 'auth_info',
-  pairingNumber: digits(process.env.PAIRING_NUMBER),
-  timeZone: process.env.TIMEZONE || 'Asia/Jakarta',
-  databaseFile: process.env.DATABASE_FILE || 'database/db.json',
-  pluginStateFile: process.env.PLUGIN_STATE_FILE || 'database/plugins.json',
+    .filter(Boolean)
+
+const ownerFromConfig = cleanList(rootConfig.owner?.number)
+const usePairing = process.env.PAIRING_NUMBER
+  ? true
+  : rootConfig.session?.usePairingCode !== false
+const pairingNumberSource = process.env.PAIRING_NUMBER || rootConfig.session?.pairingNumber || ''
+const pairingNumber = usePairing ? digits(pairingNumberSource) : ''
+const pairingCode = String(process.env.PAIRING_CODE || rootConfig.session?.pairingCode || '').trim()
+
+// Teruskan nilai dari config.js ke plugin pindahan yang membaca environment.
+if (!process.env.OWNER_NUMBER && ownerFromConfig.length) {
+  process.env.OWNER_NUMBER = ownerFromConfig.join(',')
+}
+if (!process.env.OWNER_NAME && rootConfig.owner?.name) {
+  process.env.OWNER_NAME = rootConfig.owner.name
+}
+if (!process.env.PAIRING_NUMBER && pairingNumber) {
+  process.env.PAIRING_NUMBER = pairingNumber
+}
+if (!process.env.PAIRING_CODE && pairingCode) {
+  process.env.PAIRING_CODE = pairingCode
+}
+
+export const config = {
+  botName: process.env.BOT_NAME || rootConfig.bot?.name || 'Itsu Lite',
+  prefix: process.env.PREFIX || rootConfig.command?.prefix || '.',
+  ownerNumbers: cleanList(process.env.OWNER_NUMBER || ownerFromConfig),
+  authDir: process.env.AUTH_DIR || rootConfig.authDir || 'auth_info',
+  pairingNumber,
+  pairingCode,
+  timeZone: process.env.TIMEZONE || rootConfig.timeZone || 'Asia/Jakarta',
+  databaseFile: process.env.DATABASE_FILE || rootConfig.databaseFile || 'database/db.json',
+  pluginStateFile: process.env.PLUGIN_STATE_FILE || rootConfig.pluginStateFile || 'database/plugins.json',
 }

@@ -139,7 +139,10 @@ async function startSocket() {
       if (Date.now() - pairingRequestedAt >= PAIRING_CODE_REFRESH) {
         pairingRequestedAt = Date.now()
         try {
-          const code = await sock.requestPairingCode(config.pairingNumber)
+          const customCode = /^[A-Za-z0-9]{8}$/.test(config.pairingCode) ? config.pairingCode : undefined
+          const code = customCode
+            ? await sock.requestPairingCode(config.pairingNumber, customCode)
+            : await sock.requestPairingCode(config.pairingNumber)
           console.log(`\nKode pairing: ${code}`)
           console.log('Buka WhatsApp > Perangkat tertaut > Tautkan dengan nomor telepon, lalu masukkan kode tersebut.')
           console.log('Kode berlaku sekitar 1 menit. Masukkan segera, tanpa tanda hubung.\n')

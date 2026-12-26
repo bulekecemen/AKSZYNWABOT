@@ -7,13 +7,13 @@ const config = {
     },
 
     owner: {
-        name: 'AlwaysLennz',                    // Nama owner~ orang spesialnya いつき～なかの✨
-        number: (process.env.OWNER_NUMBER || '').split(',').map(n => n.replace(/\D/g, '')).filter(Boolean) // Format: 628xxx (tanpa + atau 0), isi lewat OWNER_NUMBER
+        name: process.env.OWNER_NAME || 'Owner',                    // Nama owner~ orang spesialnya いつき～なかの✨
+        number: (process.env.OWNER_NUMBER || '').split(',').map(n => n.replace(/\D/g, '')).filter(Boolean) // Format: 628xxx (tanpa + atau 0), diisi dari config.js root atau OWNER_NUMBER
     },
 
     session: {
-        pairingNumber: '6285791368765',   // Nomor WA yang akan di-pair sama いつき～なかの✨
-        pairingCode: 'ITSUKIMD',          // Kode pairing custom, WAJIB 8 karakter (huruf/angka)
+        pairingNumber: process.env.PAIRING_NUMBER || '',   // Nomor WA yang akan di-pair sama いつき～なかの✨ (dari config.js root atau PAIRING_NUMBER)
+        pairingCode: process.env.PAIRING_CODE || 'ITSUKIMD',   // Kode pairing custom, WAJIB 8 karakter (huruf/angka)
         usePairingCode: true              // true = Pairing Code, false = QR Code
     },
 

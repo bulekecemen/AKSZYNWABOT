@@ -109,7 +109,31 @@ Bot bisa dijalankan di HP Android lewat Termux.
 
 ## Konfigurasi
 
-Atur lewat environment variable:
+Pengaturan utama ada di file [`config.js`](config.js) di folder utama. Cukup edit file itu lalu jalankan `npm start`.
+
+```js
+const config = {
+  bot: { name: 'Itsu Lite', version: '3.0.0' },
+  owner: { name: 'Owner', number: ['6282343874881'] },
+  session: {
+    usePairingCode: true,
+    pairingNumber: '6282343874881',
+    pairingCode: '',
+  },
+  command: { prefix: '.' },
+  timeZone: 'Asia/Jakarta',
+  authDir: 'auth_info',
+  databaseFile: 'database/db.json',
+  pluginStateFile: 'database/plugins.json',
+}
+```
+
+- `owner.number` — nomor owner, boleh lebih dari satu.
+- `session.usePairingCode` — `true` untuk kode pairing, `false` untuk QR code.
+- `session.pairingNumber` — nomor WhatsApp bot (kode negara, tanpa `+` atau spasi).
+- `session.pairingCode` — opsional, 8 huruf/angka. Kosongkan untuk kode acak dari WhatsApp.
+
+Nilai di `config.js` juga dipakai plugin pindahan. Environment variable di bawah ini tetap bisa dipakai dan menang atas isi `config.js` (berguna untuk Pterodactyl):
 
 | Variable | Default | Fungsi |
 | --- | --- | --- |
@@ -118,6 +142,8 @@ Atur lewat environment variable:
 | `OWNER_NUMBER` | kosong | Nomor owner, pisahkan dengan koma untuk lebih dari satu |
 | `AUTH_DIR` | `auth_info` | Folder penyimpanan sesi |
 | `PAIRING_NUMBER` | kosong | Nomor bot untuk mode pairing code |
+| `PAIRING_CODE` | kosong | Kode pairing custom 8 karakter (opsional) |
+| `OWNER_NAME` | `Owner` | Nama owner untuk plugin pindahan |
 | `TIMEZONE` | `Asia/Jakarta` | Zona waktu untuk jam, kalender, dan daily |
 | `DATABASE_FILE` | `database/db.json` | Lokasi database JSON bawaan |
 | `PLUGIN_STATE_FILE` | `database/plugins.json` | File daftar plugin yang dinonaktifkan |
@@ -356,6 +382,7 @@ Opsi `config`: `cooldown` (detik), `ownerOnly`, `groupOnly`, `privateOnly`, `adm
 
 ```
 index.js              Koneksi WhatsApp, QR / pairing code, event pesan & grup
+config.js             Konfigurasi utama (owner, pairing, prefix, dll)
 src/
   config.js           Konfigurasi dari environment
   handler.js          Baca pesan, cek izin & cooldown, jalankan plugin
