@@ -17,7 +17,7 @@ const config = {
     name: 'webtoon',
     alias: ['wt', 'read'],
     category: 'anime',
-    description: '💖 Itsuki siap bantu cari & download Webtoon jadi PDF!',
+    description: '💖 AKSZYN siap bantu cari & download Webtoon jadi PDF!',
     usage: '.webtoon search <judul>',
     example: '.webtoon search Lookism',
     isOwner: false,
@@ -42,7 +42,7 @@ const ICON = {
     idol: '🎤'
 }
 
-function aiMessage(title, content, footer = '— Itsuki 💖 Idol Mode') {
+function aiMessage(title, content, footer = '— AKSZYN 💖 Idol Mode') {
     return `${ICON.star} *${title}* ${ICON.spark}
 
 ${content}
@@ -85,7 +85,7 @@ async function handler(m, { sock }) {
     if (!sub) {
         return m.reply(aiMessage(
             'WEBTOON MENU',
-`${ICON.idol} *Hai~ Aku いつき～なかの✨! Mau baca apa hari ini?* 💖
+`${ICON.idol} *Hai~ Aku AKSZYN! Mau baca apa hari ini?* 💖
 
 ${ICON.search} *Search*
 > .webtoon search <judul>
@@ -112,7 +112,7 @@ ${ICON.heart} Aku bakal ubah jadi PDF biar kamu nyaman baca ya~ ✨`
             const { data } = await axios.get(url)
 
             if (!data?.status || !data?.result) {
-                return m.reply(aiMessage('Upss~', 'いつき～なかの✨ nggak nemu judulnya... coba lagi ya 💔'))
+                return m.reply(aiMessage('Upss~', 'AKSZYN nggak nemu judulnya... coba lagi ya 💔'))
             }
 
             const all = [...(data.result.original || []), ...(data.result.canvas || [])]
@@ -161,7 +161,7 @@ ${ICON.spark} *Episode List:*
 
             m.reply(aiMessage('Detail Webtoon', txt))
         } catch {
-            m.reply(aiMessage('Error', 'いつき～なかの✨ gagal ambil detailnya 😭'))
+            m.reply(aiMessage('Error', 'AKSZYN gagal ambil detailnya 😭'))
         }
     }
 
@@ -171,7 +171,7 @@ ${ICON.spark} *Episode List:*
         if (!dlUrl) return m.reply(`${ICON.error} Masukin link episode ya~`)
 
         await m.react('📥')
-        m.reply(aiMessage('Download', 'いつき～なかの✨ lagi nyusun PDF buat kamu... tunggu ya~ 💖✨'))
+        m.reply(aiMessage('Download', 'AKSZYN lagi nyusun PDF buat kamu... tunggu ya~ 💖✨'))
 
         try {
             if (!fs.existsSync(TMP_DIR)) fs.mkdirSync(TMP_DIR, { recursive: true })
@@ -220,7 +220,7 @@ ${ICON.spark} *Episode List:*
             fs.unlinkSync(pdfPath)
             await m.react('✅')
         } catch {
-            m.reply(aiMessage('Error', 'Gagal download... いつき～なかの✨ sedih 😭'))
+            m.reply(aiMessage('Error', 'Gagal download... AKSZYN sedih 😭'))
         }
     }
 }

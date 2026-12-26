@@ -40,7 +40,7 @@ async function handler(m, { sock }) {
 
         m.react('🌟');
         
-        // Pesan awal ala Itsuki
+        // Pesan awal ala AKSZYN
         const greeting = await m.reply(`*Konnichiwa!* 🌸✨\n\nAi sedang meracik keajaiban untuk afinitasmu... Tunggu sebentar ya, *darling*! 🎤💖`);
 
         const buffer = await createFakeML(input);
@@ -59,7 +59,7 @@ async function handler(m, { sock }) {
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━⬣
 
 💖 *Keep shining like a star, superstar!* 💫
-> SeaPRST x Itsuki Nakano Management`.trim();
+> SeaPRST x AKSZYN Management`.trim();
 
         await sock.sendMessage(m.chat, { 
             image: buffer, 
@@ -72,7 +72,7 @@ async function handler(m, { sock }) {
     } catch (e) {
         console.error(e);
         m.react('❌');
-        return m.reply(`*Gomen ne...* 😭💔\n\nTerjadi kesalahan saat いつき～なかの✨ mencoba beraksi: \`${e.message}\``);
+        return m.reply(`*Gomen ne...* 😭💔\n\nTerjadi kesalahan saat AKSZYN mencoba beraksi: \`${e.message}\``);
     }
 }
 

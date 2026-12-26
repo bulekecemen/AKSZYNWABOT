@@ -108,7 +108,7 @@ async function handler(m, { sock }) {
 ┃ 📡 *Host:* KrakenFiles
 ╰┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈⬡
 
-💫 *Successfully downloaded by Itsuki*
+💫 *Successfully downloaded by AKSZYN*
 💖 Semoga harimu menyenangkan!
 `
 

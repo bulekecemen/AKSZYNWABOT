@@ -40,7 +40,7 @@ async function handler(m, { sock }) {
             fileName: (result.title || 'Tiktok_nakano') + '.mp4',
             mimetype: 'video/mp4',
             caption: `
-🌸✨ *Itsuki Downloader (Doc)* ✨🌸
+🌸✨ *AKSZYN Downloader (Doc)* ✨🌸
 
 > 🎬 ${result.title || 'TikTok Video'}
 > ⏱ ${result.duration}

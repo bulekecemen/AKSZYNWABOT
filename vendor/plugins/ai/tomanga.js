@@ -30,7 +30,7 @@ async function handler(m, { sock }) {
     if (!isImage) {
         return m.reply(
             `📖 *ᴛᴏ ᴍᴀɴɢᴀ*\n\n` +
-            `Kyaa~ いつき～なかの✨ seneng banget sama manga! Tapi reply atau kirim gambarnya dulu dong~ 🌸\n\n` +
+            `Kyaa~ AKSZYN seneng banget sama manga! Tapi reply atau kirim gambarnya dulu dong~ 🌸\n\n` +
             `\`${m.prefix}tomanga\``
         )
     }
@@ -47,7 +47,7 @@ async function handler(m, { sock }) {
 
         if (!buffer) {
             m.react('❌')
-            return m.reply(`❌ *Ara ara~*\n\n> いつき～なかの✨ gagal download gambarnya nih... coba lagi ya~ 🥺`)
+            return m.reply(`❌ *Ara ara~*\n\n> AKSZYN gagal download gambarnya nih... coba lagi ya~ 🥺`)
         }
 
         // 🔥 1. COBA NANOBANANA

@@ -27,7 +27,7 @@ async function handler(m, { sock }) {
 > Reply gambar dengan command:
 > \`.gepeng\` - Bot akan mengubah gambar menjadi gepeng (height dikompres)
 
-✨ Powered by Itsuki Idol ✨`
+✨ Powered by AKSZYN Idol ✨`
         )
     }
 
@@ -44,7 +44,7 @@ async function handler(m, { sock }) {
         }
     } catch (e) {
         m.react('❌')
-        return m.reply(`❌ *Itsuki Error*\n\n> ${e.message}`)
+        return m.reply(`❌ *AKSZYN Error*\n\n> ${e.message}`)
     }
 
     try {
@@ -60,7 +60,7 @@ async function handler(m, { sock }) {
 ┃ 📏 Ukuran asli: ${image.bitmap.width}x${image.bitmap.height}
 ┃ 📏 Ukuran gepeng: ${image.bitmap.width}x${newHeight}
 ╰─❖ Selamat menikmati hasil gepeng! ❖─╯
-✨ Powered by Itsuki Idol ✨`
+✨ Powered by AKSZYN Idol ✨`
 
         m.react('✨')
 
@@ -72,7 +72,7 @@ async function handler(m, { sock }) {
     } catch (e) {
         console.error(e)
         m.react('❌')
-        return m.reply(`❌ *Itsuki Error*\n\n> Gagal memproses gambar`)
+        return m.reply(`❌ *AKSZYN Error*\n\n> Gagal memproses gambar`)
     }
 }
 

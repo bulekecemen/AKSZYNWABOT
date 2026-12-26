@@ -1,6 +1,6 @@
 /**
 ‎✧ Name   : Note ig
-‎✧ Creator   : Itsuki lucu🤤
+‎✧ Creator   : AKSZYN lucu🤤
 ‎✧ Category : Canvas
 ‎✧ sumber : https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w
 ‎✧ Note : Jangan hapus wm ya beb, max 7 kata buat notenya
@@ -20,7 +20,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Bikin Instagram Note dari foto profil/foto reply',
     usage: '.noteig <nama>|<catatan>|<waktu>',
-    example: '.noteig Itsuki|Aku Ingin Keduanya|3m',
+    example: '.noteig AKSZYN|Aku Ingin Keduanya|3m',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -41,7 +41,7 @@ async function handler(m, { sock }) {
             `📝 *ɪɴsᴛᴀɢʀᴀᴍ ɴᴏᴛᴇ ᴍᴀᴋᴇʀ*\n\n` +
             `> \`${m.prefix}noteig <nama>|<catatan>|<waktu>\`\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
-            `> \`${m.prefix}noteig Itsuki|Aku Ingin Keduanya|3m\`\n\n` +
+            `> \`${m.prefix}noteig AKSZYN|Aku Ingin Keduanya|3m\`\n\n` +
             `╭┈┈⬡「 ⚠️ ɪɴꜰᴏ 」\n` +
             `┃ Catatan maks. 7 kata\n` +
             `┃ Reply foto = pake foto itu\n` +
@@ -51,7 +51,7 @@ async function handler(m, { sock }) {
     }
 
     const [userPayload, notePayload, timePayload] = text.split('|')
-    const username = userPayload ? userPayload.trim() : 'Itsuki'
+    const username = userPayload ? userPayload.trim() : 'AKSZYN'
     const noteText = notePayload ? notePayload.trim() : 'Aku Ingin Keduanya'
     const timeStr = timePayload ? timePayload.trim() : '3m'
 

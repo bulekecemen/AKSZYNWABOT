@@ -14,7 +14,7 @@ const pluginConfig = {
     name: 'memorycard',
     alias: ['memory', 'kartumemori', 'nkmemory'],
     category: 'game',
-    description: 'Game memory card interaktif (HTML) bertema Itsuki: Solo, Duet, Time Attack',
+    description: 'Game memory card interaktif (HTML) bertema AKSZYN: Solo, Duet, Time Attack',
     usage: '.memorycard [RxC] [solo|duet|time] [Assistent|hewan|manis]',
     example: '.memorycard 4x5 duet Assistent',
     isOwner: false,
@@ -83,7 +83,7 @@ function createMemoryGame(preset) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Itsuki · Memory Stage</title>
+<title>AKSZYN · Memory Stage</title>
 <style>
 :root{--bg1:#140a2e;--bg2:#3a0f5c;--fg:#f6eeff;--mut:#bba6e6;--glass:rgba(255,255,255,.08);--line:rgba(200,170,255,.3);--pink:#ff5fd2;--vio:#8b5cff;--gold:#ffd86b;--cyan:#6fd8ff;--face1:#fff;--face2:#efe3ff;--ink:#2a1450;color-scheme:dark}
 *{box-sizing:border-box}
@@ -428,7 +428,7 @@ async function handler(m, { sock }) {
 
         console.log('[memorycard] preset:', JSON.stringify(preset), '| html KB:', Math.round(Buffer.byteLength(html) / 1024))
 
-        rich.setFooter(`${preset.rows}x${preset.cols} • ${MODE_LABEL[preset.mode]} • Itsuki`)
+        rich.setFooter(`${preset.rows}x${preset.cols} • ${MODE_LABEL[preset.mode]} • AKSZYN`)
         rich.addSection({
             view_model: {
                 __typename: 'GenAISingleLayoutViewModel',

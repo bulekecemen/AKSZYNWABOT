@@ -143,7 +143,7 @@ async function handler(m, { sock }) {
         })
     }
 
-    await m.reply('🧠 いつき～なかの✨ sedang berpikir...')
+    await m.reply('🧠 AKSZYN sedang berpikir...')
 
     try {
         let imageUrl = ''
@@ -194,7 +194,7 @@ async function handler(m, { sock }) {
         }
 
         let msg =
-            `🌟 *Itsuki – Claude Pro* 🌟\n\n` +
+            `🌟 *AKSZYN – Claude Pro* 🌟\n\n` +
             `💭 ${text}\n\n`
 
         if (isImage) msg += `🖼️ Mode: Vision aktif\n\n`

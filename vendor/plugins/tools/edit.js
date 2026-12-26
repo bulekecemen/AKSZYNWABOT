@@ -11,7 +11,7 @@ const pluginConfig = {
     category: 'tools',
     description: 'Mengubah kata-kata lama menjadi baru dengan keajaiban idol! ✨',
     usage: '.edit <teks baru> (balas pesan bot)',
-    example: '.edit いつき～なかの✨ sayang Senpai~',
+    example: '.edit AKSZYN sayang Senpai~',
     cooldown: 2, 
     isAdmin: true, 
     isEnabled: true
@@ -26,8 +26,8 @@ async function handler(m, { sock }) {
         if (!teksBaru) {
             return m.reply(
 `╭━━━🌸〔 𝐈𝐃𝐎𝐋 𝐇𝐈𝐍𝐓 〕━━━⬣
-┃ 🎤 *Senpai, mau いつき～なかの✨ ubah jadi apa?*
-┃ 📌 Caranya: Balas pesan いつき～なかの✨, lalu ketik:
+┃ 🎤 *Senpai, mau AKSZYN ubah jadi apa?*
+┃ 📌 Caranya: Balas pesan AKSZYN, lalu ketik:
 ┃ ✨ .edit <teks baru kamu>
 ╰━━━━━━━━━━━━━━━━━⬣`
             )
@@ -35,7 +35,7 @@ async function handler(m, { sock }) {
 
         // ❌ Senpai belum pilih pesan yang mau disulap!
         if (!m.quoted) {
-            return m.reply(`✨ *Itsuki Magic*\n\n> Pilih (reply) pesan yang mau いつき～なかの✨ ubah dulu ya, Senpai~ 🎤`)
+            return m.reply(`✨ *AKSZYN Magic*\n\n> Pilih (reply) pesan yang mau AKSZYN ubah dulu ya, Senpai~ 🎤`)
         }
 
         // 🪄 PROSES KEAJAIBAN TERJADI!
@@ -47,7 +47,7 @@ async function handler(m, { sock }) {
     } catch (err) {
         console.error('[IDOL ERROR]', err)
         m.react('❌')
-        m.reply(`❌ *Itsuki Error*\n\n> Duh, panggungnya goyang! ⚠️\n> ${err.message}`)
+        m.reply(`❌ *AKSZYN Error*\n\n> Duh, panggungnya goyang! ⚠️\n> ${err.message}`)
     }
 }
 

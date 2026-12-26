@@ -40,8 +40,8 @@ async function handler(m, { sock }) {
         const selected = VARIANTS[variant];
         if (!selected) {
             await m.reply(
-                `✦ *Kon-いつき～なかの✨~* ✦\n\n` +
-                `Eeh~ \`${variant}\` bukan variant yang いつき～なかの✨ kenal deh~ 🌸\n` +
+                `✦ *Kon-AKSZYN~* ✦\n\n` +
+                `Eeh~ \`${variant}\` bukan variant yang AKSZYN kenal deh~ 🌸\n` +
                 `Gunakan: \`v1\` s/d \`v7\` ya Kak~`
             );
             return;
@@ -52,7 +52,7 @@ async function handler(m, { sock }) {
 
         await m.reply(
             `✦ *ɢʀᴇᴇᴛ ᴅɪᴘᴇʀʙᴀʀᴜɪ~* ✦\n\n` +
-            `Yay~ いつき～なかの✨ sudah ganti tampilan greet-nya! ⭐\n\n` +
+            `Yay~ AKSZYN sudah ganti tampilan greet-nya! ⭐\n\n` +
             `> 🎨 *V${selected.id} — ${selected.name}*\n` +
             `> _${selected.desc}_\n\n` +
             `_Langsung aktif tanpa restart ya Kak~ 💕_`
@@ -69,14 +69,14 @@ async function handler(m, { sock }) {
 
     const bodyText =
         `✦ *sᴇᴛ ɢʀᴇᴇᴛ ᴠᴀʀɪᴀɴᴛ* ✦\n\n` +
-        `Kon-いつき～なかの✨~ Kak *${m.pushName}*! 🌟\n` +
-        `Di sini いつき～なかの✨ bisa atur tampilan autogreet-nya~\n\n` +
+        `Kon-AKSZYN~ Kak *${m.pushName}*! 🌟\n` +
+        `Di sini AKSZYN bisa atur tampilan autogreet-nya~\n\n` +
         `> Variant aktif: *V${current}*\n` +
         `> _${VARIANTS[`v${current}`]?.name || 'Unknown'}_\n\n` +
         `> Pilih variant dari daftar di bawah ya~ 💕`;
 
     const saluranId   = config.saluran?.id   || '';
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki';
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN';
 
     const buttons = [{
         name: 'single_select',
@@ -117,10 +117,10 @@ async function handler(m, { sock }) {
                         text: bodyText
                     }),
                     footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                        text: `© ${config.bot?.name || 'Itsuki'}`
+                        text: `© ${config.bot?.name || 'AKSZYN'}`
                     }),
                     header: proto.Message.InteractiveMessage.Header.fromObject({
-                        title: config.bot?.name || 'Itsuki',
+                        title: config.bot?.name || 'AKSZYN',
                         hasMediaAttachment: !!headerMedia,
                         ...(headerMedia || {})
                     }),

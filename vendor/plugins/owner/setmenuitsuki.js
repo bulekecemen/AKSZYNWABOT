@@ -74,7 +74,7 @@ async function handler(m, { sock, db }) {
                             text: bodyText
                         }),
                         footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                            text: config.bot?.name || 'Itsuki-Bot'
+                            text: config.bot?.name || 'AKSZYN-Bot'
                         }),
                         header: proto.Message.InteractiveMessage.Header.fromObject({
                             title: '🎨 Menucat Variant',
@@ -99,7 +99,7 @@ async function handler(m, { sock, db }) {
                             isForwarded: true,
                             forwardedNewsletterMessageInfo: {
                                 newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki-Bot',
+                                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN-Bot',
                                 serverMessageId: 127
                             }
                         }

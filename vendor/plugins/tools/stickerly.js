@@ -119,7 +119,7 @@ async function performStickerPack(url, m, sock) {
                 {
                     name: data.name,
                     publisher: 'SeaPRST',
-                    description: 'Itsuki Bot'
+                    description: 'AKSZYN Bot'
                 }
             )
             sent = true
@@ -260,8 +260,8 @@ async function handler(m, { sock }) {
         }))
 
         await sock.sendMessage(m.chat, {
-            text: `🌸 *Itsuki Nakano Sticker Stage*\n\nKeyword: *${query}*\n\n_Pilih penampilan:_`,
-            footer: 'Itsuki ✨',
+            text: `🌸 *AKSZYN Sticker Stage*\n\nKeyword: *${query}*\n\n_Pilih penampilan:_`,
+            footer: 'AKSZYN ✨',
             interactiveButtons: [{
                 name: 'single_select',
                 buttonParamsJson: JSON.stringify({

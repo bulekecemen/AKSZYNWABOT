@@ -4,7 +4,7 @@ const pluginConfig = {
     category: 'utility',
     description: 'Hitung jumlah karakter, kata, kalimat, dan baris dari teks',
     usage: '.count <teks> | reply pesan + .count',
-    example: '.count Itsuki adalah idol terbaik',
+    example: '.count AKSZYN adalah idol terbaik',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -52,7 +52,7 @@ async function handler(m) {
             `> \`${m.prefix}count <teks>\`\n` +
             `> reply pesan + \`${m.prefix}count\`\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
-            `> \`${m.prefix}count Itsuki adalah idol terbaik\``
+            `> \`${m.prefix}count AKSZYN adalah idol terbaik\``
         )
     }
 

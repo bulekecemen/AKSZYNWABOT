@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aimerlin",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Merlin (/api/v1/ai/merlin).",
+    description: "Endpoint AKSZYN - Merlin (/api/v1/ai/merlin).",
     usage: ".aimerlin <prompt> [text=... q=... message=...]",
     example: ".aimerlin contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/merlin",
     defaultKey: "prompt",
-    title: "いつき～なかの✨ - Merlin",
+    title: "AKSZYN - Merlin",
     usage: ".aimerlin <prompt> [text=... q=... message=...]",
     example: ".aimerlin contoh"
 }

@@ -73,7 +73,7 @@ async function sendGreetV2(sock, jid, type) {
     const isPagi      = type === 'pagi';
     const imgBuf      = await readImg(isPagi ? IMAGE.pagi : IMAGE.malam);
     const saluranId   = config.saluran?.id   || '';
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki';
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN';
     const saluranLink = config.saluran?.link || saluranId;
     const ownerNumber = (config.owner?.number?.[0] || '').replace(/[^0-9]/g, '');
     const ownerName   = config.owner?.name || 'Owner';
@@ -119,10 +119,10 @@ async function sendGreetV2(sock, jid, type) {
                         text: getCaption(type)
                     }),
                     footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                        text: `© ${config.bot?.name || 'Itsuki'}`
+                        text: `© ${config.bot?.name || 'AKSZYN'}`
                     }),
                     header: proto.Message.InteractiveMessage.Header.fromObject({
-                        title: config.bot?.name || 'Itsuki',
+                        title: config.bot?.name || 'AKSZYN',
                         hasMediaAttachment: !!headerMedia,
                         ...(headerMedia || {})
                     }),
@@ -152,7 +152,7 @@ async function sendGreetV2(sock, jid, type) {
 async function sendGreetV3(sock, jid, type) {
     const isPagi      = type === 'pagi';
     const saluranId   = config.saluran?.id   || '';
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki';
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN';
 
     const imgKey      = isPagi ? IMAGE.pagi : IMAGE.malam;
 
@@ -185,7 +185,7 @@ async function sendGreetV3(sock, jid, type) {
         `${isPagi ? '🌅' : '🌙'} *${isPagi ? 'Selamat Pagi' : 'Selamat Malam'}*\n\n` +
         getCaption(type) + `\n\n` +
         `─────────────────────────\n` +
-        `Nama  : ${config.bot?.name || 'Itsuki'}\n` +
+        `Nama  : ${config.bot?.name || 'AKSZYN'}\n` +
         `Owner : ${config.owner?.name || 'Owner'}\n` +
         `─────────────────────────`;
 
@@ -202,12 +202,12 @@ async function sendGreetV3(sock, jid, type) {
                 },
                 interactiveMessage: proto.Message.InteractiveMessage.fromObject({
                     header: proto.Message.InteractiveMessage.Header.fromObject({
-                        title: `${config.bot?.name || 'Itsuki'}`,
+                        title: `${config.bot?.name || 'AKSZYN'}`,
                         hasMediaAttachment: !!headerMedia,
                         ...(headerMedia || {})
                     }),
                     body: proto.Message.InteractiveMessage.Body.fromObject({
-                        text: `*© ${config.bot?.name || 'Itsuki'} ${new Date().getFullYear()}*`
+                        text: `*© ${config.bot?.name || 'AKSZYN'} ${new Date().getFullYear()}*`
                     }),
                     footer: proto.Message.InteractiveMessage.Footer.fromObject({
                         text: footerText
@@ -253,7 +253,7 @@ async function sendGreetV4(sock, jid, type) {
     const isPagi      = type === 'pagi';
     const imgBuf      = await readImg(isPagi ? IMAGE.pagi : IMAGE.malam);
     const saluranId   = config.saluran?.id   || '';
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki';
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN';
 
     const troliThumb = await sharpResize(await readImg(IMAGE.thumb2), 300, 300);
 
@@ -270,7 +270,7 @@ async function sendGreetV4(sock, jid, type) {
                 itemCount: `BOT READY`,
                 status: 'INQUIRY',
                 surface: 'CATALOG',
-                message: `${config.bot?.name || 'Itsuki'}`,
+                message: `${config.bot?.name || 'AKSZYN'}`,
                 orderTitle: `BOT WhatsApp Multi-Device`,
                 sellerJid: config.bot?.number
                     ? `${config.bot.number}@s.whatsapp.net`
@@ -354,7 +354,7 @@ async function sendGreetV5(sock, jid, type) {
             isForwarded: true,
             forwardedNewsletterMessageInfo: {
                 newsletterJid: config.saluran?.id || '',
-                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                 serverMessageId: 127
             }
         }
@@ -367,7 +367,7 @@ async function sendGreetV5(sock, jid, type) {
 async function sendGreetV6(sock, jid, type) {
     const isPagi      = type === 'pagi';
     const saluranId   = config.saluran?.id   || '';
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki';
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN';
     const ownerNumber = (config.owner?.number?.[0] || '').replace(/[^0-9]/g, '');
     const waOwnerUrl  = `https://wa.me/${ownerNumber}`;
 
@@ -405,7 +405,7 @@ async function sendGreetV6(sock, jid, type) {
     // Kartu 2 — info bot + chat owner
     const card2 = proto.Message.InteractiveMessage.fromObject({
         header: proto.Message.InteractiveMessage.Header.fromObject({
-            title: config.bot?.name || 'Itsuki',
+            title: config.bot?.name || 'AKSZYN',
             hasMediaAttachment: !!thumbMedia,
             ...(thumbMedia || {})
         }),
@@ -436,7 +436,7 @@ async function sendGreetV6(sock, jid, type) {
                         text: isPagi ? '🌅 Ohayou~ Swipe kartu di bawah ya!' : '🌙 Oyasumi~ Swipe kartu di bawah ya!'
                     }),
                     footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                        text: `© ${config.bot?.name || 'Itsuki'}`
+                        text: `© ${config.bot?.name || 'AKSZYN'}`
                     }),
                     carouselMessage: proto.Message.InteractiveMessage.CarouselMessage.fromObject({
                         cards: [card1, card2]
@@ -465,7 +465,7 @@ async function sendGreetV7(sock, jid, type) {
     const isPagi      = type === 'pagi';
     const imgBuf      = await readImg(isPagi ? IMAGE.pagi : IMAGE.malam);
     const saluranId   = config.saluran?.id   || '';
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki';
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN';
 
     if (!imgBuf) throw new Error(`File gambar ${type} tidak ditemukan!`);
 
@@ -500,7 +500,7 @@ async function sendGreetV7(sock, jid, type) {
                         text: getCaption(type)
                     }),
                     footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                        text: config.bot?.name || 'Itsuki'
+                        text: config.bot?.name || 'AKSZYN'
                     }),
                     nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.fromObject({
     buttons: [{

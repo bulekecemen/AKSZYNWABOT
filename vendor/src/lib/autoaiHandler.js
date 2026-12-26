@@ -96,7 +96,7 @@ function sayHello(name) {
 }
 console.log(sayHello("User"))
 text: Ini contoh kodenya: (opsional)
-footer: Powered by Itsuki (opsional)
+footer: Powered by AKSZYN (opsional)
 [/RICH:CODE]
 
 Bahasa didukung untuk syntax highlight: javascript, python. Bahasa lain tetap bisa dikirim, cuma tanpa highlight khusus.
@@ -104,14 +104,14 @@ Bahasa didukung untuk syntax highlight: javascript, python. Bahasa lain tetap bi
 3. LIST (saat user minta info singkat format daftar key-value):
 [RICH:LIST]
 title: Info Bot
-rows: Nama | Itsuki Nakano;; Versi | 2.4.5;; Developer | SeaPRST
+rows: Nama | AKSZYN;; Versi | 2.4.5;; Developer | SeaPRST
 footer: © NAKANO (opsional)
 [/RICH:LIST]
 
 4. STICKER (saat user minta sticker, atau untuk ekspresi emosi):
 [RICH:STICKER]
 url: https://contoh.com/gambar.jpg
-packname: Itsuki (opsional)
+packname: AKSZYN (opsional)
 author: AutoAI (opsional)
 [/RICH:STICKER]
 
@@ -175,7 +175,7 @@ function getFallbackResponse() {
     return fallbackResponses[Math.floor(Math.random() * fallbackResponses.length)]
 }
 
-// Voice khusus karakter Itsuki — sama seperti yang dipakai plugin itsukinakanoaivn
+// Voice khusus karakter AKSZYN — sama seperti yang dipakai plugin itsukinakanoaivn
 const ITSUKINAKANO_VOICE_ID = '25b21a6149944b8298a99468821702e4'
 
 async function generateItsukiNakanoFishAudio(text) {
@@ -399,7 +399,7 @@ async function sendRichMessage(rich, sock, jid, quoted) {
                 return false
             }
             await sock.sendImageAsSticker(jid, url, quoted, {
-                packname: packname || config.bot?.name || 'Itsuki',
+                packname: packname || config.bot?.name || 'AKSZYN',
                 author: author || 'AutoAI'
             })
             return true
@@ -957,7 +957,7 @@ async function executeAction(action, m, sock) {
             }
             if (!stickerBuffer) return [{ ok: false, msg: 'Kirim atau reply gambar untuk dijadikan sticker' }]
             await sock.sendImageAsSticker(m.chat, stickerBuffer, m, {
-                packname: config.bot?.name || 'Itsuki',
+                packname: config.bot?.name || 'AKSZYN',
                 author: 'AutoAI'
             })
             results.push({ ok: true, msg: 'Sticker terkirim' })
@@ -1244,7 +1244,7 @@ async function handleAutoAI(m, sock) {
                 contextParts.push('User mengirimkan sebuah gambar. Analisis gambar tersebut.')
             }
             if (autoai.character === 'itsukinakano') {
-                contextParts.push('CEK KHUSUS: kalau gambar/stiker/video ini menampilkan karakter dari anime Itsuki Nakano, kenali siapa dia: kalau itu Itsuki (rambut pink, idol), itu adalah DIRIMU SENDIRI — reaksikan in-character (kaget/malu/geli/PD ngeliat diri sendiri). Kalau itu karakter lain dari Itsuki Nakano yang kamu kenal seperti Kamiki Hikaru, Itsuki Nakano Aqua, atau Itsuki Nakano Ruby, kenali dan reaksikan sesuai hubungan mereka denganmu di cerita aslinya (bukan orang asing). Kalau bukan salah satu dari karakter-karakter ini, deskripsikan seperti biasa.')
+                contextParts.push('CEK KHUSUS: kalau gambar/stiker/video ini menampilkan karakter dari anime AKSZYN, kenali siapa dia: kalau itu AKSZYN (rambut pink, idol), itu adalah DIRIMU SENDIRI — reaksikan in-character (kaget/malu/geli/PD ngeliat diri sendiri). Kalau itu karakter lain dari AKSZYN yang kamu kenal seperti Kamiki Hikaru, AKSZYN Aqua, atau AKSZYN Ruby, kenali dan reaksikan sesuai hubungan mereka denganmu di cerita aslinya (bukan orang asing). Kalau bukan salah satu dari karakter-karakter ini, deskripsikan seperti biasa.')
             }
         }
 
@@ -1288,7 +1288,7 @@ async function handleAutoAI(m, sock) {
             fullInstruction += '\n\nHanya lakukan percakapan santai. Jangan memberikan format aksi ([ACTION:...]) maupun rich message ([RICH:...]) apa pun. Panggil atau sebut nama user jika diperlukan. JANGAN PERNAH gunakan notasi LaTeX (WhatsApp tidak bisa render).'
         }
 
-        // Khusus karakter Itsuki saat mode voice note: paksa jawaban full Bahasa Jepang
+        // Khusus karakter AKSZYN saat mode voice note: paksa jawaban full Bahasa Jepang
         // (biar konsisten sama voice model Fish Audio yang dipakai, sama seperti plugin itsukinakanoaivn)
         if (autoai.character === 'itsukinakano' && autoai.responseType === 'voice') {
             fullInstruction += `\n\n【絶対ルール・音声モード】
@@ -1390,7 +1390,7 @@ async function handleAutoAI(m, sock) {
                 const mp3Path = path.join(tempDir, `autoai_${Date.now()}.mp3`)
 
                 if (autoai.character === 'itsukinakano') {
-                    // Karakter Itsuki wajib pakai model Fish Audio (sama kayak plugin itsukinakanoaivn)
+                    // Karakter AKSZYN wajib pakai model Fish Audio (sama kayak plugin itsukinakanoaivn)
                     const mp3Buffer = await generateItsukiNakanoFishAudio(cleanResponse.substring(0, 500))
                     fs.writeFileSync(mp3Path, mp3Buffer)
                 } else {

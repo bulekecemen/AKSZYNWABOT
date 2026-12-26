@@ -37,7 +37,13 @@ if (!process.env.PAIRING_CODE && pairingCode) {
 }
 
 export const config = {
-  botName: process.env.BOT_NAME || rootConfig.bot?.name || 'Itsu Lite',
+  botName: process.env.BOT_NAME || rootConfig.bot?.name || 'AKSZYN',
+  ownerName: process.env.OWNER_NAME || rootConfig.owner?.name || 'AKSZYN',
+  version: rootConfig.bot?.version || '5.1.0',
+  mode: rootConfig.mode || 'public',
+  info: rootConfig.info || {},
+  assets: rootConfig.assets || {},
+  ui: rootConfig.ui || {},
   prefix: safeEnvPrefix || rootConfig.command?.prefix || '.',
   ownerNumbers: cleanList(process.env.OWNER_NUMBER || ownerFromConfig),
   authDir: process.env.AUTH_DIR || rootConfig.authDir || 'auth_info',

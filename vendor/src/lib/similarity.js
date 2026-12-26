@@ -322,7 +322,7 @@ async function formatSuggestionMessage(inputCommand, suggestions, prefix = '.', 
 
     const topMatch    = suggestions[0]
     const topPercent  = Math.round(topMatch.similarity * 100)
-    const botName     = (botConfig?.bot) ? botConfig.bot.name  : (typeof config !== 'undefined' && config.bot ? config.bot.name : 'Itsuki')
+    const botName     = (botConfig?.bot) ? botConfig.bot.name  : (typeof config !== 'undefined' && config.bot ? config.bot.name : 'AKSZYN')
     const botVersion  = (botConfig?.bot) ? botConfig.bot.version : (typeof config !== 'undefined' && config.bot ? config.bot.version : '2.2.5')
 
     const getConfidenceLevel = (percent) => {
@@ -338,9 +338,9 @@ async function formatSuggestionMessage(inputCommand, suggestions, prefix = '.', 
         if (!sock) return null
 
         let msg = `🌟 *I T S U K I  ＭＥＳＳＡＧＥ* 🌟\n\n`
-        msg += `Kon-いつき～なかの✨! Kak *${m.pushName}*~ ✨\n`
-        msg += `Tadi いつき～なかの✨ dengar kamu panggil \`${prefix}${inputCommand}\` ya? 🎤\n\n`
-        msg += `Sayangnya di panggung *${botName}* v${botVersion}, naskah itu nggak ada. Tapi insting idol いつき～なかの✨ mendeteksi sesuatu...\n\n`
+        msg += `Kon-AKSZYN! Kak *${m.pushName}*~ ✨\n`
+        msg += `Tadi AKSZYN dengar kamu panggil \`${prefix}${inputCommand}\` ya? 🎤\n\n`
+        msg += `Sayangnya di panggung *${botName}* v${botVersion}, naskah itu nggak ada. Tapi insting idol AKSZYN mendeteksi sesuatu...\n\n`
         msg += `╭┈┈┈⬡「 🎯 *ɪɴsᴛɪɴɢ ɪᴅᴏʟ* 」\n`
         msg += `┆ 💎 *Saran:* \`${prefix}${topMatch.command}\`\n`
         msg += `┆ ${confidence.emoji} *Akurasi:* ${topPercent}% (${confidence.text})\n`
@@ -839,7 +839,7 @@ if (simVariant === 6) {
                                 {
                                     name: 'cta_url',
                                     buttonParamsJson: JSON.stringify({
-                                        display_text: `✨ Ikuti Saluran ${botConfig.saluran?.name || 'Itsuki'}~`,
+                                        display_text: `✨ Ikuti Saluran ${botConfig.saluran?.name || 'AKSZYN'}~`,
                                         url: botConfig.saluran?.link || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
                                         merchant_url: botConfig.saluran?.link || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
                                     })

@@ -8,7 +8,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Membuat gambar profil Channel WhatsApp palsu dengan sentuhan Idol',
     usage: '.fakech name|followers|desc|date (balas gambar)',
-    example: '.fakech Itsuki|1M|Official Channel|20/06/26',
+    example: '.fakech AKSZYN|1M|Official Channel|20/06/26',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -38,7 +38,7 @@ async function handler(m, context) {
 
         // 1. Validasi Teks
         if (args.length < 4) {
-            return m.reply(`*Konnichiwa!* ✨ Data belum lengkap, *darling*!\n\n*Format:* \`${prefix + command} name|followers|desc|date\`\n*Contoh:* \`${prefix + command} Itsuki|2.5M|Official|20/06/26\``);
+            return m.reply(`*Konnichiwa!* ✨ Data belum lengkap, *darling*!\n\n*Format:* \`${prefix + command} name|followers|desc|date\`\n*Contoh:* \`${prefix + command} AKSZYN|2.5M|Official|20/06/26\``);
         }
 
         // 2. Tentukan Sumber Gambar
@@ -55,7 +55,7 @@ async function handler(m, context) {
             url = await uploadToUguu(buffer);
             if (!url) throw new Error('Gagal mengunggah gambar ke server.');
         } else {
-            return m.reply(`*Gomen!* 🌸 いつき～なかの✨ butuh foto untuk channelnya.\n\nSilahkan ketik perintahnya sambil **Balas (Reply)** sebuah gambar ya!`);
+            return m.reply(`*Gomen!* 🌸 AKSZYN butuh foto untuk channelnya.\n\nSilahkan ketik perintahnya sambil **Balas (Reply)** sebuah gambar ya!`);
         }
 
         m.react('🌟');
@@ -79,7 +79,7 @@ async function handler(m, context) {
 ╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━⬣
 
 💖 *Your channel looks amazing, darling!* 💫
-> SeaPRST x Itsuki Nakano Management`.trim();
+> SeaPRST x AKSZYN Management`.trim();
 
         await sock.sendMessage(m.chat, { 
             image: resultBuffer, 

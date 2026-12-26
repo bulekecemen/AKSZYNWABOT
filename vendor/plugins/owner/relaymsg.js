@@ -272,7 +272,7 @@ async function handleBack(m, sock) {
     await m.react('❌');
     return m.reply(
       `╭┈┈⬡「 ʀᴜɴ 」\n` +
-      `│ いつき～なかの✨ nggak nemu isi pesannya di store nih 😣\n` +
+      `│ AKSZYN nggak nemu isi pesannya di store nih 😣\n` +
       `│ (biasanya kejadian kalau reply ke Status/pesan lama\n` +
       `│  sebelum bot terakhir restart)\n` +
       `╰┈┈⬡`
@@ -412,7 +412,7 @@ async function handler(m, { sock, args }) {
 
       return m.reply(
         `╭┈┈⬡「 ʀᴜɴ 」\n` +
-        `│ いつき～なかの✨ nggak bisa parse ini nih 😣\n` +
+        `│ AKSZYN nggak bisa parse ini nih 😣\n` +
         `│ Bukan JSON valid, dan bukan kode relayMessage(...) juga\n` +
         `╰┈┈⬡`
       );

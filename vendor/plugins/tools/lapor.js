@@ -164,9 +164,9 @@ async function handler(m, { sock, config }) {
 
     if (!deskripsi) {
         return m.reply(
-            `⭐ *Itsuki — Lapor Bug!*\n\n` +
+            `⭐ *AKSZYN — Lapor Bug!*\n\n` +
             `Eeh~? Mau lapor apa nih? 🌸\n` +
-            `Ceritain dulu masalahnya biar いつき～なかの✨ bisa sampaikan ke owner ya~\n\n` +
+            `Ceritain dulu masalahnya biar AKSZYN bisa sampaikan ke owner ya~\n\n` +
             `*Cara pakainya:*\n` +
             `> \`${m.prefix}lapor [deskripsi masalah]\`\n` +
             `> Boleh juga kirim gambar bukti errornya~ 📸\n\n` +
@@ -185,7 +185,7 @@ async function handler(m, { sock, config }) {
             `┃ Kamu sudah lapor *${limitCheck.count}x* hari ini\n` +
             `┃ Batas: *${DAILY_LIMIT}x per hari*\n` +
             `╰┈┈┈┈┈┈┈┈⬡\n\n` +
-            `> Coba lagi besok ya~ いつき～なかの✨ sayang kamu tapi harus adil~ 💕`
+            `> Coba lagi besok ya~ AKSZYN sayang kamu tapi harus adil~ 💕`
         )
     }
 
@@ -246,20 +246,20 @@ async function handler(m, { sock, config }) {
 
         await m.react('✅')
         await m.reply(
-            `⭐ *Itsuki — Lapor Bug!*\n\n` +
-            `Laporan kamu udah いつき～なかの✨ sampaikan~ 📨✨\n` +
+            `⭐ *AKSZYN — Lapor Bug!*\n\n` +
+            `Laporan kamu udah AKSZYN sampaikan~ 📨✨\n` +
             `Sabar ya, owner pasti segera balas~ 🌸\n\n` +
             `╭┈┈⬡「 📊 *ɪɴꜰᴏ* 」\n` +
             `┃ Sisa laporan hari ini: *${sisaLimit}x*\n` +
             `╰┈┈┈┈┈┈┈┈⬡\n\n` +
-            `> *"Makasih udah lapor~ いつき～なかの✨ senang ada yang peduli!"* 💕`
+            `> *"Makasih udah lapor~ AKSZYN senang ada yang peduli!"* 💕`
         )
 
     } catch (error) {
         console.error('[Lapor] Error:', error)
         await m.react('💔')
         await m.reply(
-            `⭐ *Itsuki — Lapor Bug!*\n\n` +
+            `⭐ *AKSZYN — Lapor Bug!*\n\n` +
             `Kyaa~ gagal ngirim laporannya nih~ 😢\n` +
             `> _${error.message}_\n\n` +
             `> Coba lagi nanti ya~ 💕`
@@ -292,7 +292,7 @@ async function replyHandler(m, { sock }) {
 
         await sock.sendMessage(chatJid, {
             text:
-                `⭐ *Itsuki — Balasan Owner!*\n\n` +
+                `⭐ *AKSZYN — Balasan Owner!*\n\n` +
                 `Haii ${tagUser}~ Ada balasan dari owner nih~ 🌸\n\n` +
                 `💬 *Jawaban Owner:*\n` +
                 `> ${jawabanOwner}\n\n` +
@@ -302,8 +302,8 @@ async function replyHandler(m, { sock }) {
         })
 
         await m.reply(
-            `⭐ *Itsuki — Lapor Bug!*\n\n` +
-            `Balasanmu udah いつき～なかの✨ terusin ke ${isGroup ? 'grup' : senderName} ya~ ✅\n` +
+            `⭐ *AKSZYN — Lapor Bug!*\n\n` +
+            `Balasanmu udah AKSZYN terusin ke ${isGroup ? 'grup' : senderName} ya~ ✅\n` +
             `> Makasih udah respon cepet~ 💕`
         )
 
@@ -316,7 +316,7 @@ async function replyHandler(m, { sock }) {
     } catch (error) {
         console.error('[Lapor replyHandler] Error:', error)
         await m.reply(
-            `⭐ *Itsuki — Lapor Bug!*\n\n` +
+            `⭐ *AKSZYN — Lapor Bug!*\n\n` +
             `Kyaa~ gagal kirim balasannya nih~ 😢\n` +
             `> _${error.message}_`
         )

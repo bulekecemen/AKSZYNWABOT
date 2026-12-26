@@ -52,7 +52,7 @@ async function handler(m, { sock }) {
 
         await sock.sendMessage(m.chat, {
             image: imgBuffer,
-            caption: `🌸 *Tadaaa~! Chat iPhone-nya sudah jadi!* 🌸\n\nGimana? Kelihatan asli kan? Hehe...\n\n> ✨ *Itsuki Stage Production*`
+            caption: `🌸 *Tadaaa~! Chat iPhone-nya sudah jadi!* 🌸\n\nGimana? Kelihatan asli kan? Hehe...\n\n> ✨ *AKSZYN Stage Production*`
         }, { quoted: m })
 
         m.react('✨')

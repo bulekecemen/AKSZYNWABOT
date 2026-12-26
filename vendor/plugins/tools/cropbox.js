@@ -11,14 +11,14 @@
 
   ── Info ─────────────────────────
   ✦ Dibuat       : HsnAi™
-  ✦ Bot          : Itsuki Bot (nakano)
+  ✦ Bot          : AKSZYN Bot (nakano)
   ✦ Cara kerja   : Deteksi pixel hijau terang → cari bounding box →
                    crop area di dalamnya → kirim hasilnya
   ✦ Support      : image (jpg/png/webp), sticker (webp), gif, video (mp4/dll)
   ✦ Video/GIF    : Deteksi kotak dari frame pertama, crop semua frame,
                    output sebagai video mp4 (video) atau gif (gif/stiker animasi)
 
-  「いつき～なかの✨」 Mohon jangan hapus watermark ini
+  「AKSZYN」 Mohon jangan hapus watermark ini
 **/
 
 const sharp = require('sharp')
@@ -247,7 +247,7 @@ async function handler(m, { sock }) {
     if (!mediaType) {
         return m.reply(
             `✂️ *ᴄʀᴏᴘ ʙᴏx* ⭐\n\n` +
-            `> Reply atau kirim media dengan kotak hijau, いつき～なかの✨ crop bagian dalamnya~ 🌸\n\n` +
+            `> Reply atau kirim media dengan kotak hijau, AKSZYN crop bagian dalamnya~ 🌸\n\n` +
             `╭─❖ 「 📋 ᴄᴀʀᴀ ᴘᴀᴋᴀɪ 」\n` +
             `┃ ◦ Gambar kotak hijau di foto/video (pakai fitur annotasi WA)\n` +
             `┃ ◦ Reply medianya dengan \`${prefix}cropbox\`\n` +
@@ -298,7 +298,7 @@ async function handler(m, { sock }) {
             (tooLarge
                 ? `> ⚠️ Hasil crop terlalu besar — kemungkinan gambar dikompres WA sehingga kotak jadi melebar.\n> Coba kirim ulang gambarnya *sebagai dokumen* (📎 → Dokumen) biar tidak dikompres~ 💖\n\n`
                 : `> Ini dia bagian dalamnya~ ✨👑\n`) +
-            `「いつき～なかの✨」`
+            `「AKSZYN」`
 
         if (outputMime === 'video/mp4') {
             await sock.sendMessage(m.chat, {

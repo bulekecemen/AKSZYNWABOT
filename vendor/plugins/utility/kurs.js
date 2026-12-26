@@ -25,7 +25,7 @@ function fmtNum(n) {
 
 async function fetchRates(base) {
     const res = await fetch(`https://open.er-api.com/v6/latest/${encodeURIComponent(base)}`, {
-        headers: { 'User-Agent': 'Itsuki-Bot/1.0' },
+        headers: { 'User-Agent': 'AKSZYN-Bot/1.0' },
         signal: AbortSignal.timeout(10000)
     })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)

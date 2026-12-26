@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aieasemate",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Easemate (/api/v1/ai/easemate).",
+    description: "Endpoint AKSZYN - Easemate (/api/v1/ai/easemate).",
     usage: ".aieasemate <prompt> [q=... message=... text=...]",
     example: ".aieasemate contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/easemate",
     defaultKey: "prompt",
-    title: "いつき～なかの✨ - Easemate",
+    title: "AKSZYN - Easemate",
     usage: ".aieasemate <prompt> [q=... message=... text=...]",
     example: ".aieasemate contoh"
 }

@@ -121,7 +121,7 @@ Haii~! Sebutkan nama foldernya dulu dong~ ✨
         })
     }
 
-    // Build output style Itsuki
+    // Build output style AKSZYN
     let out = ''
     out += `╔══「 ✦ *PLUGIN LIST* ✦ 」\n`
     out += `║  📁 Folder : *${folderName.toUpperCase()}*\n`

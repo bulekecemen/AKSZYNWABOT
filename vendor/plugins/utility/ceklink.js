@@ -56,7 +56,7 @@ async function resolveChain(startUrl) {
             method: 'GET',
             redirect: 'manual',
             headers: {
-                'User-Agent': 'Mozilla/5.0 (compatible; Itsuki-Bot/1.0)',
+                'User-Agent': 'Mozilla/5.0 (compatible; AKSZYN-Bot/1.0)',
                 'Accept': 'text/html,*/*'
             },
             signal: AbortSignal.timeout(10000)

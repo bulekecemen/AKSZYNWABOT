@@ -1,5 +1,5 @@
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
-// 🌟 Itsuki - Top Chat Leaderboard
+// 🌟 AKSZYN - Top Chat Leaderboard
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
 
 const { getDatabase } = require('../../src/lib/database')
@@ -152,7 +152,7 @@ async function handler(m, { sock }) {
     // =========================
     // 🌸 CAPTION ITSUKI STYLE (tetap tag)
     // =========================
-    let txt = `✨ *Itsuki Idol Chat Ranking* ✨
+    let txt = `✨ *AKSZYN Idol Chat Ranking* ✨
 
 💫 "Semua orang di sini bersinar... tapi hanya beberapa yang jadi bintang utama~"
 

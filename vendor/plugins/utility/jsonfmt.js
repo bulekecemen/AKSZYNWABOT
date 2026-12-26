@@ -4,7 +4,7 @@ const pluginConfig = {
     category: 'utility',
     description: 'Pretty-print dan validasi JSON dari teks mentah',
     usage: '.json <teks json> | reply pesan berisi json + .json',
-    example: '.json {"nama":"いつき～なかの✨","level":99}',
+    example: '.json {"nama":"AKSZYN","level":99}',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -61,7 +61,7 @@ async function handler(m) {
             `> \`${m.prefix}json <teks json>\`\n` +
             `> reply pesan berisi JSON + \`${m.prefix}json\`\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
-            `> \`${m.prefix}json {"nama":"いつき～なかの✨","level":99}\`\n` +
+            `> \`${m.prefix}json {"nama":"AKSZYN","level":99}\`\n` +
             `> \`${m.prefix}json [1,2,3,{"a":true}]\``
         )
     }
@@ -79,7 +79,7 @@ async function handler(m) {
             `❌ *ᴊsᴏɴ ᴛɪᴅᴀᴋ ᴠᴀʟɪᴅ*\n\n` +
             `> Teks yang dikirim bukan JSON valid~\n\n` +
             `*ᴄᴏɴᴛᴏʜ ʙᴇɴᴀʀ:*\n` +
-            `> \`{"nama":"いつき～なかの✨"}\`\n` +
+            `> \`{"nama":"AKSZYN"}\`\n` +
             `> \`[1,2,3]\`\n` +
             `> \`"teks"\`\n` +
             `> \`123\`\n` +

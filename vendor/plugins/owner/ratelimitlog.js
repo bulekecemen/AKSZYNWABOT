@@ -133,7 +133,7 @@ async function checkRateLimit(m, sock, db) {
         await m.reply(
             `🚨 *ᴛᴇʀᴅᴇᴛᴇᴋsɪ sᴘᴀᴍ!*\n\n` +
             `Kamu kirim *${count} command* dalam *${settings.windowSec} detik*~\n` +
-            `いつき～なかの✨ bisu-in kamu sementara selama *${settings.muteSec} detik* ya, biar agak santai dulu~ 😅\n\n` +
+            `AKSZYN bisu-in kamu sementara selama *${settings.muteSec} detik* ya, biar agak santai dulu~ 😅\n\n` +
             `> 🌸 Tenang aja, ini cuma sementara kok~`
         ).catch(() => {})
 
@@ -155,7 +155,7 @@ async function checkRateLimit(m, sock, db) {
         await m.reply(
             `⚠️ *ᴘᴇʀɪɴɢᴀᴛᴀɴ~*\n\n` +
             `Hee~ kamu udah kirim *${count} command* dalam *${settings.windowSec} detik* lho!\n` +
-            `Kalau sampai *${settings.maxCommands}x*, いつき～なかの✨ bakal bisu-in kamu sementara ya~ 🌸`
+            `Kalau sampai *${settings.maxCommands}x*, AKSZYN bakal bisu-in kamu sementara ya~ 🌸`
         ).catch(() => {})
     }
 

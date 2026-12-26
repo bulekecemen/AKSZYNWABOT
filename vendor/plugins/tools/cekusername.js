@@ -101,7 +101,7 @@ async function handler(m, { sock }) {
     if (!text) {
         return m.reply(
             `╭┈┈⬡「 🔎 ᴄᴇᴋᴜsᴇʀɴᴀᴍᴇ 」\n` +
-            `┃ Kasih いつき～なかの✨ username yang mau dicek dulu~ ✨\n` +
+            `┃ Kasih AKSZYN username yang mau dicek dulu~ ✨\n` +
             `┃\n` +
             `┃ ᴜsᴀɢᴇ:\n` +
             `┃ ${m.prefix}cekusername <username>\n` +
@@ -154,7 +154,7 @@ async function handler(m, { sock }) {
             `╭┈┈⬡「 ❌ ᴀᴅᴜʜ, ɢᴀɢᴀʟ 」\n` +
             `┃ ${error.message}\n` +
             `┃\n` +
-            `┃ Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~\n` +
+            `┃ Coba lagi ya, AKSZYN janji next take bakal lebih bagus~\n` +
             `╰┈┈┈┈┈┈┈┈⬡`
         )
     }

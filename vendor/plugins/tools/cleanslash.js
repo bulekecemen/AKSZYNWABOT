@@ -370,7 +370,7 @@ async function handler(m, { sock }) {
                 'application/javascript',
                 {
                     caption:
-`💖 Hee~ いつき～なかの✨ udah bersihin kode kamu ya~
+`💖 Hee~ AKSZYN udah bersihin kode kamu ya~
 
 📁 File: ${finalName}.js
 ✨ Jangan lupa jaga kode kamu tetap rapi ya~`
@@ -385,7 +385,7 @@ async function handler(m, { sock }) {
             m,
             {
                 header:
-`💎 Clean Result Itsuki
+`💎 Clean Result AKSZYN
 
 📁 Name: ${finalName}.js`,
                 footer: '✨ Jangan lupa jaga kode kamu tetap rapi ya~'

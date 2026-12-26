@@ -35,7 +35,7 @@ async function handler(m, { sock }) {
 
         const json = {
             'sticker-pack-id': 'whatsapp',
-            'sticker-pack-name': 'Itsuki',
+            'sticker-pack-name': 'AKSZYN',
             'sticker-pack-publisher': 'SeaPRST',
             'android-app-store-link': 'https://whatsapp.com',
             'ios-app-store-link': 'https://whatsapp.com/ios',

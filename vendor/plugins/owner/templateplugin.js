@@ -4,7 +4,7 @@
 // Owner only
 //
 // Pemakaian:
-//   .templateplugin                              -> template standar (WM Itsuki)
+//   .templateplugin                              -> template standar (WM AKSZYN)
 //   .templateplugin tiktok                       -> nama plugin langsung terisi
 //   .templateplugin tiktok wm Budi | github.com/budi/repo
 //                                                -> + blok WM pembuat asli (opsional)
@@ -51,7 +51,7 @@ async function handler(m, { sock }) {
     if (!config.isOwner(m.sender)) {
         return m.reply(
             `🎤 *ʙᴀᴄᴋsᴛᴀɢᴇ ᴏɴʟʏ~*\n\n` +
-            `> Maaf yaa, ruang ganti ini khusus staff いつき～なかの✨ doang~ 🎀\n` +
+            `> Maaf yaa, ruang ganti ini khusus staff AKSZYN doang~ 🎀\n` +
             `> Bukan buat penonton~ ✨`
         )
     }
@@ -77,7 +77,7 @@ async function handler(m, { sock }) {
         if (!wmRaw) {
             return m.reply(
                 `🔖 *ᴡᴍ ᴀsʟɪ* ✨\n\n` +
-                `> いつき～なかの✨ butuh nama pembuat aslinya dulu dong~ ✨\n\n` +
+                `> AKSZYN butuh nama pembuat aslinya dulu dong~ ✨\n\n` +
                 `> ${prefix}templateplugin <nama> wm <Pembuat> | <Sumber>\n\n` +
                 `*ᴄᴏɴᴛᴏʜ:*\n` +
                 `> ${prefix}templateplugin tiktok wm Budi | github.com/budi/repo\n\n` +
@@ -98,7 +98,7 @@ async function handler(m, { sock }) {
             `\n╭┈┈⬡「 🔖 ᴏʀɪɢɪɴᴀʟ ᴡᴍ 」\n` +
             `┊ ✧ Original By : ${wmBy || '-'}\n` +
             (wmSrc ? `┊ ✧ Source      : ${wmSrc}\n` : '') +
-            `┊ ✧ Adapted For : Itsuki Bot (CJS)\n` +
+            `┊ ✧ Adapted For : AKSZYN Bot (CJS)\n` +
             `┊ ✧ Adapted By  : ${AUTHOR}\n` +
             `┊ ⚠ Kredit pembuat asli jangan dihapus\n` +
             `╰┈┈┈┈┈┈┈┈⬡\n`
@@ -110,13 +110,13 @@ async function handler(m, { sock }) {
     // karena dibungkus String.raw. Makanya kode di dalamnya pakai string biasa + '\n'.
     // ============================================================
     const template = String.raw`/**
-╭┈┈⬡「  Itsuki Nakano MD 」
+╭┈┈⬡「  AKSZYN MD 」
 ┊ ✧ Name     : ${PLUGIN}
 ┊ ✧ Category : general
 ┊ ✧ Author   : ${AUTHOR}
 ┊ ✧ Version  : 1.0.0
 ┊ ✧ Created  : ${TODAY}
-┊ ✧ Base     : Itsuki Bot (CJS)
+┊ ✧ Base     : AKSZYN Bot (CJS)
 ╰┈┈┈┈┈┈┈┈⬡
 ${ORIGINAL_WM}**/
 
@@ -128,7 +128,7 @@ ${ORIGINAL_WM}**/
 // - (m, { conn, text, usedPrefix }) -> (m, { sock }) ; prefix pakai m.prefix
 // - conn.sendMessage / conn.reply   -> sock.sendMessage / m.reply
 // - m.reply(txt, null, { ... })     -> m.reply(txt, { ... })  (cuma 2 argumen)
-// - ubah teks balasan ke gaya Itsuki (nada idol, "いつき～なかの✨", "ya~", 🎤✨)
+// - ubah teks balasan ke gaya AKSZYN (nada idol, "AKSZYN", "ya~", 🎤✨)
 // - jangan hapus kredit pembuat asli di header
 // ============================================================
 
@@ -201,7 +201,7 @@ async function handler(m, ctx) {
     if (!text && !hasMedia) {
         return m.reply(
             '📦 *${PLUGIN_SC}* 🎤\n\n' +
-            '> いつき～なかの✨ butuh input dulu dong~ ✨\n\n' +
+            '> AKSZYN butuh input dulu dong~ ✨\n\n' +
             '> ' + prefix + '${PLUGIN} <args>\n\n' +
             '*ᴄᴏɴᴛᴏʜ:*\n' +
             '> ' + prefix + '${PLUGIN} halo'
@@ -228,7 +228,7 @@ async function handler(m, ctx) {
         // Contoh pemakaian lain (hapus yang gak dipakai):
         // await sock.sendMessage(m.chat, { image: buffer, caption: 'Nih~' }, { quoted: m })
         // await sock.sendMessage(m.chat, { video: buffer, caption: 'Nih~' }, { quoted: m })
-        // await sock.sendImageAsSticker(m.chat, buffer, m, { packname: 'Itsuki', author: 'いつき～なかの✨' })
+        // await sock.sendImageAsSticker(m.chat, buffer, m, { packname: 'AKSZYN', author: 'AKSZYN' })
         // await m.reply('Halo @' + m.sender.split('@')[0], { mentions: [m.sender] })
         // const meta = m.groupMetadata // info grup (khusus di grup)
         //
@@ -237,7 +237,7 @@ async function handler(m, ctx) {
         // db.setGroup(m.chat, { ...grup, fiturku: true })
         // db.getAllUsers() balikin plain object -> pakai Object.values(), bukan .filter()
 
-        const hasil = 'いつき～なかの✨ udah proses: ' + (text || mime)
+        const hasil = 'AKSZYN udah proses: ' + (text || mime)
 
         await m.react('✅')
 
@@ -254,7 +254,7 @@ async function handler(m, ctx) {
         return m.reply(
             '❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n' +
             '> ' + error.message + '\n\n' +
-            '> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~'
+            '> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~'
         )
     }
 }

@@ -1,5 +1,5 @@
 /**
- * ✦ Itsuki — TempMail
+ * ✦ AKSZYN — TempMail
  * ✦ Category: Tools
  */
 

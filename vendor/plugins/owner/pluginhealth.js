@@ -24,7 +24,7 @@ const REQUIRED_EXPORTS = ['config', 'handler']
 const REQUIRED_CONFIG_FIELDS = ['name', 'category']
 const VALID_SUBCOMMANDS = ['all', 'fail', 'ok', 'full', 'cat', 'check']
 
-// ---------- style helpers (Itsuki) ----------
+// ---------- style helpers (AKSZYN) ----------
 
 const HEADER = '╭─❖ *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ • ᴘʟᴜɢɪɴ ʜᴇᴀʟᴛʜ* ❖─╮'
 const FOOTER = '╰───────────────────╯'
@@ -52,7 +52,7 @@ function classifyRequireError(e) {
 function renderHelp(prefix) {
     return `${HEADER}\n\n` +
         `⭐ Eh, formatnya kurang tepat nih~\n` +
-        `Aku, Itsuki, gak ngerti maksudnya kalau cuma \`${prefix}ph\` doang 🌸\n\n` +
+        `Aku, AKSZYN, gak ngerti maksudnya kalau cuma \`${prefix}ph\` doang 🌸\n\n` +
         `✦ \`${prefix}ph all\`\n` +
         `   Scan semua plugin, summary + detail error/warning\n\n` +
         `✦ \`${prefix}ph fail\`\n` +
@@ -220,7 +220,7 @@ function renderSummary(results, prefix) {
     const warnList = results.filter(r => r.status === 'warn')
 
     let out = `${HEADER}\n\n`
-    out += `⭐ Selesai discan~ Ini laporannya dari aku, いつき～なかの✨! 🌸\n\n`
+    out += `⭐ Selesai discan~ Ini laporannya dari aku, AKSZYN! 🌸\n\n`
     out += `┌ 📦 Total  : ${total} plugin\n`
     out += `├ ✅ Sehat  : ${ok}\n`
     out += `├ ⚠️ Warning: ${warn}\n`

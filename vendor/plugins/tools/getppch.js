@@ -27,7 +27,7 @@ async function handler(m, { sock }) {
             `\`${m.prefix}getppch https://whatsapp.com/channel/xxx\`\n` +
             `\`${m.prefix}getppch 120363xxx@newsletter\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap ambilkan PP channel buat kamu~ 🌸`
+            `> 💖 AKSZYN siap ambilkan PP channel buat kamu~ 🌸`
         )
     }
 
@@ -58,7 +58,7 @@ async function handler(m, { sock }) {
             `> Gunakan link channel atau JID yang valid ya~ ✨\n` +
             `> Contoh link: \`https://whatsapp.com/channel/xxx\`\n` +
             `> Contoh JID: \`120363xxx@newsletter\`\n\n` +
-            `> いつき～なかの✨ sayang kamu~ tapi inputnya harus bener dulu~ 🌸`
+            `> AKSZYN sayang kamu~ tapi inputnya harus bener dulu~ 🌸`
         )
     }
 
@@ -91,8 +91,8 @@ async function handler(m, { sock }) {
             `│ 📊 *Status:* ${meta.state || '-'}\n` +
             `└─────────────────\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨\n` +
-            `> 「 *いつき～なかの✨* 」\n` +
+            `🌸 *AKSZYN Bot* ✨\n` +
+            `> 「 *AKSZYN* 」\n` +
             `> Ini PP channel-nya~ 💖⭐`
 
         await sock.sendMessage(
@@ -109,7 +109,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || err?.toString() || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

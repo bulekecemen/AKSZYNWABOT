@@ -4,7 +4,7 @@ const pluginConfig = {
     category: 'tools',
     description: 'Buat fake contact card dengan nama dan nomor custom.',
     usage: '.fkontak <nomor>,<nama>',
-    example: '.fkontak 628123456789,Itsuki',
+    example: '.fkontak 628123456789,AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -22,7 +22,7 @@ async function handler(m, { sock }) {
                 `❓ *Cara pakai:*\n\n` +
                 `> \`${m.prefix}fkontak <nomor>,<nama>\`\n\n` +
                 `*Contoh:*\n` +
-                `> \`${m.prefix}fkontak 628123456789,Itsuki\``
+                `> \`${m.prefix}fkontak 628123456789,AKSZYN\``
             )
         }
 
@@ -33,7 +33,7 @@ async function handler(m, { sock }) {
             return m.reply(
                 `❌ Format salah!\n\n` +
                 `Gunakan: \`${m.prefix}fkontak <nomor>,<nama>\`\n` +
-                `Contoh : \`${m.prefix}fkontak 628123456789,Itsuki\``
+                `Contoh : \`${m.prefix}fkontak 628123456789,AKSZYN\``
             )
         }
 

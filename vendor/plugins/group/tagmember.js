@@ -46,7 +46,7 @@ async function handler(m, { sock }) {
             .map(p => `> @${getParticipantJid(p).split('@')[0]}`)
             .join('\n')
 
-        // Style Border ala Itsuki
+        // Style Border ala AKSZYN
         const topBorder = '╔═══════════════════╗'
         const midBorder = '╠═══════════════════╣'
         const bottomBorder = '╚═══════════════════╝'

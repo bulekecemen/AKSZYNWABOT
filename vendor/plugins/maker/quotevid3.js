@@ -526,7 +526,7 @@ async function handler(m, { sock }) {
     if (!text) {
         return m.reply(
             `🎬 *ǫᴜᴏᴛᴇ ᴠɪᴅ ɪᴍᴘᴀᴄᴛ* 🎤\n\n` +
-            `> いつき～なかの✨ butuh teksnya dulu dong~ ✨\n\n` +
+            `> AKSZYN butuh teksnya dulu dong~ ✨\n\n` +
             `> ${m.prefix}quotevid3 <teks>\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
             `> ${m.prefix}quotevid3 Halo Guys`
@@ -537,7 +537,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ᴛᴇᴋsɴʏᴀ ᴋᴀɴᴛᴏʀ ᴋᴇᴘᴀɴᴊᴀɴɢᴀɴ*\n\n` +
             `> Maksimal ${MAX_TEXT_LENGTH} karakter ya~ (kamu: ${text.length})\n\n` +
-            `> Dipendekin dulu ya, いつき～なかの✨ tungguin~ 🎤`
+            `> Dipendekin dulu ya, AKSZYN tungguin~ 🎤`
         )
     }
 
@@ -555,7 +555,7 @@ async function handler(m, { sock }) {
         await sock.sendMessage(m.chat, {
             video: buffer,
             mimetype: 'video/mp4',
-            caption: `✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n> Nih video quote-nya, いつき～なかの✨ udah bikinin~ 🌸`
+            caption: `✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n> Nih video quote-nya, AKSZYN udah bikinin~ 🌸`
         }, { quoted: m })
 
         await m.react('✅')
@@ -567,7 +567,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> ${error?.message || error}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`
         )
     }
 }

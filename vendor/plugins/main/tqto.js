@@ -507,7 +507,7 @@ function drawFooter(ctx, botName, version) {
     ctx.fillStyle = COLORS.whiteFade
     ctx.textAlign = 'left'
     ctx.globalAlpha = 0.7
-    ctx.fillText(`✦ Inspired by Itsuki Nakano  ·  Quintessential Quintuplets`, 80, fy)
+    ctx.fillText(`✦ Inspired by AKSZYN  ·  Quintessential Quintuplets`, 80, fy)
 
     ctx.fillStyle = COLORS.gold
     ctx.textAlign = 'center'
@@ -565,7 +565,7 @@ const TQTO_HTML = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TQTO — Itsuki Nakano Bot</title>
+<title>TQTO — AKSZYN Bot</title>
 <style>
 :root{--bg:#050008;--pink:#ff2d8f;--pinkL:#ff6bbd;--purple:#c026d3;--purpleL:#e879f9;--cyan:#00f5ff;--gold:#ffd700;--dim:rgba(255,255,255,.45);
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -780,21 +780,21 @@ h1{font-size:50px;margin-top:8px}
       <div class="lbl">★ CREATOR</div>
       <h2>__MAIN__</h2>
       <p>CREATOR &amp; OWNER UTAMA</p>
-      <small>Founder &amp; Version Creator</small><div class="chips"><b>★ FOUNDER</b><b>Nakano™</b><b>OWNER UTAMA</b></div>
+      <small>Founder &amp; Version Creator</small><div class="chips"><b>★ FOUNDER</b><b>AKSZYN™</b><b>OWNER UTAMA</b></div>
     </div>
   </div>
 
   <div class="row">
     <div class="pc" style="--c:var(--purpleL)"><div class="av" data-up="1" data-k="Max"><svg viewBox="0 0 100 100"><rect width="100" height="100" style="fill:var(--c);opacity:.28"/><circle cx="50" cy="40" r="17" fill="#fff" opacity=".85"/><path d="M14 100c0-24 15-36 36-36s36 12 36 36z" fill="#fff" opacity=".85"/></svg><img alt=""></div><div class="tx"><i>Owner</i><b>__O1__</b><span>Owner</span></div></div>
     <div class="pc" style="--c:var(--purpleL)"><div class="av" data-up="1" data-k="Willz"><svg viewBox="0 0 100 100"><rect width="100" height="100" style="fill:var(--c);opacity:.28"/><circle cx="50" cy="40" r="17" fill="#fff" opacity=".85"/><path d="M14 100c0-24 15-36 36-36s36 12 36 36z" fill="#fff" opacity=".85"/></svg><img alt=""></div><div class="tx"><i>Owner</i><b>__O2__</b><span>Owner</span></div></div>
-    <div class="pc" style="--c:var(--cyan)"><div class="av" style="cursor:default"><svg viewBox="0 0 100 100"><rect width="100" height="100" style="fill:var(--c);opacity:.2"/><rect x="30" y="30" width="40" height="40" rx="6" fill="none" style="stroke:var(--c)" stroke-width="4"/><path d="M40 20v10M60 20v10M40 70v10M60 70v10M20 40h10M20 60h10M70 40h10M70 60h10" style="stroke:var(--c)" stroke-width="4" fill="none"/></svg></div><div class="tx"><i>Developer</i><b>Nakano™</b><span>Tim Pengembang Itsuki Nakano Bot</span></div></div>
+    <div class="pc" style="--c:var(--cyan)"><div class="av" style="cursor:default"><svg viewBox="0 0 100 100"><rect width="100" height="100" style="fill:var(--c);opacity:.2"/><rect x="30" y="30" width="40" height="40" rx="6" fill="none" style="stroke:var(--c)" stroke-width="4"/><path d="M40 20v10M60 20v10M40 70v10M60 70v10M20 40h10M20 60h10M70 40h10M70 60h10" style="stroke:var(--c)" stroke-width="4" fill="none"/></svg></div><div class="tx"><i>Developer</i><b>AKSZYN™</b><span>Tim Pengembang AKSZYN Bot</span></div></div>
   </div>
 
   <div class="grid">
     <div class="pn" style="--c:var(--gold)"><h3>🕊 MAIN FOUNDATION</h3><ul>
       <li>Allah SWT<em>The Creator</em></li><li>Agama Islam<em>Way of Life</em></li><li>Open Source Community</li></ul></div>
     <div class="pn" style="--c:var(--pink)"><h3>🌠 INSPIRATION</h3><ul>
-      <li>いつき～なかの✨ Itsuki Nakano<em>The Brightest Assistent</em></li><li>Itsuki Nakano<em>Main Concept</em></li><li>Negi Haruba<em>Original Author</em></li></ul></div>
+      <li>AKSZYN<em>The Brightest Assistent</em></li><li>AKSZYN<em>Main Concept</em></li><li>Negi Haruba<em>Original Author</em></li></ul></div>
     <div class="pn" style="--c:var(--cyan)"><h3>💻 BUILT WITH</h3><ul>
       <li>Node.js<em>Runtime</em></li><li>Baileys<em>WA Library</em></li><li>JavaScript<em>Language</em></li><li>Axios<em>HTTP Client</em></li></ul></div>
     <div class="pn" style="--c:var(--purpleL)"><h3>🌐 SERVICES &amp; THANKS</h3><ul>
@@ -804,7 +804,7 @@ h1{font-size:50px;margin-top:8px}
   <div class="quote"><p>“Aku menyukai semua orang yang menyukaiku”</p><span>— ITSUKI NAKANO —</span></div>
 </div>
 
-<div class="foot"><span>✦ Inspired by Itsuki Nakano · Itsuki Nakano</span><b>★</b><span>Itsuki Nakano Bot · v__VER__</span></div>
+<div class="foot"><span>✦ Inspired by AKSZYN · AKSZYN</span><b>★</b><span>AKSZYN Bot · v__VER__</span></div>
 </div></div>
 <script>
 (function(){
@@ -1025,7 +1025,7 @@ async function sendTqtoHtml(sock, m, db, botName, version) {
     try {
         const { AIRich } = require('nakano')
         if (typeof AIRich !== 'function') throw new Error('AIRich tidak tersedia')
-        const rich = new AIRich(sock).setTitle('🌸 ' + botName).setFooter('Credits • Inspired by Itsuki Nakano')
+        const rich = new AIRich(sock).setTitle('🌸 ' + botName).setFooter('Credits • Inspired by AKSZYN')
         try { await rich.send(m.chat, { quoted: m, bypassDownload: false }) }
         catch { rich.addText('Memuat...', { id: 'tqto_load' }); await rich.send(m.chat, { quoted: m, bypassDownload: false }) }
         rich.addSection({ view_model: { __typename: 'GenAISingleLayoutViewModel', primitive: { __typename: 'GenAIaeacdsnwHtmlPrimitive', trusted_sources: [trustedUrl, 'https://wa.me'], payload: html } } })
@@ -1037,9 +1037,9 @@ async function sendTqtoHtml(sock, m, db, botName, version) {
 }
 
 async function handler(m, { sock, db }) {
-    const botName   = config.bot?.name    || 'Itsuki Nakano Bot'
+    const botName   = config.bot?.name    || 'AKSZYN Bot'
     const version   = config.bot?.version || '1.0.0'
-    const developer = 'Nakano–OFC'
+    const developer = 'AKSZYN–OFC'
 
     // prioritas: .settqto (db tqtoVariant 1/2/3) → config.tqto.style → config.bot.tqtoStyle
     const fallbackStyle = v3Cfg().style || config.bot?.tqtoStyle || 'v1'
@@ -1096,7 +1096,7 @@ async function handler(m, { sock, db }) {
                 color: COLORS.cyan,
                 icon: 'chip',
                 entries: [
-                    { name: 'Nakano™', role: 'Tim Pengembang Itsuki Nakano Bot' },
+                    { name: 'AKSZYN™', role: 'Tim Pengembang AKSZYN Bot' },
                 ]
             },
         ]
@@ -1112,7 +1112,7 @@ async function handler(m, { sock, db }) {
                 caption:
                     `✨ *${botName} — CREDITS*\n\n` +
                     `> Terima kasih sudah menjadi bagian dari perjalanan ini~ ❤️\n` +
-                    `> _"Aku menyukai semua orang yang menyukaiku"_ — Itsuki Nakano`,
+                    `> _"Aku menyukai semua orang yang menyukaiku"_ — AKSZYN`,
                 contextInfo: {
                     forwardingScore: 999,
                     isForwarded: true,
@@ -1146,8 +1146,8 @@ async function handler(m, { sock, db }) {
     txt += `╰───────────────\n\n`
 
     txt += `╭─「 🌠 *INSPIRATION* 」\n`
-    txt += `│ ✦ * Itsuki Nakano* (The Brightest Assistent)\n`
-    txt += `│ ✦ *Itsuki Nakano* (Main Concept)\n`
+    txt += `│ ✦ * AKSZYN* (The Brightest Assistent)\n`
+    txt += `│ ✦ *AKSZYN* (Main Concept)\n`
     txt += `│ ✦ *Negi Haruba* (Original Author)\n`
     txt += `╰───────────────\n\n`
 
@@ -1166,7 +1166,7 @@ async function handler(m, { sock, db }) {
     txt += `╰───────────────\n\n`
 
     txt += `╭─「 💖 *SPECIAL THANKS* 」\n`
-    txt += `│ • *Nakano™* (Tim Pengembang Itsuki Nakano Bot)\n`
+    txt += `│ • *AKSZYN™* (Tim Pengembang AKSZYN Bot)\n`
     txt += `│ • *Semua Tester* (Bug Hunter)\n`
     txt += `│ • *User Setia* (Usage)\n`
     txt += `│ • *Open Source Community*\n`
@@ -1219,7 +1219,7 @@ async function handler(m, { sock, db }) {
         }
         await sock.sendMessage(m.chat, {
             image: thumbBuffer,
-            caption: `✨ *BIG THANKS FROM - ${botName}*\n> Inspired by Itsuki Nakano • v${version}`,
+            caption: `✨ *BIG THANKS FROM - ${botName}*\n> Inspired by AKSZYN • v${version}`,
             contextInfo
         }, { quoted: fakeQuoted })
     }

@@ -121,7 +121,7 @@ async function handler(m, { sock }) {
     await m.react('🕕')
     await m.reply(
         config.messages?.wait ||
-        '🕕 Tunggu bentar ya~ いつき～なかの✨ lagi mengambil screenshot… ♡'
+        '🕕 Tunggu bentar ya~ AKSZYN lagi mengambil screenshot… ♡'
     )
 
     try {
@@ -135,7 +135,7 @@ async function handler(m, { sock }) {
         const saluranName =
             config.saluran?.name ||
             config.bot?.name ||
-            'Itsuki Bot'
+            'AKSZYN Bot'
 
         await sock.sendMessage(
             m.chat,
@@ -146,7 +146,7 @@ async function handler(m, { sock }) {
                     `> URL: ${parsed.href}\n` +
                     `> Mode: ${mobile ? 'Mobile' : 'Desktop'}\n` +
                     `> Full Page: ${fullPage ? 'Yes' : 'No'}\n\n` +
-                    `> ✦ Itsuki Bot ♡`,
+                    `> ✦ AKSZYN Bot ♡`,
                 contextInfo: {
                     forwardingScore: 9999,
                     isForwarded: true,

@@ -10,7 +10,7 @@ const pluginConfig = {
     name: 'smeme',
     alias: ['memesticker', 'memes'],
     category: 'sticker',
-    description: 'Bikin sticker meme kece bareng いつき～なかの✨-chan!',
+    description: 'Bikin sticker meme kece bareng AKSZYN-chan!',
     usage: '.smeme <atas>|<bawah>',
     example: '.smeme Kamu|Wibu Ya?',
     isOwner: false,
@@ -255,7 +255,7 @@ async function addWatermark(buffer, customLeft = null) {
     ctx.textBaseline = 'bottom'
 
     const leftText  = customLeft || 'SeaPRST || Died100'
-    const rightText = 'Itsuki Bot'
+    const rightText = 'AKSZYN Bot'
 
     const rightW = ctx.measureText(rightText).width
 
@@ -333,7 +333,7 @@ async function handler(m, { sock, db }) {
         m.react('✅')
 
         await sock.sendImageAsSticker(m.chat, finalBuffer, m, {
-            packname: '💖 Itsuki Bot 💖',
+            packname: '💖 AKSZYN Bot 💖',
             author: 'B-Komachi Production'
         })
 

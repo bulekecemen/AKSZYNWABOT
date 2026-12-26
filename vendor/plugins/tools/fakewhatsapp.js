@@ -49,7 +49,7 @@ async function handler(m, { sock }) {
     if (command === 'addfakewa') {
         if (!text || text.startsWith('.')) {
             return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 ❗ INPUT SALAH 」
 ┃ Masukkan teks fake!
@@ -64,7 +64,7 @@ async function handler(m, { sock }) {
         saveDB(db)
 
         return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 ✅ BERHASIL 」
 ┃ Fake berhasil ditambahkan!
@@ -79,7 +79,7 @@ async function handler(m, { sock }) {
     if (command === 'delfakewa') {
         if (!text) {
             return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 ❗ INPUT KURANG 」
 ┃ Masukkan index / teks!
@@ -102,7 +102,7 @@ async function handler(m, { sock }) {
             saveDB(db)
 
             return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 🗑️ DIHAPUS 」
 ┃ Data berhasil dihapus
@@ -120,7 +120,7 @@ async function handler(m, { sock }) {
         saveDB(db)
 
         return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 🗑️ DIHAPUS 」
 ┃ Data berhasil dihapus
@@ -134,7 +134,7 @@ async function handler(m, { sock }) {
     if (command === 'listfakewa') {
         if (!db.length) {
             return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 📋 LIST 」
 ┃ Belum ada data fake WA
@@ -145,7 +145,7 @@ async function handler(m, { sock }) {
         const list = db.map((v, i) => `┃ ${i + 1}. ${v}`).join('\n')
 
         return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 📋 LIST DATA 」
 ${list}
@@ -157,7 +157,7 @@ ${list}
     if (command === 'sendfakewa') {
         if (!text) {
             return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 ❗ FORMAT SALAH 」
 ┃ Format:
@@ -185,7 +185,7 @@ ${list}
             await sock.sendMessage(target, { text: fake })
 
             return m.reply(
-`🌸 *Itsuki Fake WA*
+`🌸 *AKSZYN Fake WA*
 
 ╭┈┈⬡「 ✅ TERKIRIM 」
 ┃ Berhasil kirim ke:

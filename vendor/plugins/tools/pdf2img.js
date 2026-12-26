@@ -87,7 +87,7 @@ async function handler(m, { sock }) {
             `『 ⚠️ ᴍɪssɪɴɢ ᴅᴇᴘᴇɴᴅᴇɴᴄʏ 』✦✦✦\n\n` +
             `mupdf gagal dimuat: ${e.message}\n` +
             `Jalankan: \`npm install mupdf\`\n\n` +
-            `いつき～なかの✨ nunggu sampai siap ya~ 🌸`
+            `AKSZYN nunggu sampai siap ya~ 🌸`
         )
     }
 
@@ -102,7 +102,7 @@ async function handler(m, { sock }) {
             `╰┈┈⬡\n\n` +
             `💖 *Cara pakai:*\n` +
             `\`${m.prefix}pdf2img 1-10\` (reply PDF)\n\n` +
-            `いつき～なかの✨ selalu ada buat kamu~ 🌸`
+            `AKSZYN selalu ada buat kamu~ 🌸`
         )
     }
 
@@ -120,7 +120,7 @@ async function handler(m, { sock }) {
             `『 ⏳ ᴍᴇʀᴇɴᴅᴇʀ 』✦✦✦\n\n` +
             `📄 Total halaman: *${totalPages}*\n` +
             `🖼️ Merender halaman: *${start}-${end}*\n\n` +
-            `Sabar ya, いつき～なかの✨ lagi kerjain~ 💖`
+            `Sabar ya, AKSZYN lagi kerjain~ 💖`
         )
 
         const mediaList = []
@@ -149,7 +149,7 @@ async function handler(m, { sock }) {
             m.react('❌')
             return m.reply(
                 `『 ❌ ɢᴀɢᴀʟ 』✦✦✦\n\n` +
-                `いつき～なかの✨ gak berhasil render halamannya 😢\n` +
+                `AKSZYN gak berhasil render halamannya 😢\n` +
                 `Coba lagi ya~`
             )
         }
@@ -161,7 +161,7 @@ async function handler(m, { sock }) {
                 caption:
                     `『 ✅ sᴇʟᴇsᴀɪ 』✦✦✦\n\n` +
                     `📑 Halaman: *${start}*\n\n` +
-                    `いつき～なかの✨ selalu ada buat kamu~ 🌸`
+                    `AKSZYN selalu ada buat kamu~ 🌸`
             }, { quoted: m })
             m.react('✅')
             return
@@ -214,7 +214,7 @@ async function handler(m, { sock }) {
                 `『 ✅ sᴇʟᴇsᴀɪ 』✦✦✦\n\n` +
                 `📄 Total: *${mediaList.length}* halaman\n` +
                 `📑 Range: *${start}-${end}*\n\n` +
-                `✨ Enjoy~ いつき～なかの✨ selalu ada buat kamu 💖`
+                `✨ Enjoy~ AKSZYN selalu ada buat kamu 💖`
             )
             m.react('✅')
 
@@ -239,7 +239,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 ❌ ᴇʀʀᴏʀ 』✦✦✦\n\n` +
             `${err.message}\n\n` +
-            `いつき～なかの✨ coba lagi nanti ya~ 😢`
+            `AKSZYN coba lagi nanti ya~ 😢`
         )
     }
 }

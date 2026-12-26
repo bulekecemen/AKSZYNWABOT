@@ -4,7 +4,7 @@ const pluginConfig = {
     name: 'tagall',
     alias: ['all', 'everyone'],
     category: 'group',
-    description: 'Tag semua member grup kecuali bot & pengirim, dengan info pengumuman (pengirim di-mention, style Itsuki)',
+    description: 'Tag semua member grup kecuali bot & pengirim, dengan info pengumuman (pengirim di-mention, style AKSZYN)',
     usage: '.tagall <pesan>',
     example: '.tagall Halo semua!',
     isOwner: false,
@@ -51,7 +51,7 @@ async function handler(m, { sock }) {
         // Gabungkan mentions (pengirim + member)
         const allMentions = [senderId, ...memberMentions]
 
-        // Border & style Itsuki Idol (lebih rapi)
+        // Border & style AKSZYN Idol (lebih rapi)
         const topBorder = '╔═══════════════════╗'
         const midBorder = '╠═══════════════════╣'
         const bottomBorder = '╚═══════════════════╝'

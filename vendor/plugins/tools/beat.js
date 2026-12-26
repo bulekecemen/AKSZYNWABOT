@@ -48,7 +48,7 @@ async function handler(m, { sock }) {
         return m.reply(
             '╭─❖ *ʙᴇᴀᴛ ᴅᴇᴛᴇᴄᴛᴏʀ* 🎵\n' +
             '┃\n' +
-            '┃  いつき～なかの✨ butuh file audio buat dianalisis~\n' +
+            '┃  AKSZYN butuh file audio buat dianalisis~\n' +
             '┃  Reply ke pesan audio terus ketik\n' +
             `┃  *${m.prefix}beat* ya! ✨\n` +
             '┃\n' +
@@ -212,7 +212,7 @@ async function handler(m, { sock }) {
             '┃\n' +
             `┃  ${error.message}\n` +
             '┃\n' +
-            '┃  Coba lagi ya~ いつき～なかの✨ janji\n' +
+            '┃  Coba lagi ya~ AKSZYN janji\n' +
             '┃  next take bakal lebih bagus! 🌸\n' +
             '╰─❖'
         )

@@ -18,8 +18,8 @@ const pluginConfig = {
 
 const FOOTER =
     `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-    `🌸 savebotch • Itsuki Bot\n` +
-    `「 いつき～なかの✨ 」`
+    `🌸 savebotch • AKSZYN Bot\n` +
+    `「 AKSZYN 」`
 
 function getRegisteredChannels(db) {
     return db.setting('savebotchChannels') || []
@@ -201,7 +201,7 @@ async function handler(m, { sock }) {
         `💫 *Contoh:*\n` +
         `\`${m.prefix}savebotch add https://whatsapp.com/channel/0029VaXXXXXXXXXXXXXX\`\n\n` +
         `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-        `> 💖 いつき～なかの✨ siap jagain saluran kamu~ 🌸`
+        `> 💖 AKSZYN siap jagain saluran kamu~ 🌸`
     )
 }
 

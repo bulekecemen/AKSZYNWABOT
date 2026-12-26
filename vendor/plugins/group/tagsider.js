@@ -26,7 +26,7 @@ async function handler(m, { sock }) {
 
         if (!fs.existsSync(DB_PATH)) {
             return m.reply(
-`🌸 *Itsuki Notice* 🌸
+`🌸 *AKSZYN Notice* 🌸
 
 🥺 Yah... databasenya belum ada...
 👉 Gunakan *.resetsider* dulu ya~
@@ -107,7 +107,7 @@ Semua member aktif dong?!
             .join('\n')
 
         const message =
-`╭━━━『 🌸 *いつき～なかの✨ Calling You~* 🌸 』━━━
+`╭━━━『 🌸 *AKSZYN Calling You~* 🌸 』━━━
 │
 │ 🥺 *Pesan:*
 │ ${pesanUser}

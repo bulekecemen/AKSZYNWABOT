@@ -7,7 +7,7 @@ const pluginConfig = {
     category: 'tools',
     description: 'Buat link WhatsApp wa.me dengan nomor dan pesan otomatis',
     usage: '.wame <nomor/tag> <pesan>',
-    example: '.wame 621234567890 Itsuki',
+    example: '.wame 621234567890 AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -24,15 +24,15 @@ async function handler(m, { sock }) {
         // Wajib ada pesan
         if (args.length === 0) {
             return await m.reply(
-                `✨ *Itsuki — WhatsApp Link Generator* ✨\n\n` +
+                `✨ *AKSZYN — WhatsApp Link Generator* ✨\n\n` +
                 `Eeh~ Jangan lupa pesannya dong! ><\n` +
-                `Masa mau kirim link kosong? いつき～なかの✨ nggak mau~ 🌟\n\n` +
+                `Masa mau kirim link kosong? AKSZYN nggak mau~ 🌟\n\n` +
                 `*Format:*\n` +
                 `› \`${m.prefix}wame 621234567890 pesan\`\n` +
                 `› \`${m.prefix}wame pesan\` _(nomor kamu sendiri)_\n` +
                 `› \`${m.prefix}wame @tag pesan\`\n\n` +
                 `*Contoh:*\n` +
-                `› \`${m.prefix}wame 621234567890 Itsuki\`\n` +
+                `› \`${m.prefix}wame 621234567890 AKSZYN\`\n` +
                 `› \`${m.prefix}wame Yuk gabung!\`\n` +
                 `› \`${m.prefix}wame @tag Halo kak~\``
             )
@@ -69,9 +69,9 @@ async function handler(m, { sock }) {
         // Validasi nomor
         if (!/^\d{7,15}$/.test(targetNumber)) {
             return await m.reply(
-                `✨ *Itsuki — WhatsApp Link Generator* ✨\n\n` +
+                `✨ *AKSZYN — WhatsApp Link Generator* ✨\n\n` +
                 `Aah~ Nomornya nggak valid dong! ><\n` +
-                `いつき～なかの✨ nggak bisa buatin link kalau nomornya salah~ 🌟\n\n` +
+                `AKSZYN nggak bisa buatin link kalau nomornya salah~ 🌟\n\n` +
                 `*Format:*\n` +
                 `› \`${m.prefix}wame 621234567890 pesan\`\n` +
                 `› \`${m.prefix}wame pesan\` _(nomor kamu sendiri)_\n` +
@@ -82,10 +82,10 @@ async function handler(m, { sock }) {
         // Validasi pesan wajib ada isinya
         if (!messageText) {
             return await m.reply(
-                `✨ *Itsuki — WhatsApp Link Generator* ✨\n\n` +
+                `✨ *AKSZYN — WhatsApp Link Generator* ✨\n\n` +
                 `Eeh~ Pesannya mana? Jangan dikosongkan dong~ ><\n\n` +
                 `*Contoh:*\n` +
-                `› \`${m.prefix}wame ${targetNumber} Itsuki\``
+                `› \`${m.prefix}wame ${targetNumber} AKSZYN\``
             )
         }
 
@@ -99,14 +99,14 @@ async function handler(m, { sock }) {
         const saluranName = config.saluran?.name || config.bot?.name || 'Ourin-AI'
 
         const infoText =
-            `✨ *Itsuki — WhatsApp Link* ✨\n\n` +
-            `Tadaa~! いつき～なかの✨ sudah buatkan link-nya untukmu! 💫\n\n` +
+            `✨ *AKSZYN — WhatsApp Link* ✨\n\n` +
+            `Tadaa~! AKSZYN sudah buatkan link-nya untukmu! 💫\n\n` +
             `╭┈┈⬡「 📋 *ᴅᴇᴛᴀɪʟ* 」\n` +
             `┃ 📱 ɴᴏᴍᴏʀ: \`${displayNumber}\`\n` +
             `┃ 💬 ᴘᴇsᴀɴ: \`${messageText}\`\n` +
             `┃ 🔗 ʟɪɴᴋ: ${waLink}\n` +
             `╰┈┈⬡\n\n` +
-            `_Klik linknya dan langsung chat deh~ いつき～なかの✨ selalu support kamu! 🌟_`
+            `_Klik linknya dan langsung chat deh~ AKSZYN selalu support kamu! 🌟_`
 
         const buttons = [
             {
@@ -164,8 +164,8 @@ async function handler(m, { sock }) {
         console.error('WhatsAppMe Plugin Error:', error)
         m.react('❌')
         await m.reply(
-            `✨ *Itsuki* ✨\n\n` +
-            `Eh?! Ada yang salah... いつき～なかの✨ minta maaf ya~ 🙏\n\n` +
+            `✨ *AKSZYN* ✨\n\n` +
+            `Eh?! Ada yang salah... AKSZYN minta maaf ya~ 🙏\n\n` +
             `❌ *Error:*\n> ${error.message}`
         )
     }

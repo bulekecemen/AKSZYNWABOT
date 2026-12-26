@@ -314,7 +314,7 @@ async function handler(m, { sock }) {
     if (!name) {
         return m.reply(
             `📦 *ᴛᴏsᴛɪᴄᴋᴇʀᴘᴀᴄᴋ* 🎤\n\n` +
-            `> いつき～なかの✨ butuh nama pack-nya dong~ ✨\n\n` +
+            `> AKSZYN butuh nama pack-nya dong~ ✨\n\n` +
             `> ${m.prefix}tostickerpack <nama pack>`
         )
     }
@@ -364,8 +364,8 @@ async function handler(m, { sock }) {
 
         await buildAndSendStickerPack(sock, m, {
             name,
-            publisher: config.info?.name || 'Itsuki',
-            description: `Sticker pack ini di buat menggunakan ${config.info?.name || 'Itsuki'}`,
+            publisher: config.info?.name || 'AKSZYN',
+            description: `Sticker pack ini di buat menggunakan ${config.info?.name || 'AKSZYN'}`,
             items: stickers,
         })
 
@@ -376,7 +376,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> ${error.message}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`
         )
     }
 }

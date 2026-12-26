@@ -18,7 +18,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Bikin quotes ala windows notification style',
     usage: '.quoteswindows <text>',
-    example: '.quoteswindows My wife tuh cuman Itsuki',
+    example: '.quoteswindows My wife tuh cuman AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -34,10 +34,10 @@ async function handler(m, { sock }) {
     if (!text) {
         return m.reply(
             `📦 *ǫᴜᴏᴛᴇsᴡɪɴᴅᴏᴡs ᴘʟᴜɢɪɴ* 🎤\n\n` +
-            `> いつき～なかの✨ butuh teksnya dong~ ✨\n\n` +
+            `> AKSZYN butuh teksnya dong~ ✨\n\n` +
             `> ${m.prefix}quoteswindows <text>\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
-            `> ${m.prefix}quoteswindows My wife tuh cuman Itsuki`
+            `> ${m.prefix}quoteswindows My wife tuh cuman AKSZYN`
         )
     }
 

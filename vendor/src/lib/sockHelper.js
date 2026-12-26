@@ -215,7 +215,7 @@ async function simpleImageToWebp(buffer) {
 function extendSocket(sock) {
     // sock.sendImageAsSticker
     // await sock.sendImageAsSticker(m.chat, buffer, m)
-    // await sock.sendImageAsSticker(m.chat, 'https://...', m, { packname: 'Pack', author: 'いつき～なかの✨' })
+    // await sock.sendImageAsSticker(m.chat, 'https://...', m, { packname: 'Pack', author: 'AKSZYN' })
     sock.sendImageAsSticker = async (jid, input, m, options = {}) => {
         let buffer;
         
@@ -322,7 +322,7 @@ function extendSocket(sock) {
     
     // sock.sendVideoAsSticker
     // await sock.sendVideoAsSticker(m.chat, buffer, m)
-    // await sock.sendVideoAsSticker(m.chat, 'https://example.com/anim.mp4', m, { author: 'いつき～なかの✨' })
+    // await sock.sendVideoAsSticker(m.chat, 'https://example.com/anim.mp4', m, { author: 'AKSZYN' })
     sock.sendVideoAsSticker = async (jid, input, m, options = {}) => {
         let buffer;
         
@@ -362,7 +362,7 @@ function extendSocket(sock) {
     };
     
     // sock.sendStickerPack
-    // await sock.sendStickerPack(m.chat, [buf1, buf2, buf3], m, { name: 'Pack Name', publisher: 'いつき～なかの✨' })
+    // await sock.sendStickerPack(m.chat, [buf1, buf2, buf3], m, { name: 'Pack Name', publisher: 'AKSZYN' })
     // NOTE: fixed 2026-07-12 — old implementation built a .wastickers zip via archiver
     // and relayed a manual stickerPackMessage, which no longer works. nakano supports the
     // native `stickerPack` message key directly through sock.sendMessage, same as the
@@ -1677,7 +1677,7 @@ sock.sendDocumentRaw = async (jid, buffer, options = {}, m) => {
             matchedText: saluranLink,
             previewType: 0,
             renderLargerThumbnail: options.large !== false,
-            title: options.title || config.bot?.name || 'Itsuki',
+            title: options.title || config.bot?.name || 'AKSZYN',
             description: options.description || `Pengembang: ${config.bot?.developer || 'Developer'} | Versi: ${config.bot?.version || '1.0.0'}`,
             contextInfo: {
                 mentionedJid: options.mentions || [],
@@ -1685,7 +1685,7 @@ sock.sendDocumentRaw = async (jid, buffer, options = {}, m) => {
                 forwardingScore: 9,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: config.saluran?.id || saluranLink,
-                    newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                    newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                     serverMessageId: Math.floor(Math.random() * 1000000)
                 },
                 ...options.contextInfo
@@ -1719,7 +1719,7 @@ sock.sendDocumentRaw = async (jid, buffer, options = {}, m) => {
     
     // sock.sendBusinessCard
     // await sock.sendBusinessCard(m.chat, {
-    //   title: 'Itsuki',           // nama di card (default: config.bot.name)
+    //   title: 'AKSZYN',           // nama di card (default: config.bot.name)
     //   body: 'teks pesan',            // isi pesan
     //   footer: 'footer',              // footer (default: config.info.website)
     //   buttons: [{ name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: 'Klik', id: 'id1' }) }],
@@ -1738,7 +1738,7 @@ sock.sendDocumentRaw = async (jid, buffer, options = {}, m) => {
             },
             interactiveMessage: {
                 header: {
-                    title: options.title || config.bot?.name || 'Itsuki',
+                    title: options.title || config.bot?.name || 'AKSZYN',
                     subtitle: options.subtitle || '',
                     hasMediaAttachment: false,
                     ...options.header

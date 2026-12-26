@@ -30,8 +30,8 @@ async function handler(m, { sock, db }) {
         const selected = VARIANTS[variant];
         if (!selected) {
             await m.reply(
-                `✦ *Kon-いつき～なかの✨~* ✦\n\n` +
-                `Eeh~ \`${variant}\` bukan variant yang いつき～なかの✨ kenal deh~ 🌸\n` +
+                `✦ *Kon-AKSZYN~* ✦\n\n` +
+                `Eeh~ \`${variant}\` bukan variant yang AKSZYN kenal deh~ 🌸\n` +
                 `Gunakan: \`v1\` atau \`v2\` ya Kak~`
             );
             return;
@@ -41,7 +41,7 @@ async function handler(m, { sock, db }) {
 
         await m.reply(
             `✦ *ᴛᴛ2 ᴠᴀʀɪᴀɴᴛ ᴅɪᴘᴇʀʙᴀʀᴜɪ~* ✦\n\n` +
-            `Yay~ いつき～なかの✨ sudah ganti gaya kirim tiktok2! ⭐\n\n` +
+            `Yay~ AKSZYN sudah ganti gaya kirim tiktok2! ⭐\n\n` +
             `> ${selected.emoji} *${variant.toUpperCase()} — ${selected.name}*\n` +
             `> _${selected.desc}_\n\n` +
             `_Semoga makin enak dipakai ya Kak~ 💕_`
@@ -60,8 +60,8 @@ async function handler(m, { sock, db }) {
 
     const bodyText =
         `✦ *sᴇᴛ ᴛᴛ2 ᴠᴀʀɪᴀɴᴛ* ✦\n\n` +
-        `Kon-いつき～なかの✨~ Kak *${m.pushName}*! 🌟\n` +
-        `Di sini いつき～なかの✨ bisa atur gaya kirim hasil download tiktok2~\n\n` +
+        `Kon-AKSZYN~ Kak *${m.pushName}*! 🌟\n` +
+        `Di sini AKSZYN bisa atur gaya kirim hasil download tiktok2~\n\n` +
         `> Variant aktif: *${current.toUpperCase()}*\n` +
         `> ${currentInfo.emoji} _${currentInfo.name}_\n\n` +
         `> Pilih variant dari daftar di bawah ya~ 💕`;
@@ -92,7 +92,7 @@ async function handler(m, { sock, db }) {
                             text: bodyText
                         }),
                         footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                            text: config.bot?.name || 'Itsuki'
+                            text: config.bot?.name || 'AKSZYN'
                         }),
                         header: proto.Message.InteractiveMessage.Header.fromObject({
                             title: '💬 TT2 Variant',
@@ -108,7 +108,7 @@ async function handler(m, { sock, db }) {
                             isForwarded: true,
                             forwardedNewsletterMessageInfo: {
                                 newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                                 serverMessageId: 127
                             }
                         }
@@ -120,7 +120,7 @@ async function handler(m, { sock, db }) {
         await sock.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
     } catch {
         let txt = `✦ *sᴇᴛ ᴛᴛ2 ᴠᴀʀɪᴀɴᴛ* ✦\n\n`;
-        txt += `Kon-いつき～なかの✨~! 🌟 Variant aktif: *${current.toUpperCase()}*\n\n`;
+        txt += `Kon-AKSZYN~! 🌟 Variant aktif: *${current.toUpperCase()}*\n\n`;
         for (const [key, val] of Object.entries(VARIANTS)) {
             const mark = key === current ? ' ✓' : '';
             txt += `> ${val.emoji} *${key.toUpperCase()}*${mark} — _${val.desc}_\n`;

@@ -68,7 +68,7 @@ const handler = async (m) => {
         txt += `╰┈┈┈┈┈┈┈┈⬡\n\n`
     }
 
-    txt += `> ✨ Terus aktif ya~ いつき～なかの✨ senang lihat grup ramai! 💖`
+    txt += `> ✨ Terus aktif ya~ AKSZYN senang lihat grup ramai! 💖`
 
     return m.reply(txt, { mentions: topUsers.map(u => u.jid) })
 }

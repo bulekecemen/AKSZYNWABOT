@@ -11,7 +11,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Buat gambar chat TikTok (reply teks atau .ttchat Username|Teks)',
     usage: '.ttchat Username|Teks  atau  reply pesan → .ttchat Username',
-    example: '.ttchat Itsuki|いつき～なかの✨ sayang semua orang~ ★',
+    example: '.ttchat AKSZYN|AKSZYN sayang semua orang~ ★',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -257,7 +257,7 @@ async function handler(m, { sock }) {
                 `*Mode 2 (reply):*\n` +
                 `Reply pesan teks lalu kirim:\n` +
                 `\`${m.prefix}ttchat Username\` _(nama opsional)_\n\n` +
-                `> _Contoh: \`${m.prefix}ttchat Itsuki|いつき～なかの✨ sayang semua orang~ ★\`_ 🌸`
+                `> _Contoh: \`${m.prefix}ttchat AKSZYN|AKSZYN sayang semua orang~ ★\`_ 🌸`
             )
         }
         const pipeIdx = rawText.indexOf('|')

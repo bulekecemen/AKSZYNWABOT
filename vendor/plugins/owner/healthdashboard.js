@@ -131,7 +131,7 @@ const handler = async (m) => {
         txt += `⚠️ *ᴘᴇʀʜᴀᴛɪᴀɴ*\n`
         for (const w of warnings) txt += `> ${w}\n`
     } else {
-        txt += `> ✅ Semua sistem normal~ いつき～なかの✨ sehat dan siap melayani! 💖`
+        txt += `> ✅ Semua sistem normal~ AKSZYN sehat dan siap melayani! 💖`
     }
 
     m.react('✅')

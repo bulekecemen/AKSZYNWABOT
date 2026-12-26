@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aizeezoo",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Zeezoo (/api/v1/ai/zeezoo).",
+    description: "Endpoint AKSZYN - Zeezoo (/api/v1/ai/zeezoo).",
     usage: ".aizeezoo <url> [image=... mode=... type=...]",
     example: ".aizeezoo https://example.com",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/zeezoo",
     defaultKey: "url",
-    title: "いつき～なかの✨ - Zeezoo",
+    title: "AKSZYN - Zeezoo",
     usage: ".aizeezoo <url> [image=... mode=... type=...]",
     example: ".aizeezoo https://example.com"
 }

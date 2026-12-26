@@ -25,8 +25,8 @@ const pluginConfig = {
 }
 
 const AI = {
-    ok:   (msg) => `✨ *${msg}*\n\n> いつき～なかの✨ seneng bisa bantu kamu~ 💖`,
-    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, いつき～なかの✨ tetap di sini! ✨`,
+    ok:   (msg) => `✨ *${msg}*\n\n> AKSZYN seneng bisa bantu kamu~ 💖`,
+    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, AKSZYN tetap di sini! ✨`,
     warn: (msg) => `🌸 *Hmm~ Perhatiin dulu ya!*\n\n> ${msg}`,
 }
 
@@ -149,7 +149,7 @@ async function executeAdd(m, { targetPath, newContent }) {
             `┃ 📊 ᴜᴋᴜʀᴀɴ : \`${formatSize(newContent.length)}\`\n` +
             `┃ 🕐 ᴡᴀᴋᴛᴜ   : \`${now}\`\n` +
             `╰┈┈⬡\n\n` +
-            `> Yeay~ File baru berhasil dibuat sama いつき～なかの✨! 💖✨`
+            `> Yeay~ File baru berhasil dibuat sama AKSZYN! 💖✨`
 
         return m.reply(replyText)
 
@@ -193,7 +193,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `💔 *Aduh~ Path-nya gak boleh nih!*\n\n` +
             `> Path tidak boleh di luar direktori bot!\n` +
-            `> \`${rawPath}\` → ditolak いつき～なかの✨~ 🚫`
+            `> \`${rawPath}\` → ditolak AKSZYN~ 🚫`
         )
     }
 
@@ -308,7 +308,7 @@ async function handler(m, { sock }) {
                 `╰┈┈⬡\n\n` +
                 `\`\`\`${check.error}\`\`\`\n\n` +
                 `> Fix dulu syntax-nya terus kirim lagi ya~\n` +
-                `> いつき～なかの✨ gak mau file rusak masuk ke server! 💖`
+                `> AKSZYN gak mau file rusak masuk ke server! 💖`
             )
         }
     }
@@ -395,7 +395,7 @@ async function confirmAnswerHandler(m, sock) {
         await m.reply(
             `❌ *ᴅɪʙᴀᴛᴀʟᴋᴀɴ*\n\n` +
             `> Oke~ File tidak jadi dibuat!\n` +
-            `> いつき～なかの✨ sayang kamu~ 💖`
+            `> AKSZYN sayang kamu~ 💖`
         )
         return true
     }

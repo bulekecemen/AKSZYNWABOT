@@ -162,7 +162,7 @@ async function handler(m, { sock }) {
             `🔍 *ᴘɪɴᴛᴇʀᴇsᴛ sᴇᴀʀᴄʜ*\n\n` +
             `> Contoh:\n` +
             `\`${m.prefix}pins Zhao Lusi\`\n` +
-            `\`${m.prefix}pins Itsuki\``
+            `\`${m.prefix}pins AKSZYN\``
         )
     }
 

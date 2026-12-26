@@ -177,7 +177,7 @@ async function isItsukiNakanoAi(buffer) {
                     mimeType: mimetype
                 }
             },
-            'Apakah gambar ini menampilkan karakter Itsuki dari anime Itsuki Nakano? Jawab hanya YA atau TIDAK.'
+            'Apakah gambar ini menampilkan karakter AKSZYN dari anime AKSZYN? Jawab hanya YA atau TIDAK.'
         ])
 
         return result.response.text()
@@ -185,7 +185,7 @@ async function isItsukiNakanoAi(buffer) {
             .toUpperCase()
             .startsWith('YA')
     } catch (error) {
-        console.log('[toblack] Cek Itsuki:', error.message)
+        console.log('[toblack] Cek AKSZYN:', error.message)
         return false
     }
 }
@@ -454,7 +454,7 @@ async function callKyzzz(buffer, prompt) {
                 headers: {
                     ...form.getHeaders(),
                     Accept: 'image/*, application/json',
-                    'User-Agent': 'ItsukiBot/2.5.0'
+                    'User-Agent': 'AKSZYN/2.5.0'
                 },
                 timeout: 120000
             })
@@ -771,7 +771,7 @@ async function handler(m, { sock }) {
         if (await isItsukiNakanoAi(buffer)) {
             await m.react('❌')
             return m.reply(
-                '✨ Gambar Itsuki tidak akan diubah ya~ ♡'
+                '✨ Gambar AKSZYN tidak akan diubah ya~ ♡'
             )
         }
 
@@ -785,7 +785,7 @@ async function handler(m, { sock }) {
                     `╭┈┈⬡ *BERHASIL~* ✨\n` +
                     `│ Mode: *${mode}*\n` +
                     `│ Engine: *${result.source}*\n` +
-                    `└─ Diproses oleh Itsuki ♡`
+                    `└─ Diproses oleh AKSZYN ♡`
             },
             { quoted: m }
         )

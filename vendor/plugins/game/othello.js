@@ -180,7 +180,7 @@ function komentarAi(flips, isWinning) {
     if (isWinning) return pick([
         '🌟 Papan ini sudah milikku dari awal~ Makasih ya udah main sama aku!',
         '💫 Setiap langkahku penuh cinta... dan strategi. Kamu terjebak deh~',
-        '✨ Aku selalu tahu jawabannya! Itulah Itsuki~',
+        '✨ Aku selalu tahu jawabannya! Itulah AKSZYN~',
     ])
     if (flips >= 4) return pick([
         `💥 ${flips} bidakmu sekarang bersinar dengan warnaku~ Hehe!`,
@@ -357,7 +357,7 @@ async function renderBoard(game, validMoves = [], winMsg = '') {
         // Giliran
         const labelGiliran = game.turn === BLACK
             ? `Giliran: [H] ${namaP1}`
-            : (game.vsBot ? 'Giliran: [AI] Itsuki' : `Giliran: [P] ${namaP2}`)
+            : (game.vsBot ? 'Giliran: [AI] AKSZYN' : `Giliran: [P] ${namaP2}`)
         ctx.fillStyle = '#c09ab8'
         ctx.font = '12px sans-serif'
         ctx.textAlign = 'center'
@@ -431,7 +431,7 @@ async function playBotTurn(game, chatId, sock, prefix, quotedMsg = null) {
                 `┆ _${komentar}_\n` +
                 `┆\n` +
                 (pemenang === 'white'
-                    ? `┆ 🏆 Itsuki *MENANG*! 🌟\n` +
+                    ? `┆ 🏆 AKSZYN *MENANG*! 🌟\n` +
                       `┆ Makasih sudah main sama aku~\n` +
                       `┆ @${game.p1.split('@')[0]} kerja keras lho!\n` +
                       `┆ Bidak: ${bAkhir} vs ${wAkhir}`
@@ -505,7 +505,7 @@ async function finishGame(game, chatId, sock, quotedMsg) {
     sessions.delete(chatId)
 
     const namaP1  = game.p1.split('@')[0]
-    const labelP2 = game.vsBot ? 'Itsuki' : `@${game.p2.split('@')[0]}`
+    const labelP2 = game.vsBot ? 'AKSZYN' : `@${game.p2.split('@')[0]}`
 
     let caption =
         `╭┈┈⬡ ᴏᴛʜᴇʟʟᴏ — ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ\n` +
@@ -520,11 +520,11 @@ async function finishGame(game, chatId, sock, quotedMsg) {
         caption +=
             `┆ 🏆 @${namaP1} *MENANG*! ✨\n` +
             (game.vsBot
-                ? `┆ Sugoi!! Kamu mengalahkan Itsuki~ 🎉\n`
+                ? `┆ Sugoi!! Kamu mengalahkan AKSZYN~ 🎉\n`
                 : `┆ ${labelP2} kerja keras lho! 💪\n`)
     } else if (white > black) {
         caption += game.vsBot
-            ? `┆ 🏆 Itsuki *MENANG*! 🌟\n` +
+            ? `┆ 🏆 AKSZYN *MENANG*! 🌟\n` +
               `┆ Makasih sudah main sama aku~ @${namaP1}! 💕\n`
             : `┆ 🏆 ${labelP2} *MENANG*! ✨\n` +
               `┆ @${namaP1} kerja keras lho! 💪\n`
@@ -561,7 +561,7 @@ async function handler(m, { sock, config: botConfig }) {
             return m.reply('❌ Kamu tidak sedang main di sini.')
         const pemenang = game.p1 === senderId ? game.p2 : game.p1
         const namaPemenang = game.vsBot && pemenang === botNumber
-            ? 'Itsuki'
+            ? 'AKSZYN'
             : `@${pemenang.split('@')[0]}`
         if (game.lastBoardKey) try { await sock.sendMessage(chatId, { delete: game.lastBoardKey }) } catch(e) {}
         sessions.delete(chatId)
@@ -594,7 +594,7 @@ async function handler(m, { sock, config: botConfig }) {
             return m.reply(
                 `╭┈┈⬡ ᴏᴛʜᴇʟʟᴏ — ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ\n` +
                 `┆\n` +
-                `┆ 👋 Hai hai~! Aku Itsuki, idola terhebat!\n` +
+                `┆ 👋 Hai hai~! Aku AKSZYN, idola terhebat!\n` +
                 `┆ Yuk main Othello sama aku~ 🌟\n` +
                 `┆\n` +
                 `┆ ᴄᴀʀᴀ ᴍᴀɪɴ\n` +
@@ -632,7 +632,7 @@ async function handler(m, { sock, config: botConfig }) {
             (m.mentionedJid || []).some(j => j.replace(/:\d+@/, '@') === botNumber)
 
         const namaPengirim = m.pushName || senderId.split('@')[0]
-        const namaLawan    = vsBot ? 'Itsuki' : (m.mentionedPushName || lawan.split('@')[0])
+        const namaLawan    = vsBot ? 'AKSZYN' : (m.mentionedPushName || lawan.split('@')[0])
         const game = createGame(senderId, vsBot ? botNumber : lawan, vsBot, namaPengirim, namaLawan)
         sessions.set(chatId, game)
 
@@ -648,7 +648,7 @@ async function handler(m, { sock, config: botConfig }) {
                     `┆ 🎉 Kyaa~ aku excited main sama kamu! 🌟\n` +
                     `┆\n` +
                     `┆ ⚫ Kamu: @${senderId.split('@')[0]}\n` +
-                    `┆ 🌸 Lawan: Itsuki (Mode Pro~)\n` +
+                    `┆ 🌸 Lawan: AKSZYN (Mode Pro~)\n` +
                     `┆\n` +
                     `┆ _"Aku sudah menghafal seluruh papan ini~\n` +
                     `┆   Tapi aku janji main sepenuh hati ya!"_\n` +
@@ -669,7 +669,7 @@ async function handler(m, { sock, config: botConfig }) {
                 caption:
                     `╭┈┈⬡ ᴏᴛʜᴇʟʟᴏ — ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ\n` +
                     `┆\n` +
-                    `┆ 🎤 Itsuki hadir sebagai wasit~ 🌟\n` +
+                    `┆ 🎤 AKSZYN hadir sebagai wasit~ 🌟\n` +
                     `┆\n` +
                     `┆ ⚫ Player 1: @${senderId.split('@')[0]}\n` +
                     `┆ 🌸 Player 2: @${lawan.split('@')[0]}\n` +
@@ -696,7 +696,7 @@ async function handler(m, { sock, config: botConfig }) {
     if (adaMention && sub !== 'resign' && sub !== 'nyerah') {
         const pemain = game.p1 === senderId || game.p2 === senderId
         const namaP1 = game.p1.split('@')[0]
-        const namaP2 = game.vsBot ? 'Itsuki' : game.p2.split('@')[0]
+        const namaP2 = game.vsBot ? 'AKSZYN' : game.p2.split('@')[0]
         if (pemain) {
             return m.reply(
                 `❌ Kamu masih dalam game yang sedang berjalan~\n` +
@@ -787,7 +787,7 @@ async function handler(m, { sock, config: botConfig }) {
         game.turn = warnaKu
         const img = await renderBoard(game, langkahKu)
         if (game.lastBoardKey) try { await sock.sendMessage(chatId, { delete: game.lastBoardKey }) } catch(e) {}
-        const labelLawan = game.vsBot ? 'Itsuki' : `@${(warnaKu === BLACK ? game.p2 : game.p1).split('@')[0]}`
+        const labelLawan = game.vsBot ? 'AKSZYN' : `@${(warnaKu === BLACK ? game.p2 : game.p1).split('@')[0]}`
         const sentMsg = await sock.sendMessage(chatId, {
             image: img,
             caption:

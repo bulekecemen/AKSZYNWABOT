@@ -31,7 +31,7 @@ async function handler(m, { sock }) {
             `📝 *Contoh:*\n` +
             `\`${m.prefix}caribug function test() {}\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap bantu cari bug di kode kamu~ 🌸`
+            `> 💖 AKSZYN siap bantu cari bug di kode kamu~ 🌸`
         )
     }
 
@@ -95,8 +95,8 @@ async function handler(m, { sock }) {
 
         text +=
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨\n` +
-            `> 「 *いつき～なかの✨* 」\n` +
+            `🌸 *AKSZYN Bot* ✨\n` +
+            `> 「 *AKSZYN* 」\n` +
             `> Semoga bugnya ketemu dan kodenya makin keren~ 💖⭐`
 
         m.react('✅')
@@ -108,7 +108,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || err?.toString() || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal analisa kodenya...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal analisa kodenya...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

@@ -12,7 +12,7 @@ const pluginConfig = {
     name: 'itsukinakanoaivn',
     alias: ['itsukinakanovn', 'aivn'],
     category: 'ai',
-    description: 'Ngobrol sama Itsuki, jawabannya dalam bentuk voice note berbahasa Jepang. Wajib pilih gaya bicara -1 (Assistent ceria) atau -2 (sisi asli いつき～なかの✨, tenang & dingin). Tambah "-" lagi di depan teks buat say mode (translate & ucapin apa adanya).',
+    description: 'Ngobrol sama AKSZYN, jawabannya dalam bentuk voice note berbahasa Jepang. Wajib pilih gaya bicara -1 (Assistent ceria) atau -2 (sisi asli AKSZYN, tenang & dingin). Tambah "-" lagi di depan teks buat say mode (translate & ucapin apa adanya).',
     usage: '.itsukinakanoaivn <-1/-2> [-]<teks>',
     example: '.itsukinakanoaivn -1 Hai itsuki  | .itsukinakanoaivn -1 -Hai Semuanya | .itsukinakanoaivn -2 Hai itsuki ',
     isOwner: false,
@@ -24,7 +24,7 @@ const pluginConfig = {
     isEnabled: true
 }
 
-// reference_id voice Itsuki (cek dulu di fish.audio/voice-library)
+// reference_id voice AKSZYN (cek dulu di fish.audio/voice-library)
 const ITSUKINAKANO_VOICE_ID = '25b21a6149944b8298a99468821702e4'
 
 // Tag prosody/emosi yang didukung fish.audio, dipisah per gaya bicara
@@ -54,7 +54,7 @@ function buildPrompt(userText, style) {
 - 可愛くて元気な口調(「〜だよ」「〜だね」)で、ファンを楽しませるように話すこと。
 - 感情タグは次の中からのみ、文中の自然な位置に1〜2個だけ挿入すること: ${tagList}`
 
-    return `あなたは「いつき～なかの✨」の星野アイです。以下の設定とルールを絶対に守って返答してください。
+    return `あなたは「AKSZYN」の星野アイです。以下の設定とルールを絶対に守って返答してください。
 
 【キャラクター設定】
 - 表向きはB小町のトップアイドルとして、完璧な笑顔で明るく元気に振る舞う。
@@ -73,7 +73,7 @@ ${styleInstruction}
 アイ:`
 }
 
-// Dipakai kalau user pakai dash kedua ("-1 -teks" / "-2 -teks"), いつき～なかの✨ cuma
+// Dipakai kalau user pakai dash kedua ("-1 -teks" / "-2 -teks"), AKSZYN cuma
 // menerjemahkan & mengucapkan teksnya apa adanya (bukan membalas sebagai obrolan)
 function buildSayPrompt(userText, style) {
     const tagList = STYLE_TAGS[style].join('、')
@@ -82,7 +82,7 @@ function buildSayPrompt(userText, style) {
         ? `落ち着いた、少し冷めたトーンで話してください。`
         : `明るく元気なアイドルのトーンで話してください。`
 
-    return `あなたは「いつき～なかの✨」の星野アイです。
+    return `あなたは「AKSZYN」の星野アイです。
 以下のテキストをそのまま日本語に翻訳して、話し言葉として自然に言ってください。
 ${styleInstruction}
 返答したり質問に答えたりしないで、翻訳した内容だけを短く自然に話してください。
@@ -173,12 +173,12 @@ function usageMessage(m) {
     return `🤖 *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ*\n\n` +
         `> Wajib pilih gaya bicara dulu ya~\n\n` +
         `\`${m.prefix}itsukinakanoaivn -1 <teks>\` — mode ngobrol, gaya Assistent (ceria)\n` +
-        `\`${m.prefix}itsukinakanoaivn -2 <teks>\` — mode ngobrol, gaya asli いつき～なかの✨ (tenang & dingin)\n\n` +
-        `> Mau いつき～なかの✨ cuma ucapin teksnya apa adanya (bukan ngobrol)? Tambah "-" lagi di depan teks:\n` +
+        `\`${m.prefix}itsukinakanoaivn -2 <teks>\` — mode ngobrol, gaya asli AKSZYN (tenang & dingin)\n\n` +
+        `> Mau AKSZYN cuma ucapin teksnya apa adanya (bukan ngobrol)? Tambah "-" lagi di depan teks:\n` +
         `\`${m.prefix}itsukinakanoaivn -1 -<teks>\`\n` +
         `\`${m.prefix}itsukinakanoaivn -2 -<teks>\`\n\n` +
         `Contoh:\n` +
-        `\`${m.prefix}itsukinakanoaivn -1 Hai いつき～なかの✨\`\n` +
+        `\`${m.prefix}itsukinakanoaivn -1 Hai AKSZYN\`\n` +
         `\`${m.prefix}itsukinakanoaivn -1 -Hai Semuanya\``
 }
 
@@ -197,7 +197,7 @@ async function handler(m, { sock }) {
     const rawText = isSayMode ? remainder.slice(1).trim() : remainder
 
     if (!rawText) {
-        return m.reply(`🤖 *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ*\n\n> Teksnya kosong nih~\n\n\`Contoh: ${m.prefix}itsukinakanoaivn -${style} Hai いつき～なかの✨\``)
+        return m.reply(`🤖 *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ*\n\n> Teksnya kosong nih~\n\n\`Contoh: ${m.prefix}itsukinakanoaivn -${style} Hai AKSZYN\``)
     }
 
     m.react('🕕')

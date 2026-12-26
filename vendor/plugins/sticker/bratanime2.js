@@ -8,7 +8,7 @@ const pluginConfig = {
     category: 'sticker',
     description: 'Membuat sticker brat anime versi 2',
     usage: '.animebrat2 <text>',
-    example: '.animebrat2 Itsuki',
+    example: '.animebrat2 AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -25,7 +25,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `🖼️ *ʙʀᴀᴛ ᴀɴɪᴍᴇ sᴛɪᴄᴋᴇʀ v2*\n\n` +
             `> Masukkan teks\n\n` +
-            `\`Contoh: ${m.prefix}animebrat2 Itsuki\``
+            `\`Contoh: ${m.prefix}animebrat2 AKSZYN\``
         )
     }
 

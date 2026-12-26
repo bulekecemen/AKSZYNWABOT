@@ -434,7 +434,7 @@ async function handler(m, { sock }) {
 
     if (!mode) {
         return m.reply(
-            `🌟 *ꜰɪʟᴇ ᴍᴀᴘ* — Itsuki Bot\n\n` +
+            `🌟 *ꜰɪʟᴇ ᴍᴀᴘ* — AKSZYN Bot\n\n` +
             `╭┈┈⬡「 📌 *ᴍᴏᴅᴇ* 」\n` +
             `┃ 🖼️  \`.map image\` — Canvas struktur folder\n` +
             `┃ 📝 \`.map text\` — Teks tree lengkap\n` +
@@ -591,7 +591,7 @@ async function handler(m, { sock }) {
                 `╭┈┈⬡「 ✅ *ᴄᴇᴋ ʙᴜɢ* 」\n` +
                 `┃ 📊 Diperiksa: ${checked} file\n` +
                 `┃ ✅ Tidak ada syntax error!\n` +
-                `╰┈┈⬡\n\n> 🌸 Semua plugin bersih~ いつき～なかの✨ bangga!`
+                `╰┈┈⬡\n\n> 🌸 Semua plugin bersih~ AKSZYN bangga!`
             )
         }
 
@@ -647,7 +647,7 @@ async function handler(m, { sock }) {
                 `╭┈┈⬡「 ✅ *ᴅᴜᴘʟɪᴋᴀᴛ* 」\n` +
                 `┃ 📊 Total command: ${Object.keys(commandMap).length}\n` +
                 `┃ ✅ Tidak ada command bentrok!\n` +
-                `╰┈┈⬡\n\n> 🌸 Semua command unik~ いつき～なかの✨ lega!`
+                `╰┈┈⬡\n\n> 🌸 Semua command unik~ AKSZYN lega!`
             )
         }
 
@@ -772,7 +772,7 @@ async function handler(m, { sock }) {
         text += `╰┈┈⬡\n\n`
 
         if (issues.length === 0) {
-            text += `> 🌸 Semua plugin sehat~ いつき～なかの✨ senang!`
+            text += `> 🌸 Semua plugin sehat~ AKSZYN senang!`
         } else {
             issues.slice(0, 20).forEach((p, i) => {
                 text += `*${i + 1}. ${p.file}*\n`
@@ -824,7 +824,7 @@ async function handler(m, { sock }) {
         if (!fs.existsSync(targetPath)) return m.reply(`❌ File \`${target}\` tidak ditemukan~`)
 
         const stat = fs.statSync(targetPath)
-        if (stat.isDirectory()) return m.reply(`❌ Ini folder, bukan file~ いつき～なかの✨ tidak bisa hapus folder~`)
+        if (stat.isDirectory()) return m.reply(`❌ Ini folder, bukan file~ AKSZYN tidak bisa hapus folder~`)
 
         try {
             fs.unlinkSync(targetPath)

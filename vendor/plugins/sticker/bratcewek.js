@@ -2,7 +2,7 @@
  * Sumber asli : Cewek Brat Maker (ESM)
  * API asli    : global.APIs.deline /maker/cewekbrat
  * WM asli     : by Hilman - Ryo Yamada
- * Penyesuaian : by Sea — untuk Itsuki Bot
+ * Penyesuaian : by Sea — untuk AKSZYN Bot
  */
 
 const axios = require('axios')

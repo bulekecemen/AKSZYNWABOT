@@ -42,7 +42,7 @@ async function handler(m, { sock }) {
       }
       await m.react("✅");
       return m.reply(
-        `📁 *${count} chat berhasil いつき～なかの✨ simpan~* ★\n\n> Ne, private chat nggak bisa diarsipkan sekaligus ya... maaf~`
+        `📁 *${count} chat berhasil AKSZYN simpan~* ★\n\n> Ne, private chat nggak bisa diarsipkan sekaligus ya... maaf~`
       );
     } else {
       if (m.mentionedJid?.length > 0) {
@@ -60,13 +60,13 @@ async function handler(m, { sock }) {
     if (!targetJid) {
       return m.reply(
         "★ *ᴀʀsɪᴘ ᴄʜᴀᴛ* ★\n\n" +
-          "Ne ne~ mau arsipkan chat siapa? いつき～なかの✨ bisa bantu lho~\n\n" +
+          "Ne ne~ mau arsipkan chat siapa? AKSZYN bisa bantu lho~\n\n" +
           "> `.arsip 628xxx` — Simpan chat ke arsip\n" +
           "> `.arsip` (di private chat) — Arsipkan chat ini\n" +
           "> `.arsip` (reply pesan) — Arsipkan chat pengirim\n" +
           "> `.arsip buka 628xxx` — Keluarkan dari arsip\n" +
           "> `.arsip semua` — Arsipkan semua grup sekaligus\n\n" +
-          "> *Dengan cinta, いつき～なかの✨ akan menjaganya baik-baik~ ✨*"
+          "> *Dengan cinta, AKSZYN akan menjaganya baik-baik~ ✨*"
       );
     }
 
@@ -75,12 +75,12 @@ async function handler(m, { sock }) {
     const target = targetJid.split("@")[0];
     return m.reply(
       archive
-        ? `📁 *ᴄʜᴀᴛ ᴅɪsɪᴍᴘᴀɴ ★*\n\n> Target: ${target}\n> いつき～なかの✨ simpan dengan penuh cinta ya~\n> Gunakan \`.arsip buka ${target}\` kalau mau dibuka lagi!`
-        : `📂 *ᴀʀsɪᴘ ᴅɪʙᴜᴋᴀ ★*\n\n> Target: ${target}\n> Yosh! いつき～なかの✨ sudah keluarkan dari arsip~ ✨`
+        ? `📁 *ᴄʜᴀᴛ ᴅɪsɪᴍᴘᴀɴ ★*\n\n> Target: ${target}\n> AKSZYN simpan dengan penuh cinta ya~\n> Gunakan \`.arsip buka ${target}\` kalau mau dibuka lagi!`
+        : `📂 *ᴀʀsɪᴘ ᴅɪʙᴜᴋᴀ ★*\n\n> Target: ${target}\n> Yosh! AKSZYN sudah keluarkan dari arsip~ ✨`
     );
   } catch (error) {
     console.error("Arsip Plugin Error:", error);
-    await m.reply(`❌ *Mou~ ada yang salah...*\n\n> ${error.message}\n\n> Tapi いつき～なかの✨ tidak menyerah! Coba lagi ya~ ★`);
+    await m.reply(`❌ *Mou~ ada yang salah...*\n\n> ${error.message}\n\n> Tapi AKSZYN tidak menyerah! Coba lagi ya~ ★`);
   }
 }
 

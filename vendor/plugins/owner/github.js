@@ -37,7 +37,7 @@ function client() {
             Authorization: `Bearer ${token}`,
             Accept: 'application/vnd.github+json',
             'X-GitHub-Api-Version': '2022-11-28',
-            'User-Agent': 'ItsukiBot/1.0'
+            'User-Agent': 'AKSZYN/1.0'
         }
     })
 }
@@ -89,7 +89,7 @@ async function putFile(gh, t, path, buffer, verbs = ['upload', 'update']) {
     const existing = await getContent(gh, t, path)
     if (Array.isArray(existing)) fail('Itu folder, bukan file ya~ 📁')
     const body = {
-        message: `${existing ? verbs[1] : verbs[0]} ${path} via Itsuki`,
+        message: `${existing ? verbs[1] : verbs[0]} ${path} via AKSZYN`,
         content: buffer.toString('base64'),
         branch: t.branch
     }
@@ -110,7 +110,7 @@ function friendly(e) {
     if (s === 409) return 'Konflik~ ada perubahan lain di waktu yang sama, coba ulangi ya~'
     if (s === 422) return `Data ditolak GitHub~ ${msg ? `(${msg})` : ''}`.trim()
     if (s) return `GitHub balas ${s}${msg ? `: ${msg}` : ''}`
-    return 'いつき～なかの✨ lagi gagal nyambung ke GitHub~ coba lagi nanti ya 🌸'
+    return 'AKSZYN lagi gagal nyambung ke GitHub~ coba lagi nanti ya 🌸'
 }
 
 function helpText(p) {
@@ -296,7 +296,7 @@ const COMMANDS = {
             return `⚠️ Yakin hapus \`${path}\` dari ${t.owner}/${t.repo}@${t.branch}?\nUlangi dengan: \`.gh del ${path} yes\``
         }
         await gh.delete(`${repoUrl(t)}/contents/${enc(path)}`, {
-            data: { message: `delete ${path} via Itsuki`, sha: data.sha, branch: t.branch }
+            data: { message: `delete ${path} via AKSZYN`, sha: data.sha, branch: t.branch }
         })
         return `🗑️ \`${path}\` udah dihapus dari ${t.branch}~`
     },
@@ -374,7 +374,7 @@ async function handler(m, { sock }) {
     const sub = COMMANDS[first] ? first : ALIASES[first]
     const arg = raw.slice(first.length).trim()
 
-    if (!sub) return m.reply(`Hmm~ subperintah \`${first}\` いつき～なかの✨ nggak kenal 🥺\n\n${helpText(p)}`)
+    if (!sub) return m.reply(`Hmm~ subperintah \`${first}\` AKSZYN nggak kenal 🥺\n\n${helpText(p)}`)
 
     await react('🕕')
     try {

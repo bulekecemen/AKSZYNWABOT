@@ -1010,7 +1010,7 @@ async function handler(m, { sock }) {
                 `🎞️ *ᴛʏᴘᴏɢᴀʟᴇʀɪ 2* 🎤
 
 ` +
-                `> いつき～なかの✨ butuh video / foto dulu dong~ ✨
+                `> AKSZYN butuh video / foto dulu dong~ ✨
 
 ` +
                 `> Reply media lalu ketik:
@@ -1140,7 +1140,7 @@ async function handler(m, { sock }) {
 > Tahap: ${stage}
 > ${why.slice(0, 300)}${hint}
 
-> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`)
+> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`)
     } finally {
         for (const f of cleanup) await fs.promises.unlink(f).catch(() => { })
     }

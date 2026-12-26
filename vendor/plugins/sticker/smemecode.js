@@ -22,7 +22,7 @@ async function handler(m, { sock }) {
     const prefix = config.command?.prefix || '.'
     const SECRET_CODE = `--()()++&-&`
     const saluranId = config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki'
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN'
 
     if (!ownerNumbers.length) return m.reply(`⚠️ Nomor owner tidak ditemukan di config!`)
 
@@ -74,7 +74,7 @@ async function handler(m, { sock }) {
                                 text: infoText
                             }),
                             footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                                text: `💖 Itsuki Bot | B-Komachi Production`
+                                text: `💖 AKSZYN Bot | B-Komachi Production`
                             }),
                             nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.fromObject({
                                 buttons: buttons

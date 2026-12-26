@@ -378,7 +378,7 @@ button {
 <div id="bsToastLayer" class="bs-toast-layer"></div>
 <div class="header">
 <div>
-<div class="eyebrow">Itsuki · 1 perangkat</div>
+<div class="eyebrow">AKSZYN · 1 perangkat</div>
 <div class="title">Battleship</div>
 </div>
 <div class="connection"><span class="connection-dot"></span><span>Lokal</span></div>
@@ -1051,7 +1051,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ ɴɢɪʀɪᴍ ʙᴀᴛᴛʟᴇsʜɪᴘ*\n\n` +
             `> ${error?.message || 'Unknown error'}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~ 🚢`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~ 🚢`
         )
     }
 }

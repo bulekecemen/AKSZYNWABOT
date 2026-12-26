@@ -19,7 +19,7 @@ const pluginConfig = {
     category: 'sticker',
     description: 'Ubah 1 media atau 1 album (gambar/video) jadi WhatsApp Sticker Pack',
     usage: '.img2sp [-crop|-fit] <nama pack>|<deskripsi>',
-    example: '.img2sp -crop いつき～なかの✨ Pack|Sticker pack by いつき～なかの✨',
+    example: '.img2sp -crop AKSZYN Pack|Sticker pack by AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -472,7 +472,7 @@ async function buildPackItem(mediaType, rawBuffer, mode, packName, publisher) {
 }
 
 async function processAlbumToPack(sock, m, children, { mode, packName, packDescription, publisher }) {
-    await m.reply(`🕕 *ᴅɪᴘʀᴏsᴇs~* 🎤\n\n> Ditemukan ${children.length} media, いつき～なかの✨ lagi bikinin sticker pack-nya ya~ ✨`)
+    await m.reply(`🕕 *ᴅɪᴘʀᴏsᴇs~* 🎤\n\n> Ditemukan ${children.length} media, AKSZYN lagi bikinin sticker pack-nya ya~ ✨`)
 
     const packItems = []
     const errors = []
@@ -539,7 +539,7 @@ async function handler(m, { sock }) {
             `> Reply pesan album atau 1 gambar/video buat dijadiin sticker pack ya~ ✨\n\n` +
             `> ${m.prefix}img2sp [-crop|-fit] <nama pack>|<deskripsi>\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
-            `> ${m.prefix}img2sp -crop いつき～なかの✨ Pack|Sticker pack by いつき～なかの✨`
+            `> ${m.prefix}img2sp -crop AKSZYN Pack|Sticker pack by AKSZYN`
         )
     }
 
@@ -569,7 +569,7 @@ async function handler(m, { sock }) {
         } catch (error) {
             console.error('[img2sp] Error:', error)
             await m.react('❌')
-            return m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error.message}\n\n> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`)
+            return m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error.message}\n\n> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`)
         }
     }
 
@@ -607,7 +607,7 @@ async function handler(m, { sock }) {
     } catch (error) {
         console.error('[img2sp] Error:', error)
         await m.react('❌')
-        return m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error.message}\n\n> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`)
+        return m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error.message}\n\n> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`)
     }
 }
 

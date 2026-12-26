@@ -313,7 +313,7 @@ async function handler(m, { sock, db }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}tiktok2 https://vt.tiktok.com/xxx\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap bantu download buat kamu~ 🌸`
+            `> 💖 AKSZYN siap bantu download buat kamu~ 🌸`
         )
     }
 
@@ -326,7 +326,7 @@ async function handler(m, { sock, db }) {
             `『 💔 *URL Tidak Valid~* 』\n\n` +
             `> Gunakan link TikTok yang valid ya~ ✨\n` +
             `> Contoh: \`https://vt.tiktok.com/xxx\`\n\n` +
-            `> いつき～なかの✨ sayang kamu~ tapi linknya harus bener dulu~ 🌸`
+            `> AKSZYN sayang kamu~ tapi linknya harus bener dulu~ 🌸`
         )
     }
 
@@ -349,9 +349,9 @@ async function handler(m, { sock, db }) {
         const footer =
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
             `🌸 Downloaded with love by\n` +
-            `✨ Itsuki Bot ✨\n` +
-            `「 いつき～なかの✨ 」\n` +
-            `いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+            `✨ AKSZYN Bot ✨\n` +
+            `「 AKSZYN 」\n` +
+            `AKSZYN selalu ada buat kamu~ 💖⭐`
 
         // ===== SLIDE FOTO =====
         if (result.type === 'image') {
@@ -509,7 +509,7 @@ async function handler(m, { sock, db }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || err?.toString() || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

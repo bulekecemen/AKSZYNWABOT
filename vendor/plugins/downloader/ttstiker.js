@@ -3,7 +3,7 @@
 ✧ Category: downloader
 ✧ Scraper : zocialcomment.com (creator: hilman)
 ✧ Channel : https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w
-✧ Disesuaikan untuk Itsuki Bot
+✧ Disesuaikan untuk AKSZYN Bot
 **/
 
 const axios = require('axios')
@@ -132,7 +132,7 @@ async function handler(m, { sock }) {
     if (!input) {
         return m.reply(
             '📦 *ᴛᴛ sᴛɪᴋᴇʀ* 🎤\n\n' +
-            '> いつき～なかの✨ butuh link TikTok dulu dong~ ✨\n\n' +
+            '> AKSZYN butuh link TikTok dulu dong~ ✨\n\n' +
             '*ᴄᴏɴᴛᴏʜ:*\n' +
             '> ' + prefix + 'ttstiker https://vt.tiktok.com/ZSjXYaBc/\n' +
             '> ' + prefix + 'ttstiker https://zocialcomment.com/id/tools/tiktok-stickers-download/<token>\n\n' +
@@ -162,7 +162,7 @@ async function handler(m, { sock }) {
         await m.reply(
             '✅ *ᴅɪᴛᴇᴍᴜᴋᴀɴ*\n\n' +
             '> ' + res.totalPictures + ' media dari ' + res.scannedComments + ' komentar\n' +
-            '> いつき～なかの✨ kirim ' + kirim.length + (res.totalPictures > kirim.length ? ' pertama' : '') + ' ya~ ✨\n\n' +
+            '> AKSZYN kirim ' + kirim.length + (res.totalPictures > kirim.length ? ' pertama' : '') + ' ya~ ✨\n\n' +
             '> ' + wm()
         )
 
@@ -193,7 +193,7 @@ async function handler(m, { sock }) {
         return m.reply(
             '❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n' +
             '> ' + ambilPesanError(error) + '\n\n' +
-            '> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~'
+            '> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~'
         )
     }
 }

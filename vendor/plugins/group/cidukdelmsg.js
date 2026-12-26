@@ -211,8 +211,8 @@ async function handler(m, { sock }) {
 
                 return m.reply(
                     `😈 *ᴄɪᴅᴜᴋ ᴅᴇʟ ᴍsɢ ɢʟᴏʙᴀʟ ${sub === 'on' ? 'ᴏɴ' : 'ᴏꜰꜰ'}* 💕\n\n` +
-                    `> ${sub === 'on' ? '✅ いつき～なかの✨ udah aktifkan' : '🌙 いつき～なかの✨ udah nonaktifkan'} CidukDelMsg di *${count}* grup!\n` +
-                    `> ${sub === 'on' ? 'Nggak ada yang bisa sembunyi-sembunyi hapus pesan sekarang~ 👁️' : 'いつき～なかの✨ istirahat dulu dari jaga-jaga ya~ 🌸'}`
+                    `> ${sub === 'on' ? '✅ AKSZYN udah aktifkan' : '🌙 AKSZYN udah nonaktifkan'} CidukDelMsg di *${count}* grup!\n` +
+                    `> ${sub === 'on' ? 'Nggak ada yang bisa sembunyi-sembunyi hapus pesan sekarang~ 👁️' : 'AKSZYN istirahat dulu dari jaga-jaga ya~ 🌸'}`
                 )
             } catch (err) {
                 m.react('❌')
@@ -226,7 +226,7 @@ async function handler(m, { sock }) {
                 return m.reply(
                     `👁️ *ᴄɪᴅᴜᴋ ᴅᴇʟ ᴍsɢ ᴜᴅᴀʜ ᴀᴋᴛɪꜰ~*\n\n` +
                     `> Status: *✅ ON*\n` +
-                    `> いつき～なかの✨ udah jaga dari tadi lho~\n\n` +
+                    `> AKSZYN udah jaga dari tadi lho~\n\n` +
                     `_Gunakan \`${m.prefix}cidukdelmsg off\` kalau mau dimatiin_`
                 )
             }
@@ -236,7 +236,7 @@ async function handler(m, { sock }) {
             await db.save()
 
             return m.reply(
-                `✨ *Siap! Aku いつき～なかの✨, sekarang lagi on duty~* ✨\n\n` +
+                `✨ *Siap! Aku AKSZYN, sekarang lagi on duty~* ✨\n\n` +
                 `Kalau ada yang berani hapus pesan di sini...\n` +
                 `aku yang pertama tau, dan aku *nggak akan diem* 😈💕\n\n` +
                 `> Semua kebohongan pasti ketauan~ termasuk pesan yang dihapus!`
@@ -249,7 +249,7 @@ async function handler(m, { sock }) {
                 return m.reply(
                     `👁️ *ᴄɪᴅᴜᴋ ᴅᴇʟ ᴍsɢ ᴜᴅᴀʜ ᴍᴀᴛɪ~*\n\n` +
                     `> Status: *❌ OFF*\n` +
-                    `> いつき～なかの✨ emang udah istirahat di sini~\n\n` +
+                    `> AKSZYN emang udah istirahat di sini~\n\n` +
                     `_Gunakan \`${m.prefix}cidukdelmsg on\` kalau mau dihidupin lagi_`
                 )
             }
@@ -261,7 +261,7 @@ async function handler(m, { sock }) {
             return m.reply(
                 `💤 *Oke oke, aku istirahat dulu ya~*\n\n` +
                 `Tapi jangan salah sangka lho...\n` +
-                `いつき～なかの✨ selalu ingat segalanya~ 🌟\n\n` +
+                `AKSZYN selalu ingat segalanya~ 🌟\n\n` +
                 `> Ketik \`${m.prefix}cidukdelmsg on\` kalau mau aku balik jaga~`
             )
         }
@@ -354,7 +354,7 @@ async function handler(m, { sock }) {
                         `> URL: \`${stikerUrl}\`\n` +
                         `> Berhasil: *${addedCount}* grup\n` +
                         `> Sudah ada: *${skipCount}* grup\n\n` +
-                        `いつき～なかの✨ bakal pakai stiker ini di semua grup~ 🌟`
+                        `AKSZYN bakal pakai stiker ini di semua grup~ 🌟`
                     )
                 } catch (err) {
                     m.react('❌')
@@ -374,7 +374,7 @@ async function handler(m, { sock }) {
                     `✨ *Stiker berhasil ditambah ke grup ini!* 💕\n\n` +
                     `> URL: \`${stikerUrl}\`\n` +
                     `> Total stiker grup ini: *${result.total}*\n\n` +
-                    `いつき～なかの✨ bakal pakai stiker baru ini di sini~ 🌟`
+                    `AKSZYN bakal pakai stiker baru ini di sini~ 🌟`
                 )
             }
         }
@@ -516,7 +516,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `╭─「 ✨ *CIDUK DEL MSG* ✨ 」\n` +
             `│\n` +
-            `│ Haii~ aku いつき～なかの✨, idol dengan kebohongan sejuta watt~ 💫\n` +
+            `│ Haii~ aku AKSZYN, idol dengan kebohongan sejuta watt~ 💫\n` +
             `│ Tapi satu hal yang aku *nggak* suka...\n` +
             `│ orang yang sembunyi-sembunyi hapus pesan! 👁️\n` +
             `│\n` +
@@ -603,7 +603,7 @@ async function handleCidukDelete(update, sock, db) {
         // Belum ada stiker custom → kirim pesan teks saja
         if (!stikerUrl) {
             await sock.sendMessage(groupId, {
-                text: `👁️ *Ada yang hapus pesan nih~*\n\n> Tapi いつき～なかの✨ belum punya stiker buat ngeciduk di grup ini!\n> Admin, tambahin dulu yuk~ \`.cidukdelmsg add\``
+                text: `👁️ *Ada yang hapus pesan nih~*\n\n> Tapi AKSZYN belum punya stiker buat ngeciduk di grup ini!\n> Admin, tambahin dulu yuk~ \`.cidukdelmsg add\``
             }, {
                 quoted: cachedMsg?.key ? {
                     key: cachedMsg.key,

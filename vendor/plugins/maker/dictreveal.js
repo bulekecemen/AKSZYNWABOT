@@ -3,7 +3,7 @@
 ‎✧ Category: maker
 ‎✧ Note    : Dictionary "pretty" reveal meme, canvas-based
 ‎✧ Owner   : SeaPRST
-‎✧ Bot     : Itsuki
+‎✧ Bot     : AKSZYN
 ‎✧ Dev Team: HSNAI™
 **/
 

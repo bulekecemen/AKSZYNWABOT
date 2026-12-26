@@ -97,7 +97,7 @@ async function handler(m, { sock }) {
         const pngBuffer = canvas.toBuffer('image/png')
 
         await sock.sendImageAsSticker(m.chat, pngBuffer, m, {
-            packname: config.sticker?.packname || 'Itsuki',
+            packname: config.sticker?.packname || 'AKSZYN',
             author: config.sticker?.author || 'Bot'
         })
 

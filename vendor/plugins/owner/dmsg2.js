@@ -1,5 +1,5 @@
 /**
- * ✦ Itsuki — DMSG2
+ * ✦ AKSZYN — DMSG2
  * ✦ Category: Owner
  */
 

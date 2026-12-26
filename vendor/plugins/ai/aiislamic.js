@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aiislamic",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Islamic (/api/v1/ai/islamic).",
+    description: "Endpoint AKSZYN - Islamic (/api/v1/ai/islamic).",
     usage: ".aiislamic <prompt> [q=... message=... text=...]",
     example: ".aiislamic contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/islamic",
     defaultKey: "prompt",
-    title: "いつき～なかの✨ - Islamic",
+    title: "AKSZYN - Islamic",
     usage: ".aiislamic <prompt> [q=... message=... text=...]",
     example: ".aiislamic contoh"
 }

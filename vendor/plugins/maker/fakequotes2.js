@@ -109,7 +109,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}fakequotes2 jangan terlalu sibuk mengejar dunia sampai sholat 5 waktu ditinggalin\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap buatin quotes keren buat kamu~ 🌸`
+            `> 💖 AKSZYN siap buatin quotes keren buat kamu~ 🌸`
         )
     }
 
@@ -129,8 +129,8 @@ async function handler(m, { sock }) {
                     `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n\n` +
                     `💬 *"${text}"*\n\n` +
                     `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-                    `🌸 *Itsuki Bot* ✨\n` +
-                    `> 「 *いつき～なかの✨* 」\n` +
+                    `🌸 *AKSZYN Bot* ✨\n` +
+                    `> 「 *AKSZYN* 」\n` +
                     `> Semoga quotes-nya menginspirasi~ 💖⭐`
             },
             { quoted: m }
@@ -144,7 +144,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || err?.toString() || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     } finally {

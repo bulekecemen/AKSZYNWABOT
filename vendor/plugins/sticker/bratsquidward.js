@@ -6,7 +6,7 @@ const pluginConfig = {
     name: 'bratsquidward',
     alias: ['bratsquid', 'bratsquidi', 'brattentakel'],
     category: 'sticker',
-    description: 'Hehe~ いつき～なかの✨ buatin sticker Squidward pegang papan dengan tulisan brat style buat kamu~ ⭐',
+    description: 'Hehe~ AKSZYN buatin sticker Squidward pegang papan dengan tulisan brat style buat kamu~ ⭐',
     usage: '.bratsquidward <teks kamu>',
     example: '.bratsquidward Aku cinta kamu~ ⭐',
     cooldown: 10,
@@ -130,7 +130,7 @@ async function handler(m, { sock }) {
     } catch (err) {
         console.error('Bratsquidward error:', err)
         m.react('❌')
-        m.reply(`Aduh~ いつき～なかの✨ gagal bikin stickernya nih... coba lagi nanti ya! ⭐\n> ${err.message}`)
+        m.reply(`Aduh~ AKSZYN gagal bikin stickernya nih... coba lagi nanti ya! ⭐\n> ${err.message}`)
     }
 }
 

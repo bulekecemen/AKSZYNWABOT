@@ -33,7 +33,7 @@ async function handler(m, { sock }) {
     // Validasi: harus ada gambar di pesan sekarang
     if (!selfIsImage) {
         await m.reply(
-            `⭐ *Itsuki AddSong!*\n\n` +
+            `⭐ *AKSZYN AddSong!*\n\n` +
             `Eeh~? Gambarnya mana nih? 🌸\n` +
             `Aku nggak bisa bikin videonya tanpa gambar lho~\n\n` +
             `*Cara pakainya:*\n` +
@@ -47,7 +47,7 @@ async function handler(m, { sock }) {
     // Validasi: harus reply ke audio
     if (!quotedIsAudio) {
         await m.reply(
-            `⭐ *Itsuki AddSong!*\n\n` +
+            `⭐ *AKSZYN AddSong!*\n\n` +
             `Muu~ lagunya belum di-reply nih! 🎶\n` +
             `Aku butuh lagunya juga dong buat bikin videonya~\n\n` +
             `*Cara pakainya:*\n` +
@@ -60,7 +60,7 @@ async function handler(m, { sock }) {
 
     await m.react('🎵')
     await m.reply(
-        `⭐ *Itsuki AddSong!*\n\n` +
+        `⭐ *AKSZYN AddSong!*\n\n` +
         `Sebentar ya~ aku lagi gabungin gambar sama lagunya~ 🌸\n` +
         `> Nggak kemana-mana kok, aku di sini~ ✨💕`
     )
@@ -82,7 +82,7 @@ async function handler(m, { sock }) {
         if (!imgBuffer || imgBuffer.length === 0) {
             await m.react('💔')
             await m.reply(
-                `⭐ *Itsuki AddSong!*\n\n` +
+                `⭐ *AKSZYN AddSong!*\n\n` +
                 `Kyaa~ aku gagal download gambarnya nih~ 😢\n` +
                 `> Coba kirim ulang ya~ 🌸`
             )
@@ -91,7 +91,7 @@ async function handler(m, { sock }) {
         if (!audioBuffer || audioBuffer.length === 0) {
             await m.react('💔')
             await m.reply(
-                `⭐ *Itsuki AddSong!*\n\n` +
+                `⭐ *AKSZYN AddSong!*\n\n` +
                 `Kyaa~ aku gagal download lagunya nih~ 😢\n` +
                 `> Coba reply ulang audionya ya~ 🌸`
             )
@@ -119,7 +119,7 @@ async function handler(m, { sock }) {
         if (!fs.existsSync(outPath)) {
             await m.react('💔')
             await m.reply(
-                `⭐ *Itsuki AddSong!*\n\n` +
+                `⭐ *AKSZYN AddSong!*\n\n` +
                 `Muu~ videonya gagal dibuat nih~ 😔\n` +
                 `> Pastiin ffmpeg udah terinstall ya~ 🌸`
             )
@@ -132,10 +132,10 @@ async function handler(m, { sock }) {
             video: videoBuffer,
             mimetype: 'video/mp4',
             caption:
-                `⭐ *Itsuki AddSong!*\n\n` +
+                `⭐ *AKSZYN AddSong!*\n\n` +
                 `Ja~n! Videonya udah jadi~ 🎵✨\n` +
                 `Gambar + lagunya berhasil digabung lho!\n\n` +
-                `> *"いつき～なかの✨ loves you~!"* 💕🌸`
+                `> *"AKSZYN loves you~!"* 💕🌸`
         }, { quoted: m })
 
         await m.react('⭐')
@@ -144,7 +144,7 @@ async function handler(m, { sock }) {
         console.error('[AddSong] Error:', error)
         await m.react('💔')
         await m.reply(
-            `⭐ *Itsuki AddSong!*\n\n` +
+            `⭐ *AKSZYN AddSong!*\n\n` +
             `Kyaa~ ada yang salah nih, maaf ya~ 🙏\n` +
             `> _${error.message}_\n\n` +
             `> Coba lagi nanti ya~ 💕`

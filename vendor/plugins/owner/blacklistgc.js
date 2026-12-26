@@ -17,8 +17,8 @@ const pluginConfig = {
 }
 
 const AI = {
-    ok:   (msg) => `✨ *${msg}*\n\n> いつき～なかの✨ seneng bisa bantu kamu~ 💖`,
-    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, いつき～なかの✨ tetap di sini! ✨`,
+    ok:   (msg) => `✨ *${msg}*\n\n> AKSZYN seneng bisa bantu kamu~ 💖`,
+    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, AKSZYN tetap di sini! ✨`,
     warn: (msg) => `🌸 *Hmm~ Perhatiin dulu ya!*\n\n> ${msg}`,
 }
 

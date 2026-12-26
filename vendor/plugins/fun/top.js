@@ -24,7 +24,7 @@ async function handler(m, { sock }) {
 
     if (!kategori) {
         return m.reply(
-`🌸 *Itsuki Mode aktif~* ✨
+`🌸 *AKSZYN Mode aktif~* ✨
 
 Kategori nya mana nih~? 💭  
 Contoh yaa:
@@ -85,8 +85,8 @@ Ajak yang lain dulu yaa~ ✨`
                 tableRows,
                 m,
                 {
-                    header: '✨ *Itsuki memilih...* ✨\n_"Hehe~ hasilnya random ya, jangan terlalu serius~"_ 🌟',
-                    footer: '💜 Semua cuma hiburan yaa~ jangan baper 🤭\n— *いつき～なかの✨ is watching~* 👀'
+                    header: '✨ *AKSZYN memilih...* ✨\n_"Hehe~ hasilnya random ya, jangan terlalu serius~"_ 🌟',
+                    footer: '💜 Semua cuma hiburan yaa~ jangan baper 🤭\n— *AKSZYN is watching~* 👀'
                 }
             )
         } else {
@@ -96,7 +96,7 @@ Ajak yang lain dulu yaa~ ✨`
             })
 
             await m.reply(
-`✨ *Itsuki memilih...* ✨
+`✨ *AKSZYN memilih...* ✨
 
 🎤 *TOP 5 ${kategori.toUpperCase()}* 🎤  
 _"Hehe~ hasilnya random ya, jangan terlalu serius~"_ 🌟
@@ -104,7 +104,7 @@ _"Hehe~ hasilnya random ya, jangan terlalu serius~"_ 🌟
 ${list}💜 *Itu dia hasil pilihan hari ini~*  
 Semua cuma hiburan yaa~ jangan baper 🤭
 
-— *いつき～なかの✨ is watching~* 👀`,
+— *AKSZYN is watching~* 👀`,
                 { mentions: top5 }
             )
         }
@@ -113,9 +113,9 @@ Semua cuma hiburan yaa~ jangan baper 🤭
     } catch (error) {
         m.react('❌')
         m.reply(
-`⚠️ *Aduh... いつき～なかの✨ error nih...* 😢
+`⚠️ *Aduh... AKSZYN error nih...* 😢
 
-Kayaknya ada yang ganggu performa いつき～なかの✨ di panggung... 🎭  
+Kayaknya ada yang ganggu performa AKSZYN di panggung... 🎭  
 Coba lagi nanti yaa~
 
 > ${error.message}`

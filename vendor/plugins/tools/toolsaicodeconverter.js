@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "toolsaicodeconverter",
     alias: [],
     category: "tools",
-    description: "Endpoint Tools - いつき～なかの✨ Code Converter (/api/v1/tools/ai-code-converter).",
+    description: "Endpoint Tools - AKSZYN Code Converter (/api/v1/tools/ai-code-converter).",
     usage: ".toolsaicodeconverter <endpoint> [targetFramework=...]",
     example: ".toolsaicodeconverter contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "POST",
     path: "/api/v1/tools/ai-code-converter",
     defaultKey: "endpoint",
-    title: "Tools - いつき～なかの✨ Code Converter",
+    title: "Tools - AKSZYN Code Converter",
     usage: ".toolsaicodeconverter <endpoint> [targetFramework=...]",
     example: ".toolsaicodeconverter contoh"
 }

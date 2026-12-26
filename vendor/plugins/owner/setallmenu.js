@@ -40,8 +40,8 @@ async function handler(m, { sock, db }) {
         const selected = VARIANTS[variant]
         if (!selected) {
             await m.reply(
-                `✦ *Kon-いつき～なかの✨~* ✦\n\n` +
-                `Eeh~ \`${variant}\` bukan variant yang いつき～なかの✨ kenal deh~ 🌸\n` +
+                `✦ *Kon-AKSZYN~* ✦\n\n` +
+                `Eeh~ \`${variant}\` bukan variant yang AKSZYN kenal deh~ 🌸\n` +
                 `Gunakan: \`v1\` s/d \`v${Object.keys(VARIANTS).length}\` ya Kak~`
             )
             return
@@ -52,7 +52,7 @@ async function handler(m, { sock, db }) {
 
         await m.reply(
             `✦ *ᴀʟʟᴍᴇɴᴜ ᴅɪᴘᴇʀʙᴀʀᴜɪ~* ✦\n\n` +
-            `Yay~ いつき～なかの✨ sudah ganti tampilan allmenu-nya! ⭐\n\n` +
+            `Yay~ AKSZYN sudah ganti tampilan allmenu-nya! ⭐\n\n` +
             `> 📋 *V${selected.id} — ${selected.name}*\n` +
             `> _${selected.desc}_\n\n` +
             `_Semoga daftarnya makin rapi ya Kak~ 💕_`
@@ -70,8 +70,8 @@ async function handler(m, { sock, db }) {
 
     const bodyText =
         `✦ *sᴇᴛ ᴀʟʟᴍᴇɴᴜ ᴠᴀʀɪᴀɴᴛ* ✦\n\n` +
-        `Kon-いつき～なかの✨~ Kak *${m.pushName}*! 🌟\n` +
-        `Di sini いつき～なかの✨ bisa atur tampilan daftar semua menu~\n\n` +
+        `Kon-AKSZYN~ Kak *${m.pushName}*! 🌟\n` +
+        `Di sini AKSZYN bisa atur tampilan daftar semua menu~\n\n` +
         `> Variant aktif: *V${current}*\n` +
         `> _${VARIANTS[`v${current}`]?.name || 'Unknown'}_\n\n` +
         `> Pilih variant dari daftar di bawah ya~ 💕`
@@ -83,7 +83,7 @@ async function handler(m, { sock, db }) {
                     messageContextInfo: { deviceListMetadata: {}, deviceListMetadataVersion: 2 },
                     interactiveMessage: proto.Message.InteractiveMessage.fromObject({
                         body: proto.Message.InteractiveMessage.Body.fromObject({ text: bodyText }),
-                        footer: proto.Message.InteractiveMessage.Footer.fromObject({ text: config.bot?.name || 'Itsuki' }),
+                        footer: proto.Message.InteractiveMessage.Footer.fromObject({ text: config.bot?.name || 'AKSZYN' }),
                         header: proto.Message.InteractiveMessage.Header.fromObject({
                             title: '📋 AllMenu Variant',
                             subtitle: `${Object.keys(VARIANTS).length} variant tersedia`,
@@ -104,7 +104,7 @@ async function handler(m, { sock, db }) {
                             isForwarded: true,
                             forwardedNewsletterMessageInfo: {
                                 newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                                 serverMessageId: 127
                             }
                         }
@@ -115,7 +115,7 @@ async function handler(m, { sock, db }) {
 
         await sock.relayMessage(m.chat, msg.message, { messageId: msg.key.id })
     } catch {
-        let txt = `✦ *sᴇᴛ ᴀʟʟᴍᴇɴᴜ ᴠᴀʀɪᴀɴᴛ* ✦\n\nKon-いつき～なかの✨~! 🌟 Variant aktif: *V${current}*\n\n`
+        let txt = `✦ *sᴇᴛ ᴀʟʟᴍᴇɴᴜ ᴠᴀʀɪᴀɴᴛ* ✦\n\nKon-AKSZYN~! 🌟 Variant aktif: *V${current}*\n\n`
         for (const [key, val] of Object.entries(VARIANTS)) {
             const mark = val.id === current ? ' ✓' : ''
             txt += `> *${key.toUpperCase()}*${mark} — _${val.desc}_\n`

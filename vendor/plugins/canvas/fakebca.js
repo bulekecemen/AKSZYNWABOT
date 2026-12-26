@@ -3,7 +3,7 @@
  * Creator     : Rin imup lucu🤤
  * Link        : https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w
  * Note asli   : Jangan hapus wm ya hargai dari sumber share nya...
- * Penyesuaian : by Sea — untuk Itsuki Bot
+ * Penyesuaian : by Sea — untuk AKSZYN Bot
  */
 
 const axios = require('axios')

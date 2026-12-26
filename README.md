@@ -1,6 +1,6 @@
-# Bot WhatsApp (Baileys) — Versi Plugin
+# AKSZYN WhatsApp Bot (Baileys) — Versi Plugin
 
-Bot WhatsApp dengan [`@whiskeysockets/baileys`](https://github.com/WhiskeySockets/Baileys) yang memakai arsitektur plugin. Setiap perintah ada di satu file, jadi gampang ditambah atau diubah.
+Bot WhatsApp pribadi **AKSZYN** dengan [`@whiskeysockets/baileys`](https://github.com/WhiskeySockets/Baileys) yang memakai arsitektur plugin. Setiap perintah ada di satu file, jadi gampang ditambah atau diubah.
 
 Bot ini berisi **46 plugin bawaan** (buatan sendiri, format ESM) dan **1.355 plugin pindahan** dari bot referensi Itsuki Nakano v5 / Ourin MD (format lama, berjalan lewat lapisan kompatibilitas di `src/compat.js` dan folder `vendor/`). Total **1.401 perintah aktif**. Plugin bisa dimatikan atau diaktifkan lagi tanpa menghapus file lewat perintah `.plugin` (khusus owner).
 
@@ -115,7 +115,7 @@ Bagian yang paling sering diubah:
 
 ```js
 owner: {
-  name: 'Owner',
+  name: 'AKSZYN',
   number: ['6282343874881'],
 },
 
@@ -125,7 +125,7 @@ session: {
   usePairingCode: true,
 },
 
-bot: { name: 'Itsu Lite', ... },
+bot: { name: 'AKSZYN', ... },
 command: { prefix: '.' },
 APIkey: { vamx: '', ... },
 ```
@@ -139,14 +139,14 @@ Nilai di `config.js` juga dipakai plugin pindahan (`vendor/config.js` membaca ni
 
 | Variable | Default | Fungsi |
 | --- | --- | --- |
-| `BOT_NAME` | `Itsu Lite` | Nama bot di menu dan info |
+| `BOT_NAME` | `AKSZYN` | Nama bot di menu dan info |
 | `PREFIX` | `.` | Awalan perintah (di Termux env `PREFIX` milik sistem diabaikan; pakai `BOT_PREFIX` bila perlu) |
 | `BOT_PREFIX` | kosong | Awalan perintah, menang atas `PREFIX` |
 | `OWNER_NUMBER` | kosong | Nomor owner, pisahkan dengan koma untuk lebih dari satu |
 | `AUTH_DIR` | `auth_info` | Folder penyimpanan sesi |
 | `PAIRING_NUMBER` | kosong | Nomor bot untuk mode pairing code |
 | `PAIRING_CODE` | kosong | Kode pairing custom 8 karakter (opsional) |
-| `OWNER_NAME` | `Owner` | Nama owner untuk plugin pindahan |
+| `OWNER_NAME` | `AKSZYN` | Nama owner untuk plugin pindahan |
 | `TIMEZONE` | `Asia/Jakarta` | Zona waktu untuk jam, kalender, dan daily |
 | `DATABASE_FILE` | `database/db.json` | Lokasi database JSON bawaan |
 | `PLUGIN_STATE_FILE` | `database/plugins.json` | File daftar plugin yang dinonaktifkan |

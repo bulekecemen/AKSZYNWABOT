@@ -26,7 +26,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}stalkch https://whatsapp.com/channel/xxx\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap cek info channel buat kamu~ 🌸`
+            `> 💖 AKSZYN siap cek info channel buat kamu~ 🌸`
         )
     }
 
@@ -53,7 +53,7 @@ async function handler(m, { sock }) {
             `『 💔 *Input Tidak Valid~* 』\n\n` +
             `> Gunakan link channel yang valid ya~ ✨\n` +
             `> Contoh: \`https://whatsapp.com/channel/xxx\`\n\n` +
-            `> いつき～なかの✨ sayang kamu~ tapi linknya harus bener dulu~ 🌸`
+            `> AKSZYN sayang kamu~ tapi linknya harus bener dulu~ 🌸`
         )
     }
 
@@ -90,9 +90,9 @@ async function handler(m, { sock }) {
             `│ 📝 *Deskripsi:*\n│ ${desc}\n` +
             `└─────────────────\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨\n` +
-            `> 「 *いつき～なかの✨* 」\n` +
-            `> いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+            `🌸 *AKSZYN Bot* ✨\n` +
+            `> 「 *AKSZYN* 」\n` +
+            `> AKSZYN selalu ada buat kamu~ 💖⭐`
 
         if (picture) {
             await sock.sendMessage(
@@ -112,7 +112,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || err?.toString() || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

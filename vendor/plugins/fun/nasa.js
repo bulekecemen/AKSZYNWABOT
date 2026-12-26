@@ -16,15 +16,15 @@
 
   ── Penyesuaian ─────────────────
   ✦ Disesuaikan  : 𝐍𝐚𝐤𝐚𝐧𝐨™
-  ✦ Bot          : Itsuki Bot (nakano)
+  ✦ Bot          : AKSZYN Bot (nakano)
   ✦ Perubahan    : - ESM ke CJS (pluginConfig + handler(m, { sock }))
-                   - Tampilan pesan tema Itsuki
+                   - Tampilan pesan tema AKSZYN
                    - Hasil dikirim sebagai gambar WebP (frame gabungan)
                    - Fallback: kirim tile satu per satu jika frame gagal
                    - Info lokasi tiap tile ikut dikirim
                    - WebAssembly di-load dari @jsquash/webp via createRequire
 
-  「いつき～なかの✨」 Mohon jangan hapus watermark ini
+  「AKSZYN」 Mohon jangan hapus watermark ini
 **/
 
 const config = require('../../config')
@@ -38,7 +38,7 @@ const pluginConfig = {
     category: 'fun',
     description: 'Ubah nama jadi tile foto satelit Landsat NASA',
     usage: '.nasa <nama>',
-    example: '.nasa Itsuki',
+    example: '.nasa AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -332,10 +332,10 @@ async function handler(m, { sock }) {
     if (!input) {
         return m.reply(
             `🌌 *ɴᴀsᴀ ɴᴀᴍᴇ ɢᴇɴᴇʀᴀᴛᴏʀ* ⭐\n\n` +
-            `> Ketik namamu, いつき～なかの✨ minta NASA buat fotonya dari luar angkasa~ 🛰️✨\n\n` +
+            `> Ketik namamu, AKSZYN minta NASA buat fotonya dari luar angkasa~ 🛰️✨\n\n` +
             `╭─❖ 「 📋 ᴄᴀʀᴀ ᴘᴀᴋᴀɪ 」\n` +
             `┃ ◦ \`${prefix}nasa <nama>\`\n` +
-            `┃ ◦ Contoh: \`${prefix}nasa Itsuki\`\n` +
+            `┃ ◦ Contoh: \`${prefix}nasa AKSZYN\`\n` +
             `┃ ◦ Maks. 18 karakter, huruf A-Z saja\n` +
             `╰─❖`
         )
@@ -345,7 +345,7 @@ async function handler(m, { sock }) {
     if (input.length > MAX_NAME_LENGTH) {
         return m.reply(
             `❌ *ɴᴀᴍᴀ ᴛᴇʀʟᴀʟᴜ ᴘᴀɴᴊᴀɴɢ* 💫\n\n` +
-            `> Maksimal ${MAX_NAME_LENGTH} karakter ya, いつき～なかの✨ gak sanggup bawa tile segitu~ 😅`
+            `> Maksimal ${MAX_NAME_LENGTH} karakter ya, AKSZYN gak sanggup bawa tile segitu~ 😅`
         )
     }
     if (!/^[A-Za-z ]+$/.test(input)) {
@@ -381,7 +381,7 @@ async function handler(m, { sock }) {
             tileLines + '\n' +
             `╰─❖\n\n` +
             `> Ini dia nama kamu difoto dari luar angkasa~ Keren kan? ✨👑\n` +
-            `「いつき～なかの✨」`
+            `「AKSZYN」`
 
         console.log(`[nasa] tiles=${tiles.length} buffers=${buffers.size}`)
 
@@ -437,7 +437,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ* 💫\n\n` +
             `> ${msg}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ percaya next take pasti berhasil~ ⭐`
+            `> Coba lagi ya, AKSZYN percaya next take pasti berhasil~ ⭐`
         )
     }
 }

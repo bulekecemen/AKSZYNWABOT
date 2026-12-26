@@ -97,7 +97,7 @@ async function handler(m, { sock }) {
             `╰┈┈┈┈┈┈┈┈⬡\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
             `> ${m.prefix}stickerpack anime\n` +
-            `> ${m.prefix}stickerpack Itsuki\n` +
+            `> ${m.prefix}stickerpack AKSZYN\n` +
             `> ${m.prefix}stickerpack cat`
         )
     }

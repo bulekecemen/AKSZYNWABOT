@@ -68,7 +68,7 @@ async function handler(m, { sock }) {
         rich.addText('\nPilih menu interaktif di bawah ini:\n', { variant: 'body' })
         rich.addText('📊 • Info Bot\n📡 • Cek IP\n📱 • QR Code\n❓ • Bantuan\n', { variant: 'body' })
         rich.addText('\nKetik `.web info` atau `.web ip` dll.', { variant: 'body' })
-        rich.addText('• Itsuki • 2026', { variant: 'caption' })
+        rich.addText('• AKSZYN • 2026', { variant: 'caption' })
         
         await rich.send(m.chat)
         return
@@ -83,7 +83,7 @@ async function handler(m, { sock }) {
         rich.addText('# 📊 INFO BOT', { variant: 'h1' })
         rich.addText('✨ Detail Bot', { variant: 'caption' })
         rich.addText(
-            `\n🤖 Nama: ${config.bot?.name || 'Itsuki'}\n` +
+            `\n🤖 Nama: ${config.bot?.name || 'AKSZYN'}\n` +
             `📦 Versi: ${config.bot?.version || '2.3.0'}\n` +
             `👨‍💻 Developer: ${config.bot?.developer || 'SeaPRST'}\n` +
             `📱 Mode: ${config.mode || 'public'}\n` +
@@ -91,7 +91,7 @@ async function handler(m, { sock }) {
             { variant: 'body' }
         )
         rich.addText('\nKetik `.web back` untuk kembali.', { variant: 'body' })
-        rich.addText('• Itsuki • 2026', { variant: 'caption' })
+        rich.addText('• AKSZYN • 2026', { variant: 'caption' })
         
         await rich.send(m.chat)
         return
@@ -120,7 +120,7 @@ async function handler(m, { sock }) {
             { variant: 'body' }
         )
         rich.addText('\nKetik `.web back` untuk kembali.', { variant: 'body' })
-        rich.addText('• Itsuki • 2026', { variant: 'caption' })
+        rich.addText('• AKSZYN • 2026', { variant: 'caption' })
         
         await rich.send(m.chat)
         return
@@ -143,7 +143,7 @@ async function handler(m, { sock }) {
             { variant: 'body' }
         )
         rich.addText('\nKetik `.web back` untuk kembali.', { variant: 'body' })
-        rich.addText('• Itsuki • 2026', { variant: 'caption' })
+        rich.addText('• AKSZYN • 2026', { variant: 'caption' })
         
         await rich.send(m.chat)
         return
@@ -169,7 +169,7 @@ async function handler(m, { sock }) {
             { variant: 'body' }
         )
         rich.addText('\nKetik `.web back` untuk kembali.', { variant: 'body' })
-        rich.addText('• Itsuki • 2026', { variant: 'caption' })
+        rich.addText('• AKSZYN • 2026', { variant: 'caption' })
         
         await rich.send(m.chat)
         return
@@ -192,7 +192,7 @@ async function handler(m, { sock }) {
             { variant: 'body' }
         )
         rich.addText('\nKetik `.web info` atau `.web ip` dll.', { variant: 'body' })
-        rich.addText('• Itsuki • 2026', { variant: 'caption' })
+        rich.addText('• AKSZYN • 2026', { variant: 'caption' })
         
         await rich.send(m.chat)
         return

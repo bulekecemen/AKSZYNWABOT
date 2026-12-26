@@ -125,7 +125,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}ytstalk mrbeast\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap stalk channel YouTube buat kamu~ 🌸`
+            `> 💖 AKSZYN siap stalk channel YouTube buat kamu~ 🌸`
         )
     }
 
@@ -149,7 +149,7 @@ async function handler(m, { sock }) {
             m.react('❌')
             return m.reply(
                 `『 💔 *Gagal Ambil Data~* 』\n\n` +
-                `> いつき～なかの✨ gagal parsing halaman YouTube~\n` +
+                `> AKSZYN gagal parsing halaman YouTube~\n` +
                 `> Mungkin struktur halaman berubah atau kena redirect consent~\n` +
                 `> Coba lagi nanti ya~ 🌸`
             )
@@ -212,9 +212,9 @@ async function handler(m, { sock }) {
 
         caption +=
             `\n✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨\n` +
-            `> 「 *いつき～なかの✨* 」\n` +
-            `> いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+            `🌸 *AKSZYN Bot* ✨\n` +
+            `> 「 *AKSZYN* 」\n` +
+            `> AKSZYN selalu ada buat kamu~ 💖⭐`
 
         m.react('✅')
 
@@ -238,7 +238,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${error.message || 'Unknown error'}${hint}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

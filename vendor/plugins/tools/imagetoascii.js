@@ -5,7 +5,7 @@
 ┊ ✧ Author   : 𝐍𝐚𝐤𝐚𝐧𝐨™
 ┊ ✧ Version  : 2.0.0
 ┊ ✧ Created  : 2026-11-30
-┊ ✧ Base     : Itsuki Bot (CJS)
+┊ ✧ Base     : AKSZYN Bot (CJS)
 ┊ ✧ Command  : .imagetoascii / .imagetoasci / .imgascii / .ascii
 ┊ ✧ Desc     : Ubah gambar (reply, caption, atau URL) jadi seni ASCII
 ┊ ✧ Source   : image_to_ascii.py (buatan sendiri, Sea1Itsuki)
@@ -275,7 +275,7 @@ async function handler(m, ctx) {
     if (!target && !url) {
         return m.reply(
             '🖼️ *ɪᴍᴀɢᴇ ᴛᴏ ᴀsᴄɪɪ* 🎤\n\n' +
-            '> いつき～なかの✨ butuh gambarnya dulu dong~ ✨\n\n' +
+            '> AKSZYN butuh gambarnya dulu dong~ ✨\n\n' +
             '╭┈┈⬡「 📋 ᴄᴀʀᴀ ᴘᴀᴋᴀɪ 」\n' +
             '┃ ◦ Reply gambar: `' + prefix + 'ascii`\n' +
             '┃ ◦ Kirim gambar + caption: `' + prefix + 'ascii`\n' +
@@ -311,8 +311,8 @@ async function handler(m, ctx) {
             '┃ ◦ Baris  : *' + rows + '*\n' +
             (isEmoji ? '' : '┃ ◦ Invert : *' + (invert ? 'YA' : 'TIDAK') + '*\n') +
             '╰┈┈⬡\n\n' +
-            '> Nih hasilnya, いつき～なかの✨ udah gambarin buat kamu~ 💖\n' +
-            '「いつき～なかの✨」'
+            '> Nih hasilnya, AKSZYN udah gambarin buat kamu~ 💖\n' +
+            '「AKSZYN」'
 
             const tag = isEmoji ? 'emoji' : 'ascii-' + mode
         await sock.sendMessage(m.chat, {
@@ -332,7 +332,7 @@ async function handler(m, ctx) {
         return m.reply(
             '❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n' +
             '> ' + msg + '\n\n' +
-            '> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~'
+            '> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~'
         )
     }
 }

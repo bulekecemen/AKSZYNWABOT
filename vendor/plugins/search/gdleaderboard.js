@@ -1,5 +1,5 @@
 /**
-‎✧ Name    : gdstars (Itsuki Idol ID ver.)
+‎✧ Name    : gdstars (AKSZYN Idol ID ver.)
 ‎✧ Category: search
 **/
 
@@ -19,7 +19,7 @@ const pluginConfig = {
         "gdcoins"
     ],
     category: "search",
-    description: "💖 Leaderboard Geometry Dash style Itsuki (ID Version)",
+    description: "💖 Leaderboard Geometry Dash style AKSZYN (ID Version)",
     usage: ".gdleaderboard [kategori] [jumlah]",
     example: ".gdleaderboard stars 10",
     cooldown: 5,
@@ -60,7 +60,7 @@ async function handler(m, { sock }) {
 ⚙️ LIMIT:
 Minimal 3 • Maksimal 20 player
 
-💖 Itsuki selalu melihat kamu~ ✨`
+💖 AKSZYN selalu melihat kamu~ ✨`
         )
     }
 
@@ -169,7 +169,7 @@ Minimal 3 • Maksimal 20 player
 
 ━━━━━━━━━━━━━━
 💫 “Bintang tidak pernah berhenti bersinar~” 💫
-🎀 Itsuki Bot`
+🎀 AKSZYN Bot`
             }
         )
 

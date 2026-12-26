@@ -5,7 +5,7 @@ const pluginConfig = {
     name: 'twitter',
     alias: ['twit', 'twdl', 'x'],
     category: 'downloader',
-    description: '🌸 Itsuki Style - Download Video/Media dari X (Twitter)!',
+    description: '🌸 AKSZYN Style - Download Video/Media dari X (Twitter)!',
     usage: '.twitter <link twitter/x>',
     example: '.twitter https://x.com/bear_ff00/status/2041113804495634811',
     isOwner: false,
@@ -25,7 +25,7 @@ async function handler(m, { sock }) { // Hapus 'args' di sini karena kita pakai 
         
         if (!url) return m.reply('💡 Masukkan link Twitter (X) yang valid ya, Senpai!~\n✨ Contoh: .twitter https://x.com/xxx/status/xxx')
 
-        await m.reply('⌛ Tunggu sebentar ya, Itsuki sedang mengambil videonya... ✨')
+        await m.reply('⌛ Tunggu sebentar ya, AKSZYN sedang mengambil videonya... ✨')
 
         const res = await vamxGet('/api/v1/download/twitter', { url })
 

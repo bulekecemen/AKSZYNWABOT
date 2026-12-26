@@ -82,7 +82,7 @@ function getContextInfo(extra = {}) {
         isForwarded: true,
         forwardedNewsletterMessageInfo: {
             newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-            newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki-Bot',
+            newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN-Bot',
             serverMessageId: 127
         },
         ...extra
@@ -120,7 +120,7 @@ async function getSimpleContextInfo(sock, m, text, defaultOptions = {}, options 
     return sock.sendMessage(m.chat, {
         document: fs.readFileSync(path.join(process.cwd(), 'package.json')),
         mimetype: 'image/png',
-        fileName: config.bot?.name || 'Itsuki-Bot',
+        fileName: config.bot?.name || 'AKSZYN-Bot',
         fileLength: 99999999999999,
         jpegThumbnail: cachedThumb
             ? await sharp(cachedThumb)
@@ -225,10 +225,10 @@ async function sendCategoryList(m, sock, db, variant) {
                         interactiveMessage: proto.Message.InteractiveMessage.fromObject({
                             body: proto.Message.InteractiveMessage.Body.fromObject({ text: bodyText }),
                             footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                                text: `© ${config.bot?.name || 'Itsuki-Bot'} | ${visibleCats.length} Kategori`
+                                text: `© ${config.bot?.name || 'AKSZYN-Bot'} | ${visibleCats.length} Kategori`
                             }),
                             header: proto.Message.InteractiveMessage.Header.fromObject({
-                                title: config.bot?.name || 'Itsuki-Bot',
+                                title: config.bot?.name || 'AKSZYN-Bot',
                                 hasMediaAttachment: false
                             }),
                             nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.fromObject({
@@ -255,7 +255,7 @@ async function sendCategoryList(m, sock, db, variant) {
                                 isForwarded: true,
                                 forwardedNewsletterMessageInfo: {
                                     newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                                    newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki-Bot',
+                                    newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN-Bot',
                                     serverMessageId: 127
                                 }
                             }
@@ -308,7 +308,7 @@ async function sendCategoryList(m, sock, db, variant) {
                     itemCount: totalAll,
                     status: 'INQUIRY',
                     surface: 'CATALOG',
-                    message: `${config.bot?.name || 'Itsuki-Bot'} Menu`,
+                    message: `${config.bot?.name || 'AKSZYN-Bot'} Menu`,
                     orderTitle: `📋 ${totalAll} Commands`,
                     sellerJid: config.botNumber ? `${config.botNumber}@s.whatsapp.net` : m.sender,
                     token: 'nakano-menuitsuki-v4',
@@ -319,7 +319,7 @@ async function sendCategoryList(m, sock, db, variant) {
                         forwardingScore: 9999,
                         forwardedNewsletterMessageInfo: {
                             newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                            newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki-Bot',
+                            newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN-Bot',
                             serverMessageId: 127
                         }
                     }
@@ -413,7 +413,7 @@ if (cachedImage) {
                                 isForwarded: true,
                                 forwardedNewsletterMessageInfo: {
                                     newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                                    newsletterName: `- ${config.saluran?.name || config.bot?.name || 'Itsuki-Bot'}`,
+                                    newsletterName: `- ${config.saluran?.name || config.bot?.name || 'AKSZYN-Bot'}`,
                                     serverMessageId: -1
                                 }
                             },
@@ -541,7 +541,7 @@ async function sendCommandList(m, sock, matchedCat, variant) {
                         isForwarded: true, forwardingScore: 9999,
                         forwardedNewsletterMessageInfo: {
                             newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                            newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki-Bot',
+                            newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN-Bot',
                             serverMessageId: 127
                         }
                     }

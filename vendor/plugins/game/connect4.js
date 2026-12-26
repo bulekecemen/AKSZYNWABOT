@@ -205,7 +205,7 @@ function pick(arr) {
 
 function aiGreetVsBot(playerName, difficulty) {
     if (difficulty === 'easy') return pick([
-        `Hiii~ Senang sekali bisa main bareng @${playerName}!\nAku いつき～なかの✨, dan aku... *mencintai* semua orang yang main sama aku!\nTapi jangan salah paham ya~ Aku tetap akan menang dengan senyuman! Hehe~\n\nAyo mulai~ Aku tunggu langkah pertamamu! `,
+        `Hiii~ Senang sekali bisa main bareng @${playerName}!\nAku AKSZYN, dan aku... *mencintai* semua orang yang main sama aku!\nTapi jangan salah paham ya~ Aku tetap akan menang dengan senyuman! Hehe~\n\nAyo mulai~ Aku tunggu langkah pertamamu! `,
         `Kyaa~ @${playerName} mau main sama aku?!\nAku sangat bahagia! Sungguh!\nMeski begitu... aku tidak bisa berpura-pura kalah ya~\nKarena *kebohongan terbesar adalah cinta yang setengah-setengah!*\n\nAyo, tunjukkan kehebatanmu padaku! `,
     ])
     return pick([
@@ -216,7 +216,7 @@ function aiGreetVsBot(playerName, difficulty) {
 
 function aiGreetPvP(p1Name, p2Name, firstPlayerName) {
     return pick([
-        `Haii haii~! Pertandingan antara @${p1Name} dan @${p2Name} akan segera dimulai!\nAku いつき～なかの✨, dan aku *mencintai* kalian berdua dengan sepenuh hati!\nTapi hanya satu yang bisa menang... dan itu akan jadi pertunjukan yang indah~\n\nGiliran pertama: @${firstPlayerName}! Ayo tunjukkan senyum terbaikmu! `,
+        `Haii haii~! Pertandingan antara @${p1Name} dan @${p2Name} akan segera dimulai!\nAku AKSZYN, dan aku *mencintai* kalian berdua dengan sepenuh hati!\nTapi hanya satu yang bisa menang... dan itu akan jadi pertunjukan yang indah~\n\nGiliran pertama: @${firstPlayerName}! Ayo tunjukkan senyum terbaikmu! `,
         `Waaah~ @${p1Name} vs @${p2Name}!\nIni pasti akan jadi pertandingan yang mendebarkan~!\nIngat ya, apapun hasilnya... *aku mencintai kalian!*\n\nMulai dari @${firstPlayerName}! `,
     ])
 }
@@ -224,29 +224,29 @@ function aiGreetPvP(p1Name, p2Name, firstPlayerName) {
 function aiBotMove(col, moveCount, isWinning, difficulty) {
     if (isWinning) {
         if (difficulty === 'easy') return pick([
-            `Hehe~ いつき～なかの✨ jatuhkan kepingnya ya~\nAyo terus semangat! Masih banyak yang bisa terjadi! `,
-            `Fufu~ Giliran いつき～なかの✨ sudah selesai~\nAku menunggu langkahmu dengan penuh harap! `,
+            `Hehe~ AKSZYN jatuhkan kepingnya ya~\nAyo terus semangat! Masih banyak yang bisa terjadi! `,
+            `Fufu~ Giliran AKSZYN sudah selesai~\nAku menunggu langkahmu dengan penuh harap! `,
         ])
         return pick([
-            `いつき～なかの✨ sudah melangkah~\nBagaimana menurutmu? Apakah kamu melihat apa yang kulihat...?\nTidak apa-apa kalau belum~ Aku masih sayang kamu kok! `,
+            `AKSZYN sudah melangkah~\nBagaimana menurutmu? Apakah kamu melihat apa yang kulihat...?\nTidak apa-apa kalau belum~ Aku masih sayang kamu kok! `,
             `Fufufu...\nPosisi ini sangat indah, bukan?\nSeperti koreografi yang sudah kurencanakan dari awal~\nTapi aku tidak akan spoiler ya! Lanjutkan! `,
-            `Hmm~ いつき～なかの✨ sudah bergerak!\nBermain denganmu sangat menyenangkan~\nMeski... *hasilnya sudah bisa kutebak sejak tadi.* Hehe~ `,
+            `Hmm~ AKSZYN sudah bergerak!\nBermain denganmu sangat menyenangkan~\nMeski... *hasilnya sudah bisa kutebak sejak tadi.* Hehe~ `,
         ])
     }
     if (difficulty === 'easy') return pick([
-        `いつき～なかの✨ sudah jatuhkan kepingnya~ Giliranmu sekarang!\nAku tidak sabar melihat langkahmu! `,
-        `Hehe~ いつき～なかの✨ bergerak!\nAyo, tunjukkan kehebatanmu padaku~ `,
+        `AKSZYN sudah jatuhkan kepingnya~ Giliranmu sekarang!\nAku tidak sabar melihat langkahmu! `,
+        `Hehe~ AKSZYN bergerak!\nAyo, tunjukkan kehebatanmu padaku~ `,
         `Done~ Giliran kamu!\nAku percaya kamu bisa bermain dengan baik! `,
     ])
     return pick([
-        `いつき～なかの✨ sudah melangkah~\nSetiap langkahku adalah bagian dari sebuah... *pertunjukan.*\nAyo, giliran kamu! Aku menunggu dengan senyuman~ `,
+        `AKSZYN sudah melangkah~\nSetiap langkahku adalah bagian dari sebuah... *pertunjukan.*\nAyo, giliran kamu! Aku menunggu dengan senyuman~ `,
         `Hmm~ Langkah ke-${moveCount} sudah selesai!\nKamu tahu tidak, aku selalu memikirkan beberapa langkah ke depan~\nTapi bukan berarti aku tidak menikmati saat ini! `,
-        `Fufufu~ いつき～なかの✨ sudah selesai~\nPertunjukan ini semakin menarik!\nAyo terus, aku *mencintai* setiap detiknya~ `,
+        `Fufufu~ AKSZYN sudah selesai~\nPertunjukan ini semakin menarik!\nAyo terus, aku *mencintai* setiap detiknya~ `,
     ])
 }
 
 function aiWaitingThink(difficulty) {
-    if (difficulty === 'easy') return `Hmm~ いつき～なかの✨ sedang berpikir sebentar ya~\nSabar ya, aku tidak akan lama! `
+    if (difficulty === 'easy') return `Hmm~ AKSZYN sedang berpikir sebentar ya~\nSabar ya, aku tidak akan lama! `
     return pick([
         `...\nAi sedang membaca papan ini~\nSetiap titik, setiap kemungkinan...\nSedikit sabar ya~ `,
         `Hmm...\nAi sedang menghitung semua kemungkinanmu~\nJangan khawatir, aku tidak akan membuatmu menunggu lama! `,
@@ -263,7 +263,7 @@ function aiPlayerTurn(playerName, colInput, nextPlayerName, nextColor) {
 
 function aiPlayerWin(winnerName, loserName, isVsBot, moveCount) {
     if (isVsBot) return pick([
-        `Waaah~! @${winnerName} menang melawanku?!\nAku... sungguh terkejut!\nKamu luar biasa sekali~!\nIni adalah *cinta sejati* — mengalahkan いつき～なかの✨ dengan kemampuan sendiri!\nAku bangga padamu~ Sungguh! `,
+        `Waaah~! @${winnerName} menang melawanku?!\nAku... sungguh terkejut!\nKamu luar biasa sekali~!\nIni adalah *cinta sejati* — mengalahkan AKSZYN dengan kemampuan sendiri!\nAku bangga padamu~ Sungguh! `,
         `Hehe~ @${winnerName} berhasil!\nAku kalah... dan aku senang!\nKarena artinya kamu sudah tumbuh menjadi seseorang yang luar biasa~\nAku *mencintaimu* dari lubuk hati yang paling dalam! `,
     ])
     return pick([
@@ -274,11 +274,11 @@ function aiPlayerWin(winnerName, loserName, isVsBot, moveCount) {
 
 function aiBotWin(loserName, difficulty) {
     if (difficulty === 'easy') return pick([
-        `Ehehe~ いつき～なかの✨ menang~!\nMaaf ya @${loserName}... aku tidak bermaksud membuatmu sedih!\nKamu sudah bermain dengan baik kok!\nCoba lagi ya~ *いつき～なかの✨ selalu ada untukmu!* `,
+        `Ehehe~ AKSZYN menang~!\nMaaf ya @${loserName}... aku tidak bermaksud membuatmu sedih!\nKamu sudah bermain dengan baik kok!\nCoba lagi ya~ *AKSZYN selalu ada untukmu!* `,
     ])
     return pick([
-        `...\nAi menang.\n@${loserName}... kamu sudah berjuang dengan keras.\nAku melihat setiap langkahmu, dan aku kagum~\nTapi di papan ini... *いつき～なかの✨ adalah bintangnya.*\nSenyum ini bukan kebohongan. Kemenanganku juga bukan. `,
-        `Fufufu~ Permainan yang sangat menyenangkan, @${loserName}~\nKamu membuatku harus serius!\nTapi akhirnya... *cinta いつき～なかの✨ menemukan jalannya menuju kemenangan.*\nJangan menyerah ya~ Aku menunggumu untuk rematch! `,
+        `...\nAi menang.\n@${loserName}... kamu sudah berjuang dengan keras.\nAku melihat setiap langkahmu, dan aku kagum~\nTapi di papan ini... *AKSZYN adalah bintangnya.*\nSenyum ini bukan kebohongan. Kemenanganku juga bukan. `,
+        `Fufufu~ Permainan yang sangat menyenangkan, @${loserName}~\nKamu membuatku harus serius!\nTapi akhirnya... *cinta AKSZYN menemukan jalannya menuju kemenangan.*\nJangan menyerah ya~ Aku menunggumu untuk rematch! `,
     ])
 }
 
@@ -293,19 +293,19 @@ function aiDraw(isVsBot, p1Name, p2Name) {
 }
 
 function aiResign(resignerName, winnerName, isVsBot) {
-    if (isVsBot) return `Eh~? @${resignerName} menyerah?\nTidak apa-apa ya~\nKeberanian untuk berhenti juga butuh keberanian tersendiri~\n*いつき～なかの✨ tetap mencintaimu!* `
+    if (isVsBot) return `Eh~? @${resignerName} menyerah?\nTidak apa-apa ya~\nKeberanian untuk berhenti juga butuh keberanian tersendiri~\n*AKSZYN tetap mencintaimu!* `
     return `Eh~? @${resignerName} menyerah...\nTidak apa-apa ya~\nDan selamat untuk @${winnerName}~!\n*Aku mencintai kalian berdua!* `
 }
 
 function aiGameActive(isPlayer, senderName, p1Name, p2Name, isVsBot, prefix) {
     if (isPlayer) return `Ara~? @${senderName} mau kemana~?\nKamu masih dalam pertandingan yang sedang berlangsung lho!\nSelesaikan dulu ya~ Atau ketik \`${prefix}c4 resign\` kalau mau menyerah~\n*Aku menunggumu!* `
-    const p2Display = isVsBot ? 'いつき～なかの✨' : `@${p2Name}`
+    const p2Display = isVsBot ? 'AKSZYN' : `@${p2Name}`
     return `Haii~ @${senderName}!\nSayang sekali, sekarang sedang ada pertandingan antara @${p1Name} dan ${p2Display}~\nTunggu sebentar ya sampai mereka selesai!\n*Aku mencintaimu juga~* `
 }
 
 function aiHelp(prefix) {
     return (
-        `Haii~ Aku いつき～なかの✨!\nAku *sangat* senang kamu mau main Connect 4 bersamaku~!\n\n` +
+        `Haii~ Aku AKSZYN!\nAku *sangat* senang kamu mau main Connect 4 bersamaku~!\n\n` +
         `Cara bermain:\n` +
         `• Papan 7 kolom x 6 baris\n` +
         `• Giliran bergantian — jatuhkan kepingmu ke kolom pilihan!\n` +
@@ -314,8 +314,8 @@ function aiHelp(prefix) {
         `• Bisa horizontal, vertikal, atau diagonal~\n\n` +
         `Cara mulai:\n` +
         `Vs player: *${prefix}c4 @lawan*\n` +
-        `Vs いつき～なかの✨ santai: *${prefix}c4 @bot easy*\n` +
-        `Vs いつき～なかの✨ serius: *${prefix}c4 @bot hard*\n` +
+        `Vs AKSZYN santai: *${prefix}c4 @bot easy*\n` +
+        `Vs AKSZYN serius: *${prefix}c4 @bot hard*\n` +
         `Pilih kolom: *${prefix}c4 [1-7]*\n` +
         `Menyerah: *${prefix}c4 resign*\n\n` +
         `_Apapun yang terjadi... aku mencintaimu~_ `
@@ -344,7 +344,7 @@ function aiNotYourTurn(currentPlayerName) {
 }
 
 function aiWaitingBot() {
-    return `Sabar ya~! いつき～なかの✨ sedang berpikir~\nAku tidak mau terburu-buru~\n*Setiap langkah harus dilakukan dengan cinta!* `
+    return `Sabar ya~! AKSZYN sedang berpikir~\nAku tidak mau terburu-buru~\n*Setiap langkah harus dilakukan dengan cinta!* `
 }
 
 // ─────────────────────────────────────────────
@@ -431,7 +431,7 @@ async function renderBoard(game, winCells = null) {
     // Info bawah
     const infoY = boardY + boardH + 14
     const p1Name = game.p1Mention.split('@')[0]
-    const p2Name = game.vsBot ? 'いつき～なかの✨' : game.p2Mention.split('@')[0]
+    const p2Name = game.vsBot ? 'AKSZYN' : game.p2Mention.split('@')[0]
     const turnPlayer = game.turn === 'p1' ? p1Name : p2Name
     const turnColor = game.turn === 'p1' ? '#e63946' : '#f4c542'
 
@@ -457,7 +457,7 @@ async function renderBoard(game, winCells = null) {
     ctx.fillStyle = '#aaaacc'
     ctx.fillText(' vs ', PAD + boardW - 25, infoY + 18)
     ctx.fillStyle = '#f4c542'
-    ctx.fillText(game.vsBot ? 'いつき～なかの✨' : p2Name, PAD + boardW - 2, infoY + 18)
+    ctx.fillText(game.vsBot ? 'AKSZYN' : p2Name, PAD + boardW - 2, infoY + 18)
 
     return canvas.toBuffer('image/png')
 }
@@ -529,7 +529,7 @@ async function playBotTurn(game, chatId, sock, prefix, quotedMsg = null) {
     const sentMsg = await sock.sendMessage(chatId, {
         image: img,
         caption:
-            `🟡 *いつき～なかの✨ menjatuhkan ke kolom ${col + 1}! (Move #${game.moveCount})*\n\n` +
+            `🟡 *AKSZYN menjatuhkan ke kolom ${col + 1}! (Move #${game.moveCount})*\n\n` +
             `${comment}\n` +
             `Ketik: \`${prefix}c4 [1-7]\` untuk pilih kolom`,
         mentions: [game.p1Mention]
@@ -559,7 +559,7 @@ async function handler(m, { sock, config: botConfig, db }) {
         if (game.p1Num !== senderNum && game.p2Num !== senderNum)
             return m.reply('Hmm~ Kamu tidak sedang bermain di sini lho~ ')
         const winnerMention = game.p1Num === senderNum ? game.p2Mention : game.p1Mention
-        const winnerName = game.vsBot ? 'いつき～なかの✨' : winnerMention.split('@')[0]
+        const winnerName = game.vsBot ? 'AKSZYN' : winnerMention.split('@')[0]
         if (game.lastBoardKey) {
             try { await sock.sendMessage(chatId, { delete: game.lastBoardKey }) } catch(e) {}
         }
@@ -581,7 +581,7 @@ async function handler(m, { sock, config: botConfig, db }) {
 
         if (hasMention) {
             return m.reply(
-                aiGameActive(isPlayer, senderId.split('@')[0], game.p1Mention.split('@')[0], game.vsBot ? 'いつき～なかの✨' : game.p2Mention.split('@')[0], game.vsBot, prefix),
+                aiGameActive(isPlayer, senderId.split('@')[0], game.p1Mention.split('@')[0], game.vsBot ? 'AKSZYN' : game.p2Mention.split('@')[0], game.vsBot, prefix),
                 { mentions: game.vsBot ? [game.p1Mention] : [game.p1Mention, game.p2Mention] }
             )
         }
@@ -632,7 +632,7 @@ async function handler(m, { sock, config: botConfig, db }) {
                 caption:
                     `🌟 *CONNECT 4 VS AI DIMULAI!*\n\n` +
                     `🔴 Kamu: @${senderId.split('@')[0]}\n` +
-                    `🟡 Lawan: ✨ *いつき～なかの✨ (${difficulty === 'easy' ? 'Santai' : 'Serius'})*\n\n` +
+                    `🟡 Lawan: ✨ *AKSZYN (${difficulty === 'easy' ? 'Santai' : 'Serius'})*\n\n` +
                     `${aiGreetVsBot(senderId.split('@')[0], difficulty)}\n` +
                     `Pilih kolom *1-7*: \`${prefix}c4 [kolom]\`\n` +
                     `Contoh: \`${prefix}c4 4\``,
@@ -702,7 +702,7 @@ async function handler(m, { sock, config: botConfig, db }) {
         sessions.delete(chatId)
         await sock.sendMessage(chatId, {
             image: img,
-            caption: aiPlayerWin(winnerMention.split('@')[0], game.vsBot ? 'いつき～なかの✨' : loserMention.split('@')[0], game.vsBot, game.moveCount),
+            caption: aiPlayerWin(winnerMention.split('@')[0], game.vsBot ? 'AKSZYN' : loserMention.split('@')[0], game.vsBot, game.moveCount),
             mentions: game.vsBot ? [winnerMention] : [winnerMention, loserMention]
         }, { quoted: m })
         return

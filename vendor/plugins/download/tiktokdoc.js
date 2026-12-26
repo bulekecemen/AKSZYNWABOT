@@ -45,7 +45,7 @@ async function handler(m, { sock }) {
                 document: { url: audioUrl },
                 fileName: `${title}.mp3`,
                 mimetype: 'audio/mpeg',
-                caption: `🌸✨ *Itsuki Music Doc* ✨🌸\n\n> 🎵 Title: ${title}\n> 👤 Author: ${author}`,
+                caption: `🌸✨ *AKSZYN Music Doc* ✨🌸\n\n> 🎵 Title: ${title}\n> 👤 Author: ${author}`,
             }, { quoted: m })
         } else {
             // ===== KASUS: DOKUMEN VIDEO (MP4) =====
@@ -54,7 +54,7 @@ async function handler(m, { sock }) {
                 document: { url: videoUrl },
                 fileName: `${title}.mp4`,
                 mimetype: 'video/mp4',
-                caption: `🌸✨ *Itsuki Video Doc* ✨🌸\n\n> 🎬 Title: ${title}\n> 👤 Author: ${author}`,
+                caption: `🌸✨ *AKSZYN Video Doc* ✨🌸\n\n> 🎬 Title: ${title}\n> 👤 Author: ${author}`,
             }, { quoted: m })
         }
 

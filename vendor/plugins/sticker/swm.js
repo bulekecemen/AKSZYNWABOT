@@ -27,31 +27,31 @@ async function handler(m, { sock, config: botConfig }) {
     
     if (!quoted) {
         return m.reply(
-`⭐ *Itsuki Sticker WM~!*
+`⭐ *AKSZYN Sticker WM~!*
 
-Eeeh, stickernya mana?! いつき～なかの✨-chan nggak bisa kerja kalau nggak ada yang di-reply lho! 😤💕
+Eeeh, stickernya mana?! AKSZYN-chan nggak bisa kerja kalau nggak ada yang di-reply lho! 😤💕
 
 📌 *Cara pakainya gini ya~*
 Reply sticker dengan perintah:
 > \`${m.prefix}swm Packname|Author\`
 
 💡 *Contohnya~*
-> \`${m.prefix}swm Itsuki|Idol\`
+> \`${m.prefix}swm AKSZYN|Idol\`
 > \`${m.prefix}swm BotKu\` *(Hanya Packname)*
 > \`${m.prefix}swm |Author\` *(Hanya Author)*
 
-> *"いつき～なかの✨ loves you~!"* 🌸`
+> *"AKSZYN loves you~!"* 🌸`
         )
     }
     
     const isSticker = quoted.type === 'stickerMessage' || quoted.isSticker
     if (!isSticker) {
         return m.reply(
-`💔 *いつき～なかの✨-chan Bingung...*
+`💔 *AKSZYN-chan Bingung...*
 
-Itu bukan sticker, tau! いつき～なかの✨-chan mintanya sticker, bukan *${quoted.type?.replace('Message', '') || 'media lain'}* 😢
+Itu bukan sticker, tau! AKSZYN-chan mintanya sticker, bukan *${quoted.type?.replace('Message', '') || 'media lain'}* 😢
 
-Coba reply sticker yang beneran ya~ いつき～なかの✨-chan tunggu! 🌸`
+Coba reply sticker yang beneran ya~ AKSZYN-chan tunggu! 🌸`
         )
     }
     
@@ -60,12 +60,12 @@ Coba reply sticker yang beneran ya~ いつき～なかの✨-chan tunggu! 🌸`
         return m.reply(
 `💔 *Eh, ketinggalan sesuatu~!*
 
-Kamu lupa nulis Packname atau Author-nya lho! いつき～なかの✨-chan nggak bisa nebak sendiri, meskipun いつき～なかの✨-chan pinter~ 😤💕
+Kamu lupa nulis Packname atau Author-nya lho! AKSZYN-chan nggak bisa nebak sendiri, meskipun AKSZYN-chan pinter~ 😤💕
 
 💡 *Contohnya gini ya~*
-> \`${m.prefix}swm Itsuki|Idol\`
+> \`${m.prefix}swm AKSZYN|Idol\`
 
-> *"いつき～なかの✨ loves you~!"* 🌸`
+> *"AKSZYN loves you~!"* 🌸`
         )
     }
     
@@ -74,7 +74,7 @@ Kamu lupa nulis Packname atau Author-nya lho! いつき～なかの✨-chan ngga
 
     if (input.includes('|')) {
         const parts = input.split('|')
-        packname = parts[0]?.trim() || botConfig.sticker?.packname || botConfig.bot?.name || 'Itsuki'
+        packname = parts[0]?.trim() || botConfig.sticker?.packname || botConfig.bot?.name || 'AKSZYN'
         const authorInput = parts[1]?.trim()
         if (authorInput) {
             author = authorInput
@@ -91,7 +91,7 @@ Kamu lupa nulis Packname atau Author-nya lho! いつき～なかの✨-chan ngga
         return m.reply(
 `😤 *Kepanjangan tau, Packname-nya!*
 
-Masa Packname-nya sepanjang itu sih~? いつき～なかの✨-chan aja namanya cuma "いつき～なかの✨" lho! 💕
+Masa Packname-nya sepanjang itu sih~? AKSZYN-chan aja namanya cuma "AKSZYN" lho! 💕
 Maksimal 50 karakter aja ya, oke~? 🌸`
         )
     }
@@ -101,7 +101,7 @@ Maksimal 50 karakter aja ya, oke~? 🌸`
 `😤 *Author-nya kepanjangan juga~!*
 
 Itu Author apa novel sih, panjang banget~! 😂💕
-Maksimal 50 karakter aja ya, untuk いつき～なかの✨-chan~ 🌸`
+Maksimal 50 karakter aja ya, untuk AKSZYN-chan~ 🌸`
         )
     }
     
@@ -113,10 +113,10 @@ Maksimal 50 karakter aja ya, untuk いつき～なかの✨-chan~ 🌸`
         if (!buffer || buffer.length === 0) {
             m.react('💔')
             return m.reply(
-`😢 *Aduh, いつき～なかの✨-chan Gagal...*
+`😢 *Aduh, AKSZYN-chan Gagal...*
 
-Stickernya nggak bisa ke-download~ いつき～なかの✨-chan udah berusaha keras lho! 💔
-Coba lagi nanti ya, いつき～なかの✨-chan janji bakal coba lagi! 🌸`
+Stickernya nggak bisa ke-download~ AKSZYN-chan udah berusaha keras lho! 💔
+Coba lagi nanti ya, AKSZYN-chan janji bakal coba lagi! 🌸`
             )
         }
 
@@ -143,22 +143,22 @@ Coba lagi nanti ya, いつき～なかの✨-chan janji bakal coba lagi! 🌸`
         m.reply(
 `⭐ *Selesai~!*
 
-Ja~n! いつき～なかの✨-chan berhasil ganti Packname & Author-nya! ✨
-Keren kan? Ini semua berkat kerja kerasnya いつき～なかの✨-chan lho~ 💕
+Ja~n! AKSZYN-chan berhasil ganti Packname & Author-nya! ✨
+Keren kan? Ini semua berkat kerja kerasnya AKSZYN-chan lho~ 💕
 
-> *"いつき～なかの✨ loves you~!"* 🌸`
+> *"AKSZYN loves you~!"* 🌸`
         )
         
     } catch (error) {
         console.error('[SWM] Error:', error.message)
         m.react('💔')
         m.reply(
-`💔 *いつき～なかの✨-chan Sedih Banget...*
+`💔 *AKSZYN-chan Sedih Banget...*
 
-Maaf ya, いつき～なかの✨-chan nggak sengaja~ 😢
+Maaf ya, AKSZYN-chan nggak sengaja~ 😢
 > ${error.message}
 
-Jangan marah sama いつき～なかの✨-chan... nanti いつき～なかの✨-chan nangis lho! 🌸`
+Jangan marah sama AKSZYN-chan... nanti AKSZYN-chan nangis lho! 🌸`
         )
     }
 }

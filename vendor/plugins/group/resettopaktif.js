@@ -51,7 +51,7 @@ async function handler(m, { sock }) {
 📊 Mari mulai kompetisi lagi~
 
 ╭───────────────────────⬡
-┃ ✨ Itsuki Idol
+┃ ✨ AKSZYN Idol
 ╰───────────────────────⬡`
             
             return m.reply(reply)

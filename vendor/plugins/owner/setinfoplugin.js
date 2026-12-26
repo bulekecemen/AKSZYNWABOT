@@ -101,7 +101,7 @@ function buildCaptionBold(emoji, actionLabel, action, pluginData, time, actorNam
         `┃ ${toMonoUpperBold('Waktu')}    : ${time}\n` +
         `┃ ${toMonoUpperBold('Oleh')}     : ${actorName}\n` +
         `╰┈┈⬡\n\n` +
-        `[ ⭐ ] - ${toMonoUpperBold('Itsuki')} • ${toMonoUpperBold('Plugin Manager')} 💕`
+        `[ ⭐ ] - ${toMonoUpperBold('AKSZYN')} • ${toMonoUpperBold('Plugin Manager')} 💕`
     )
 }
 
@@ -251,7 +251,7 @@ async function handler(m, { sock, db }) {
         if (!newJid) {
             m.react('❌')
             return m.reply(
-                `⭐ *Itsuki — Set Test Channel!*\n\n` +
+                `⭐ *AKSZYN — Set Test Channel!*\n\n` +
                 `❌ Link/JID tidak valid!\n\n` +
                 `📝 *Format:*\n` +
                 `\`.setinfoplugin #set https://whatsapp.com/channel/xxx\`\n` +
@@ -265,7 +265,7 @@ async function handler(m, { sock, db }) {
 
         m.react('✅')
         return m.reply(
-            `⭐ *Itsuki — Set Test Channel!*\n\n` +
+            `⭐ *AKSZYN — Set Test Channel!*\n\n` +
             `✅ Test channel berhasil diset!\n\n` +
             `📛 *Nama:* ${newName}\n` +
             `🆔 *JID:* ${newJid}\n\n` +
@@ -284,7 +284,7 @@ async function handler(m, { sock, db }) {
         if (!testChId) {
             m.react('❌')
             return m.reply(
-                `⭐ *Itsuki — Preview Test!*\n\n` +
+                `⭐ *AKSZYN — Preview Test!*\n\n` +
                 `❌ Test channel belum diset!\n\n` +
                 `📝 *Set dulu dengan:*\n` +
                 `\`.setinfoplugin #set https://whatsapp.com/channel/xxx\``
@@ -317,7 +317,7 @@ async function handler(m, { sock, db }) {
             })
             m.react('✅')
             return m.reply(
-                `⭐ *Itsuki — Preview Test!*\n\n` +
+                `⭐ *AKSZYN — Preview Test!*\n\n` +
                 `✅ Preview *V${forceVariant} — ${variantMeta?.name || 'Unknown'}* (ADD & DELETE) sudah dikirim! ✨\n\n` +
                 `> 📡 Target: _${testChName}_\n` +
                 `> _Variant aktif global tidak berubah ya~ 💕_`
@@ -333,8 +333,8 @@ async function handler(m, { sock, db }) {
         const selected = VARIANTS[variant]
         if (!selected) {
             return m.reply(
-                `⭐ *Itsuki — Set Info Plugin!*\n\n` +
-                `Eeh~ \`${variant}\` bukan variant yang いつき～なかの✨ kenal deh~ 🌸\n` +
+                `⭐ *AKSZYN — Set Info Plugin!*\n\n` +
+                `Eeh~ \`${variant}\` bukan variant yang AKSZYN kenal deh~ 🌸\n` +
                 `Gunakan: \`v1\` s/d \`v5\` ya~`
             )
         }
@@ -343,8 +343,8 @@ async function handler(m, { sock, db }) {
         try { db.flushAll ? db.flushAll() : await db.save() } catch { await db.save() }
 
         return m.reply(
-            `⭐ *Itsuki — Set Info Plugin!*\n\n` +
-            `Yay~ いつき～なかの✨ sudah ganti tampilan notif plugin-nya! ✨\n\n` +
+            `⭐ *AKSZYN — Set Info Plugin!*\n\n` +
+            `Yay~ AKSZYN sudah ganti tampilan notif plugin-nya! ✨\n\n` +
             `> 🎨 *V${selected.id} — ${selected.name}*\n` +
             `> _${selected.desc}_\n\n` +
             `_Semoga tampilannya makin cantik ya~ 💕_`
@@ -360,9 +360,9 @@ async function handler(m, { sock, db }) {
     }))
 
     const bodyText =
-        `⭐ *Itsuki — Set Info Plugin!*\n\n` +
-        `Kon-いつき～なかの✨~ Kak *${m.pushName || 'Owner'}*! 🌟\n` +
-        `Di sini いつき～なかの✨ bisa atur tampilan notif saat plugin di-add atau di-delete~\n\n` +
+        `⭐ *AKSZYN — Set Info Plugin!*\n\n` +
+        `Kon-AKSZYN~ Kak *${m.pushName || 'Owner'}*! 🌟\n` +
+        `Di sini AKSZYN bisa atur tampilan notif saat plugin di-add atau di-delete~\n\n` +
         `> Variant aktif: *V${current}*\n` +
         `> _${VARIANTS[`v${current}`]?.name || 'Unknown'}_\n\n` +
         `> Pilih variant dari daftar di bawah ya~ 💕`
@@ -387,7 +387,7 @@ async function handler(m, { sock, db }) {
                     messageContextInfo: { deviceListMetadata: {}, deviceListMetadataVersion: 2 },
                     interactiveMessage: proto.Message.InteractiveMessage.fromObject({
                         body: proto.Message.InteractiveMessage.Body.fromObject({ text: bodyText }),
-                        footer: proto.Message.InteractiveMessage.Footer.fromObject({ text: config.bot?.name || 'Itsuki' }),
+                        footer: proto.Message.InteractiveMessage.Footer.fromObject({ text: config.bot?.name || 'AKSZYN' }),
                         header: proto.Message.InteractiveMessage.Header.fromObject({
                             title: '🎨 Info Plugin Variant',
                             subtitle: `${Object.keys(VARIANTS).length} variant tersedia`,
@@ -402,7 +402,7 @@ async function handler(m, { sock, db }) {
                             isForwarded: true,
                             forwardedNewsletterMessageInfo: {
                                 newsletterJid: config.saluran?.id || '',
-                                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                                 serverMessageId: 127
                             }
                         }
@@ -414,7 +414,7 @@ async function handler(m, { sock, db }) {
         await sock.relayMessage(m.chat, msg.message, { messageId: msg.key.id })
 
     } catch {
-        let txt = `⭐ *Itsuki — Set Info Plugin!*\n\nVariant aktif: *V${current}*\n\n`
+        let txt = `⭐ *AKSZYN — Set Info Plugin!*\n\nVariant aktif: *V${current}*\n\n`
         for (const [key, val] of Object.entries(VARIANTS)) {
             const mark = val.id === current ? ' ✓' : ''
             txt += `> *${key.toUpperCase()}*${mark} — _${val.desc}_\n`
@@ -446,7 +446,7 @@ async function sendInfoPlugin(action, pluginData, sock, db, cfg, actorJid, optio
         const actionLabel = action === 'ADD'
             ? (isTestMode ? 'Plugin Ditambahkan (TEST)' : 'Plugin Ditambahkan')
             : (isTestMode ? 'Plugin Dihapus (TEST)' : 'Plugin Dihapus')
-        const botName    = cfg?.bot?.name || 'Itsuki'
+        const botName    = cfg?.bot?.name || 'AKSZYN'
 
 
         const thumbBuffer = hsAsset.has('images/nakano') ? (await hsAsset.buffer('images/nakano')) : null
@@ -609,7 +609,7 @@ async function sendInfoPlugin(action, pluginData, sock, db, cfg, actorJid, optio
             } catch (e) { console.error('[setinfoplugin V3]', e) }
         }
 
-// ── V4: Itsuki — Plugin Deployment Console (Premium) ────────────────
+// ── V4: AKSZYN — Plugin Deployment Console (Premium) ────────────────
         if (variant === 4) {
             try {
                 const { createCanvas, loadImage } = require('@napi-rs/canvas')

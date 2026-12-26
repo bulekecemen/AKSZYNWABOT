@@ -7,7 +7,7 @@ const pluginConfig = {
     category: 'utility',
     description: 'Encode teks ke base64 atau decode base64 ke teks (dengan button copy)',
     usage: '.base64 encode <teks> | .base64 decode <base64> | reply + .base64 encode/decode',
-    example: '.base64 encode Itsuki',
+    example: '.base64 encode AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -54,7 +54,7 @@ async function handler(m, { sock }) {
             `> reply pesan + \`${m.prefix}base64 encode\`\n` +
             `> reply pesan + \`${m.prefix}base64 decode\`\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
-            `> \`${m.prefix}base64 encode Itsuki\`\n` +
+            `> \`${m.prefix}base64 encode AKSZYN\`\n` +
             `> \`${m.prefix}base64 decode SG9zaGlubyBBaQ==\``
         )
     }
@@ -71,7 +71,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴛᴇᴋs ᴋᴏsᴏɴɢ*\n\n` +
             `> Kirim teks yang mau di-${isEncode ? 'encode' : 'decode'}~\n` +
-            `> Contoh: \`${m.prefix}base64 ${mode} ${isEncode ? 'Itsuki' : 'SG9zaGlubyBBaQ=='}\``
+            `> Contoh: \`${m.prefix}base64 ${mode} ${isEncode ? 'AKSZYN' : 'SG9zaGlubyBBaQ=='}\``
         )
     }
 
@@ -133,7 +133,7 @@ async function handler(m, { sock }) {
                         interactiveMessage: proto.Message.InteractiveMessage.fromObject({
                             body: proto.Message.InteractiveMessage.Body.fromObject({ text: bodyText }),
                             footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                                text: config.bot?.name || 'Itsuki'
+                                text: config.bot?.name || 'AKSZYN'
                             }),
                             header: proto.Message.InteractiveMessage.Header.fromObject({
                                 title: `🔐 Base64 ${isEncode ? 'Encode' : 'Decode'}`,
@@ -157,7 +157,7 @@ async function handler(m, { sock }) {
                                 isForwarded: true,
                                 forwardedNewsletterMessageInfo: {
                                     newsletterJid: config.saluran?.id || '',
-                                    newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                                    newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                                     serverMessageId: 127
                                 }
                             }

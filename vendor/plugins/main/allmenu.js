@@ -66,7 +66,7 @@ function getCommandSymbols(cmdName) {
 }
 
 function buildText(sortedCategories, commandsByCategory, casesByCategory, m, botConfig, prefix) {
-    let txt = `Hai *@${m.pushName || 'User'}* 🪸\nAku ${botConfig.bot?.name || 'Itsuki'}, bot WhatsApp yang siap bantu kamu.\n\nKamu bisa pakai aku buat cari info, ambil data, atau bantu hal-hal sederhana langsung lewat WhatsApp — praktis tanpa ribet.\n\n`
+    let txt = `Hai *@${m.pushName || 'User'}* 🪸\nAku ${botConfig.bot?.name || 'AKSZYN'}, bot WhatsApp yang siap bantu kamu.\n\nKamu bisa pakai aku buat cari info, ambil data, atau bantu hal-hal sederhana langsung lewat WhatsApp — praktis tanpa ribet.\n\n`
     txt += `╭┈┈⬡「 📖 *ᴋᴇᴛᴇʀᴀɴɢᴀɴ* 」\n`
     txt += `┃ Ⓞ = Owner Only\n`
     txt += `┃ ⓟ = Premium Only\n`
@@ -89,7 +89,7 @@ function buildText(sortedCategories, commandsByCategory, casesByCategory, m, bot
         }
         txt += `╰┈┈┈┈┈┈┈┈⬡\n\n`
     }
-    txt += `_© ${botConfig.bot?.name || 'Itsuki'} | ${new Date().getFullYear()}_\n`
+    txt += `_© ${botConfig.bot?.name || 'AKSZYN'} | ${new Date().getFullYear()}_\n`
     txt += `_ᴅᴇᴠᴇʟᴏᴘᴇʀ: ${botConfig.bot?.developer || 'SeaPRST'}_`
     return txt
 }
@@ -152,9 +152,9 @@ async function sendV1(m, sock, txt) {
 async function sendV2(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
     const { prepareWAMessageMedia } = require('nakano')
     const saluranId = botConfig.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'Itsuki'
+    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'AKSZYN'
     const greeting = getTimeGreeting ? getTimeGreeting() : 'Halo'
-    const botName = botConfig.bot?.name || 'Itsuki'
+    const botName = botConfig.bot?.name || 'AKSZYN'
 
     let mediaV2 = null
     if (imageBuffer) {
@@ -234,7 +234,7 @@ async function sendV2(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
 async function sendV3(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
     const { prepareWAMessageMedia } = require('nakano')
     const saluranId = botConfig.info?.website || botConfig.saluran?.link || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'Itsuki'
+    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'AKSZYN'
     const greeting = getTimeGreeting ? getTimeGreeting() : 'Halo'
 
     const srcBuf = imageBuffer || thumbBuffer
@@ -350,7 +350,7 @@ async function sendV3(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
 async function sendV4(m, sock, txt, botConfig, imageBuffer, thumbBuffer, ctx = {}) {
     const { prepareWAMessageMedia } = require('nakano')
     const prefix = m.prefix || botConfig.command?.prefix || '.'
-    const botName = botConfig.bot?.name || 'Itsuki'
+    const botName = botConfig.bot?.name || 'AKSZYN'
     const pushName = m.pushName || 'User'
     const greeting = getTimeGreeting ? getTimeGreeting() : 'Halo'
 
@@ -455,7 +455,7 @@ async function sendV4(m, sock, txt, botConfig, imageBuffer, thumbBuffer, ctx = {
 // V5 — viewOnce interactiveMessage + location header + fake order quoted
 async function sendV5(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
     const saluranId = botConfig.info?.website || botConfig.saluran?.link || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'Itsuki'
+    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'AKSZYN'
     const saluranLink = botConfig.saluran?.link || botConfig.info?.website || 'https://hoshino.site'
     const ownerNumber = botConfig.owner?.number?.[0]
     const ownerUrl = ownerNumber ? 'https://wa.me/' + ownerNumber : saluranLink
@@ -503,8 +503,8 @@ async function sendV5(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
                 itemCount: `${totalCmds} Commands`,
                 status: 'INQUIRY',
                 surface: 'CATALOG',
-                message: `★ ${botConfig.bot?.name || 'Itsuki'}`,
-                orderTitle: `📋 ${botConfig.bot?.name || 'Itsuki'} — AllMenu`,
+                message: `★ ${botConfig.bot?.name || 'AKSZYN'}`,
+                orderTitle: `📋 ${botConfig.bot?.name || 'AKSZYN'} — AllMenu`,
                 sellerJid: botConfig.botNumber ? `${botConfig.botNumber}@s.whatsapp.net` : m.sender,
                 token: 'nakano-allmenu-v5',
                 totalAmount1000: 0,
@@ -532,13 +532,13 @@ async function sendV5(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
                         locationMessage: {
                             degreesLatitude: 0,
                             degreesLongitude: 0,
-                            name: botConfig.bot?.name || 'Itsuki',
+                            name: botConfig.bot?.name || 'AKSZYN',
                             address: `v${botConfig.bot?.version || '1.0'} | ${botConfig.bot?.developer || 'Developer'}`,
                             jpegThumbnail: locationThumb
                         }
                     },
                     body: { text: txt },
-                    footer: { text: `© ${botConfig.bot?.name || 'Itsuki'} v${botConfig.bot?.version || '1.0'}` },
+                    footer: { text: `© ${botConfig.bot?.name || 'AKSZYN'} v${botConfig.bot?.version || '1.0'}` },
                     contextInfo: {
                         mentionedJid: [m.sender],
                         isForwarded: true,
@@ -560,7 +560,7 @@ async function sendV5(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
                             bottom_sheet: {
                                 in_thread_buttons_limit: 2,
                                 divider_indices: [1, 2, 3, 999],
-                                list_title: botConfig.bot?.name || 'Itsuki',
+                                list_title: botConfig.bot?.name || 'AKSZYN',
                                 button_title: '✨ Lihat Menu'
                             }
                         }),
@@ -605,8 +605,8 @@ async function sendV6(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
     const { generateMessageIDV2 } = require('nakano')
     const prefix = m.prefix || botConfig.command?.prefix || '.'
     const saluranId = botConfig.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'Itsuki'
-    const botName = botConfig.bot?.name || 'Itsuki'
+    const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'AKSZYN'
+    const botName = botConfig.bot?.name || 'AKSZYN'
 
     const srcBuf = imageBuffer || thumbBuffer
     let thumbV6 = null
@@ -699,7 +699,7 @@ async function sendV6(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
 async function sendV7(m, sock, txt, botConfig, imageBuffer, thumbBuffer) {
     const { prepareWAMessageMedia } = require('nakano')
     const greeting = getTimeGreeting ? getTimeGreeting() : 'Halo'
-    const botName = botConfig.bot?.name || 'Itsuki-Bot'
+    const botName = botConfig.bot?.name || 'AKSZYN-Bot'
     const devName = botConfig.bot?.developer || 'SeaPRST'
     const pushName = m.pushName || 'User'
 

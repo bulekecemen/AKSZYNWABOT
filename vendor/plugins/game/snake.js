@@ -394,7 +394,7 @@ async function handler(m, { sock }) {
 
 > ${error.message}
 
-> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`)
+> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`)
     }
 }
 

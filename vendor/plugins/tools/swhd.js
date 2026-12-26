@@ -49,7 +49,7 @@ async function handler(m, { sock }) {
     if (!target?.type || !mimeType) {
         return m.reply(
             `📦 *sᴡʜᴅ ᴘʟᴜɢɪɴ* 🎤\n\n` +
-            `> いつき～なかの✨ gak nemu document-nya nih~ ✨\n\n` +
+            `> AKSZYN gak nemu document-nya nih~ ✨\n\n` +
             `> ${m.prefix}swhd (reply document)\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
             `> ${m.prefix}swhd`
@@ -88,11 +88,11 @@ async function handler(m, { sock }) {
         }
 
         await m.react('✅')
-        return m.reply(`✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n> Nih, いつき～なかの✨ udah balikin document-nya jadi media asli`)
+        return m.reply(`✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n> Nih, AKSZYN udah balikin document-nya jadi media asli`)
     } catch (error) {
         console.error('[swhd] Error:', error)
         await m.react('❌')
-        return m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error.message}\n\n> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`)
+        return m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error.message}\n\n> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`)
     }
 }
 

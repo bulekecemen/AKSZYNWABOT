@@ -142,7 +142,7 @@ async function extractCodeFromQuoted(quoted) {
             ''
 
         if (docFileName && !docFileName.toLowerCase().endsWith('.js')) {
-            throw new Error(`File terdeteksi \`${docFileName}\`, tapi いつき～なかの✨ cuma bisa proses file \`.js\` ya~`)
+            throw new Error(`File terdeteksi \`${docFileName}\`, tapi AKSZYN cuma bisa proses file \`.js\` ya~`)
         }
 
         const buf = await quoted.download()
@@ -219,7 +219,7 @@ async function handler(m, { sock, store }) {
         return m.reply(
             `📦 *ᴛᴏᴇᴠᴀʟ* ⚡\n\n` +
             `> Reply pesan atau file \`.js\` yang isinya kode plugin ya~ ✨\n` +
-            `> いつき～なかの✨ bakal auto-convert dari ESM (\`import\`/\`export default\`) ke bentuk\n` +
+            `> AKSZYN bakal auto-convert dari ESM (\`import\`/\`export default\`) ke bentuk\n` +
             `> yang bisa langsung dieksekusi (sama persis mekanismenya kayak \`.ev\`),\n` +
             `> sekalian ganti \`conn\` → \`sock\`.\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +

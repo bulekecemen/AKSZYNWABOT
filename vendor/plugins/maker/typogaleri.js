@@ -988,7 +988,7 @@ async function handler(m, { sock }) {
         if (!/video\/|image\//.test(mimeFinal) || /webp/.test(mimeFinal)) {
             return m.reply(
                 `╭─❖ 🎞️ ᴛʏᴘᴏɢᴀʟᴇʀɪ ❖─\n` +
-                `┃ ⭐ いつき～なかの✨ butuh video / foto dulu dong~ ✨\n` +
+                `┃ ⭐ AKSZYN butuh video / foto dulu dong~ ✨\n` +
                 `┃\n` +
                 `┃ 🌸 Reply media lalu ketik:\n` +
                 `┃ ${m.prefix}typogaleri judul|tempat\n` +
@@ -1115,7 +1115,7 @@ async function handler(m, { sock }) {
             `┃ 🎀 Tahap : ${stage}\n` +
             `┃ ${why.slice(0, 300)}${hint}\n` +
             `╰─────────❖\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~ 🌸`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~ 🌸`
         )
     } finally {
         for (const f of cleanup) await fs.promises.unlink(f).catch(() => { })

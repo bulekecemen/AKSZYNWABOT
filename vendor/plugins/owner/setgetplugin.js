@@ -68,7 +68,7 @@ async function handler(m, { sock, db }) {
                     interactiveMessage: proto.Message.InteractiveMessage.fromObject({
                         body: proto.Message.InteractiveMessage.Body.fromObject({ text: bodyText }),
                         footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                            text: config.bot?.name || 'Itsuki'
+                            text: config.bot?.name || 'AKSZYN'
                         }),
                         header: proto.Message.InteractiveMessage.Header.fromObject({
                             title: '📦 GetPlugin Variant',
@@ -93,7 +93,7 @@ async function handler(m, { sock, db }) {
                             isForwarded: true,
                             forwardedNewsletterMessageInfo: {
                                 newsletterJid: config.saluran?.id || '120363412274875891@newsletter',
-                                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                                 serverMessageId: 127
                             }
                         }

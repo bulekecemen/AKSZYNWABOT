@@ -1,7 +1,7 @@
 /**
  * amprem — Alight Motion Premium Generator
  * Port dari plugin ESM ke CommonJS + nakano
- * Style: Itsuki 🌸
+ * Style: AKSZYN 🌸
  * 
  * Command:
  *   .amprem-send <email>                       → kirim link verifikasi ke email
@@ -219,7 +219,7 @@ async function handler(m, { sock, config: botConfig, db, text = '', command }) {
     }
 
     const sender = m.sender;
-    const botName = botConfig?.bot?.name || 'Itsuki';
+    const botName = botConfig?.bot?.name || 'AKSZYN';
 
     // ===== No text — tampilkan help =====
     if (!rawText) {

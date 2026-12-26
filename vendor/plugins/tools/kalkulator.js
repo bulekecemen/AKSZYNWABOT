@@ -2,7 +2,7 @@ const pluginConfig = {
     name: 'calc',
     alias: ['kalkulator', 'hitung'],
     category: 'tools',
-    description: 'Menghitung operasi matematika (Itsuki Style)',
+    description: 'Menghitung operasi matematika (AKSZYN Style)',
     usage: '.calc <perhitungan>',
     example: '.calc 2+2*5',
     cooldown: 5,

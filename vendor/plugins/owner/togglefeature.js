@@ -5,7 +5,7 @@ const pluginConfig = {
     name: 'toggle-feature',
     alias: ['fitur', 'onoff', 'toggle'],
     category: 'owner',
-    description: '🌸 Itsuki Style - Aktifkan atau nonaktifkan fitur di config.js dengan vibes imut & ceria ✨',
+    description: '🌸 AKSZYN Style - Aktifkan atau nonaktifkan fitur di config.js dengan vibes imut & ceria ✨',
     usage: '.toggle-feature <namaFitur> <on/off>',
     example: '.toggle-feature antiSpam on',
     isOwner: true,
@@ -63,7 +63,7 @@ Hehe~ jangan sampai salah ya, senpai~ 💕`)
         // Update runtime config
         config.features[featureName] = newValue
 
-        // Pesan gaya Itsuki Idol
+        // Pesan gaya AKSZYN Idol
         const messages = [
             `🌟 Yay~ Fitur *${featureName}* sekarang ${formatStatus(newValue)}! Semangat terus ya~ 💖`,
             `💫 Oho~ aku baru aja nyetelin *${featureName}* ke ${formatStatus(newValue)} nih~ Hehe, senpai pasti senang kan? 😘`,

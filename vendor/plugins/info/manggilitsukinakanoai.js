@@ -42,7 +42,7 @@ const pluginConfig = {
     name: 'manggilitsukinakanoai',
     alias: ['bot', 'itsukinakano', 'itsukinakanoai', 'idol', 'halo', 'hi'],
     category: 'info',
-    description: 'Sapaan visual interaktif dari idol legendaris Itsuki 💖',
+    description: 'Sapaan visual interaktif dari idol legendaris AKSZYN 💖',
     usage: '.ai',
     example: '.ai',
     isOwner: false,
@@ -119,7 +119,7 @@ async function fetchBin(url, timeoutMs = 60000) {
     const ac = new AbortController()
     const to = setTimeout(() => ac.abort(), timeoutMs)
     try {
-        const res = await fetch(url, { signal: ac.signal, headers: { 'User-Agent': 'ItsukiBot/1.0' } })
+        const res = await fetch(url, { signal: ac.signal, headers: { 'User-Agent': 'AKSZYN/1.0' } })
         if (!res.ok) throw new Error('HTTP ' + res.status)
         return Buffer.from(await res.arrayBuffer())
     } finally { clearTimeout(to) }
@@ -298,7 +298,7 @@ function createScene(x, quote, photos) {
     ;[...big].forEach((ch, i) => { letters.push({ ch, x: lx }); lx += lw[i] + bigGap })
 
     x.font = F.vibes(132)
-    const aiW = x.measureText('いつき～なかの✨').width
+    const aiW = x.measureText('AKSZYN').width
 
     /* kartu quote: 2 halaman */
     const CARD = { x: 40, y: 358, w: W - 80, h: 144 }
@@ -327,7 +327,7 @@ function createScene(x, quote, photos) {
     let fx = (W - totalFin(fw)) / 2
     ;[...finWord].forEach((ch, i) => { fin.push({ ch, x: fx }); fx += fw[i] + finGap })
     x.font = F.vibes(84)
-    const finAiW = x.measureText('Itsuki').width
+    const finAiW = x.measureText('AKSZYN').width
 
     function polaroidCard(img, label, cx, cy, w, h, rot, sc, glow) {
         x.save()
@@ -533,7 +533,7 @@ function createScene(x, quote, photos) {
             x.restore()
         })
 
-        /* "いつき～なかの✨" script + kilau */
+        /* "AKSZYN" script + kilau */
         {
             const a = easeOut(win(t, 1.3, 2.0))
             if (a > 0) {
@@ -547,7 +547,7 @@ function createScene(x, quote, photos) {
                 x.fillStyle = ag
                 x.shadowColor = 'rgba(244,114,182,.9)'
                 x.shadowBlur = 22
-                x.fillText('いつき～なかの✨', 50, 330)
+                x.fillText('AKSZYN', 50, 330)
                 x.restore()
 
                 const pulse = 1 + .25 * Math.sin(t * 3.2)
@@ -711,7 +711,7 @@ function createScene(x, quote, photos) {
                     x.fillStyle = ag
                     x.shadowColor = 'rgba(244,114,182,.9)'
                     x.shadowBlur = 22
-                    x.fillText('Itsuki', (W - finAiW) / 2, 372)
+                    x.fillText('AKSZYN', (W - finAiW) / 2, 372)
                     x.restore()
 
                     const pulse = 1 + .25 * Math.sin(t * 3.2)
@@ -924,13 +924,13 @@ async function handler(m, { sock }) {
     await m.react('💖')
 
     try {
-        const botName = config.bot?.name || 'Itsuki-Bot'
+        const botName = config.bot?.name || 'AKSZYN-Bot'
         const videoUrl = config.assets?.video?.[VIDEO_KEY]
         if (!videoUrl) throw new Error(`config.assets.video.${VIDEO_KEY} masih kkosong`)
 
         const qi = Math.floor(Math.random() * QUOTES.length)
         if (!isCached(videoUrl, qi)) {
-            await m.reply('> いつき～なかの✨ lagi dandan buat tampil di panggung... tunggu bentar ya~ ✨')
+            await m.reply('> AKSZYN lagi dandan buat tampil di panggung... tunggu bentar ya~ ✨')
         }
 
         // 1) render typography dari video config
@@ -944,7 +944,7 @@ async function handler(m, { sock }) {
         let caption = `🌸 *Yahhooo~! Akhirnya ketemu lagi!* 🌸\n\n`
         caption += `Kamu kangen ya sama idol favoritmu ini?\nAku sudah nungguin kamu muncul loh~ ✨\n\n`
         caption += `Sebagai idol, aku akan selalu memberikan cinta yang paling indah...\nWalaupun sedikit berbohong, tapi ini tulus buat kamu! 💖\n\n`
-        caption += `╭━━━〔 🎤 *Itsuki Stage* 〕━━━⬡\n`
+        caption += `╭━━━〔 🎤 *AKSZYN Stage* 〕━━━⬡\n`
         caption += `┃ ✦ Status : Online & Berkilau ✨\n`
         caption += `┃ ✦ Role   : The Ultimate Idol 💖\n`
         caption += `┃ ✦ Mood   : Lagi pengen dimanjain fans nih!\n`
@@ -958,11 +958,11 @@ const ai = new AIRich(sock)
 ai.addVideo(vid.url, { width: 1280, height: 720 })
 ai.addText(caption)
 ai.addWidget({
-    title: '💫 Itsuki • Idol Stage',
+    title: '💫 AKSZYN • Idol Stage',
     actions: [
         { label: `${p}menu`, id: `${p}menu`, kind: 'OTHER', state: 'PENDING', toast: { label: 'Membuka menu~ ✨' } },
-        { label: `${p}owner`, id: `${p}owner`, kind: 'OTHER', state: 'PENDING', toast: { label: 'Owner Itsuki Bot~ ⭐' } },
-        { label: `${p}allmenu`, id: `${p}allmenu`, kind: 'OTHER', state: 'PENDING', toast: { label: 'Itsuki siap menjawab~ 💕' } }
+        { label: `${p}owner`, id: `${p}owner`, kind: 'OTHER', state: 'PENDING', toast: { label: 'Owner AKSZYN Bot~ ⭐' } },
+        { label: `${p}allmenu`, id: `${p}allmenu`, kind: 'OTHER', state: 'PENDING', toast: { label: 'AKSZYN siap menjawab~ 💕' } }
     ]
 })
 ai.addSuggest(['itsuki nakano', 'cjs', 'bot whatsapp'])
@@ -977,7 +977,7 @@ await ai.send(m.chat, { quoted: m.raw || m })
         await m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> ${errWhy(err).slice(0, 300)}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`
         )
     }
 }

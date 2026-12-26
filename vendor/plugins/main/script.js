@@ -127,7 +127,7 @@ async function buildOwnerPosts(sock, botName) {
 }
 
 function getInfo() {
-    const botName = config.bot?.name || 'Itsuki'
+    const botName = config.bot?.name || 'AKSZYN'
     return {
         botName,
         footer: config.settings?.footer || `© ${botName} 2026`,
@@ -158,7 +158,7 @@ async function handler(m, { sock }) {
         rich
             .addText(
                 `╭─❖ ⭐ *sᴏᴜʀᴄᴇ ᴄᴏᴅᴇ* ⭐ ❖─╮\n\n` +
-                `🌸 _"Hai hai~ mau script Itsuki Nakano ya? Tenang, semuanya Itsuki Nakano siapin!"_ 💖\n\n` +
+                `🌸 _"Hai hai~ mau script AKSZYN ya? Tenang, semuanya AKSZYN siapin!"_ 💖\n\n` +
                 `👑 *Nama:* ${i.botName}\n` +
                 `💫 *Harga:* ${harga}\n\n` +
                 `╰────────────────╯`
@@ -172,10 +172,10 @@ async function handler(m, { sock }) {
                 ['Panel Management', 'Kelola bot gampang'],
                 ['Auto-update', 'Selalu versi terbaru']
             ])
-            .addText(`💖 _"Jangan lupa mampir ke [saluran Itsuki Nakano](${i.saluranUrl}) juga ya~"_ 🌸`)
+            .addText(`💖 _"Jangan lupa mampir ke [saluran AKSZYN](${i.saluranUrl}) juga ya~"_ 🌸`)
             .addFooterAction([
-                { text: '👥 Gabung Grup Itsuki Nakano', type: 'OPEN_URL', url: i.groupUrl },
-                { text: '🌸 Saluran Itsuki Nakano', type: 'OPEN_URL', url: i.saluranUrl }
+                { text: '👥 Gabung Grup AKSZYN', type: 'OPEN_URL', url: i.groupUrl },
+                { text: '🌸 Saluran AKSZYN', type: 'OPEN_URL', url: i.saluranUrl }
             ])
 
         const ownerPosts = await buildOwnerPosts(sock, i.botName)

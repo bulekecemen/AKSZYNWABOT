@@ -23,7 +23,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Bikin fake profile Telegram dari foto + data yang di-reply',
     usage: '.faketele <Nama | Nomor HP | Bio | Username> (reply foto)',
-    example: '.faketele Itsuki | +81 90-1234-5678 | Idol lagi debut~ | itsukinakano_ai',
+    example: '.faketele AKSZYN | +81 90-1234-5678 | Idol lagi debut~ | itsukinakano_ai',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -45,7 +45,7 @@ async function handler(m, { sock }) {
             `┃ Reply foto yang mau dijadiin PP dulu ya~\n` +
             `╰┈┈┈┈┈┈┈┈⬡\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
-            `> ${m.prefix}faketele Itsuki | +81 90-1234-5678 | Idol lagi debut~ | itsukinakano_ai`
+            `> ${m.prefix}faketele AKSZYN | +81 90-1234-5678 | Idol lagi debut~ | itsukinakano_ai`
         )
     }
 

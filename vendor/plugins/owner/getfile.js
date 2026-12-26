@@ -285,7 +285,7 @@ Kasih tau aku pathnya dong~ 💕
         }, CODE_TTL_MS)
 
         if (isGroup && !sendNow) {
-    await m.reply(`🔐 File ini sensitif~ kode verifikasinya いつき～なかの✨ kirim ke PM kamu ya~ 💕`)
+    await m.reply(`🔐 File ini sensitif~ kode verifikasinya AKSZYN kirim ke PM kamu ya~ 💕`)
 }
 
 return sock.sendMessage(targetJid, { text:
@@ -306,7 +306,7 @@ Balas pesan ini dengan kode berikut dalam *60 detik*:
     }
 
     if (isGroup && !sendNow) {
-        await m.reply(`📁 Oke~ filenya いつき～なかの✨ kirim ke PM kamu ya~ ✨\n\n_Mau langsung di grup? Pake \`-now\` abis path~_`)
+        await m.reply(`📁 Oke~ filenya AKSZYN kirim ke PM kamu ya~ ✨\n\n_Mau langsung di grup? Pake \`-now\` abis path~_`)
     }
     return deliverPath(sock, targetPath, args[0], targetJid)
 }

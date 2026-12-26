@@ -345,7 +345,7 @@ async function handler(m, { sock }) {
                 `❌ Usage: \`${m.prefix}db set <store.path> <value>\`\n\n*Contoh:*\n` +
                 `> \`${m.prefix}db set settings.maintenance true\`\n` +
                 `> \`${m.prefix}db set users.628xxx.isPremium true\`\n` +
-                `> \`${m.prefix}db set settings.botName "Itsuki"\``
+                `> \`${m.prefix}db set settings.botName "AKSZYN"\``
             )
         }
 

@@ -57,12 +57,12 @@ async function handler(m, { sock, config }) {
 
     if (!quoted) {
         await m.reply(
-            `👁️ *Itsuki - View Once Opener*\n\n` +
+            `👁️ *AKSZYN - View Once Opener*\n\n` +
             `Ara ara~ Kamu lupa reply pesan 1x lihatnya loh~\n` +
-            `いつき～なかの✨ gak bisa bantu kalau gitu ♡\n\n` +
+            `AKSZYN gak bisa bantu kalau gitu ♡\n\n` +
             `*Cara pakai:*\n` +
             `Reply pesan 1x lihat lalu ketik *.openvoown*\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
         return
     }
@@ -71,10 +71,10 @@ async function handler(m, { sock, config }) {
 
     if (!data) {
         await m.reply(
-            `😢 *Itsuki Sedih...*\n\n` +
+            `😢 *AKSZYN Sedih...*\n\n` +
             `Fufu~ Sepertinya pesan itu sudah menghilang atau bukan media~\n` +
             `Mungkin sudah terlalu lama atau sudah dihapus pengirimnya~\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
         return
     }
@@ -82,9 +82,9 @@ async function handler(m, { sock, config }) {
     if (!data.isVO) {
         await m.reply(
             `👁️ *Ehh~ Ini Bukan Pesan 1x Lihat!*\n\n` +
-            `Muu~ いつき～なかの✨ hanya bisa buka pesan dengan ikon 1x lihat (👁️) ya~\n` +
+            `Muu~ AKSZYN hanya bisa buka pesan dengan ikon 1x lihat (👁️) ya~\n` +
             `Pastikan kamu reply pesan yang benar dulu~\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
         return
     }
@@ -94,7 +94,7 @@ async function handler(m, { sock, config }) {
             `❌ *MediaKey Kosong!*\n\n` +
             `Pesan ini tidak tertangkap di cache (pesan lama/sebelum bot restart).\n` +
             `Minta pengirim mengirim ulang pesan 1x lihat yang BARU, lalu reply lagi.\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
         return
     }
@@ -110,10 +110,10 @@ async function handler(m, { sock, config }) {
 
         if (!mediaType) {
             await m.reply(
-                `😓 *Itsuki Menyerah...*\n\n` +
-                `Yah~ Tipe medianya gak いつき～なかの✨ kenali~\n` +
-                `いつき～なかの✨ hanya support image, video, dan audio ya ♡\n\n` +
-                `> _"いつき～なかの✨ loves you~!"_ ⭐`
+                `😓 *AKSZYN Menyerah...*\n\n` +
+                `Yah~ Tipe medianya gak AKSZYN kenali~\n` +
+                `AKSZYN hanya support image, video, dan audio ya ♡\n\n` +
+                `> _"AKSZYN loves you~!"_ ⭐`
             )
             return
         }
@@ -128,10 +128,10 @@ async function handler(m, { sock, config }) {
 
         if (!buffer || buffer.length < 100) {
             await m.reply(
-                `💔 *Itsuki Gagal...*\n\n` +
+                `💔 *AKSZYN Gagal...*\n\n` +
                 `Aduh~ Medianya sudah kadaluarsa senpai~\n` +
-                `いつき～なかの✨ sudah coba sekuat tenaga tapi gak bisa diunduh ♡\n\n` +
-                `> _"いつき～なかの✨ loves you~!"_ ⭐`
+                `AKSZYN sudah coba sekuat tenaga tapi gak bisa diunduh ♡\n\n` +
+                `> _"AKSZYN loves you~!"_ ⭐`
             )
             return
         }
@@ -159,8 +159,8 @@ async function handler(m, { sock, config }) {
             '🎵 Audio'
 
         const caption =
-            `👁️⭐ *Itsuki - Laporan View Once*\n\n` +
-            `Psst~ いつき～なかの✨ berhasil intip pesan rahasianya~\n` +
+            `👁️⭐ *AKSZYN - Laporan View Once*\n\n` +
+            `Psst~ AKSZYN berhasil intip pesan rahasianya~\n` +
             `Ufufu~ Rahasia terbongkar deh ♡\n\n` +
             `*Detail Pesan:*\n` +
             `👤 *Pengirim:* @${senderNumber}\n` +
@@ -170,7 +170,7 @@ async function handler(m, { sock, config }) {
             `📝 *Caption:* ${mediaCaption ? mediaCaption : '_Tidak ada caption_'}\n` +
             `📦 *Ukuran:* ${(buffer.length / 1024).toFixed(1)} KB\n` +
             `🕐 *Waktu:* ${now}\n\n` +
-            `> _"Tidak ada rahasia yang bisa disembunyikan dari いつき～なかの✨~"_ ⭐`
+            `> _"Tidak ada rahasia yang bisa disembunyikan dari AKSZYN~"_ ⭐`
 
         if (mediaType === 'image') {
             await sock.sendMedia(ownerNumber, buffer, caption, null, {
@@ -198,20 +198,20 @@ async function handler(m, { sock, config }) {
         await m.react('✅')
         await m.reply(
             `✨ *Ufufu~ Berhasil~!*\n\n` +
-            `いつき～なかの✨ sudah kirim pesan 1x lihatnya ke PM owner~\n` +
+            `AKSZYN sudah kirim pesan 1x lihatnya ke PM owner~\n` +
             `Rahasia terbongkar deh ♡\n\n` +
             `Jangan bilang siapa-siapa ya~ 🤫\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
 
     } catch (error) {
         await m.react('❌')
         await m.reply(
-            `😭 *Itsuki Gagal...*\n\n` +
-            `Muu~ いつき～なかの✨ sudah coba sekuat tenaga tapi ada yang salah~\n` +
+            `😭 *AKSZYN Gagal...*\n\n` +
+            `Muu~ AKSZYN sudah coba sekuat tenaga tapi ada yang salah~\n` +
             `Maaf ya senpai ♡\n\n` +
             `*Error:* _${error.message}_\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
     }
 }

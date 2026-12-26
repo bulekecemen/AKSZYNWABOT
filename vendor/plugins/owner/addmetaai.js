@@ -81,7 +81,7 @@ async function handler(m, { sock }) {
             await m.react('❌')
             return reply(
                 '❌ *ʙᴏᴛ ʙᴜᴋᴀɴ ᴀᴅᴍɪɴ*\n\n' +
-                '> Jadiin いつき～なかの✨ admin dulu dong~ ✨'
+                '> Jadiin AKSZYN admin dulu dong~ ✨'
             )
         }
 
@@ -132,7 +132,7 @@ async function handler(m, { sock }) {
         return reply(
             '❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n' +
             `> ${error.message}\n\n` +
-            '> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~'
+            '> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~'
         )
     }
 }

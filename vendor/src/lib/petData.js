@@ -1,5 +1,5 @@
 /**
- * petData.js — Data semua pet (Itsuki Bot)
+ * petData.js — Data semua pet (AKSZYN Bot)
  * Tambah pet baru cukup tambah 1 baris di tabel ROWS di bawah.
  *
  * Format baris:

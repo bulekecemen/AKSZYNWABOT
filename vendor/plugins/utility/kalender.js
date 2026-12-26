@@ -99,7 +99,7 @@ async function handler(m, { sock }) {
                 footer:
 `━━━━━━━━━━━━━━
 💫 “Rencanakan harimu, gapai mimpimu~” 💫
-🎀 Itsuki Bot`
+🎀 AKSZYN Bot`
             }
         )
     } catch (e) {

@@ -96,7 +96,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}ytvidstalk https://youtu.be/dQw4w9WgXcQ\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ stalk info video, gak download apapun~ 🌸`
+            `> 💖 AKSZYN stalk info video, gak download apapun~ 🌸`
         )
     }
 
@@ -215,9 +215,9 @@ if (header?.contextualInfo) {
             `│ ${desc.replace(/\n/g, '\n│ ')}\n` +
             `└─────────────────\n` +
             `\n✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨\n` +
-            `> 「 *いつき～なかの✨* 」\n` +
-            `> いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+            `🌸 *AKSZYN Bot* ✨\n` +
+            `> 「 *AKSZYN* 」\n` +
+            `> AKSZYN selalu ada buat kamu~ 💖⭐`
 
                 const thumb = await getThumbnailBuffer(videoId, vd)
 
@@ -233,7 +233,7 @@ if (header?.contextualInfo) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${error.message || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

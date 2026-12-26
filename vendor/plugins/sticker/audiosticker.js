@@ -67,7 +67,7 @@ const pluginConfig = {
     category: 'sticker',
     description: 'Buat stiker foto/GIF yang bersuara (maks 25 detik)',
     usage: '.audiosticker [pack|author]',
-    example: '.audiosticker Itsuki Nakano|いつき～なかの✨',
+    example: '.audiosticker AKSZYN|AKSZYN',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -563,7 +563,7 @@ async function startSession(m, sock, { stickerBuffer, isAnimated, packname, auth
         `┃ 1. *Reply* audio / voice note / video dengan \`${p}audiosticker\`\n` +
         `┃ 2. Ketik \`${p}audiosticker batal\` untuk membatalkan\n` +
         `╰┈┈⬡\n\n` +
-        `「いつき～なかの✨」`
+        `「AKSZYN」`
     )
 }
 
@@ -640,7 +640,7 @@ async function handler(m, { sock }) {
                 `┃ ◦ Otomatis jadi stiker GIF + suara dari video\n` +
                 `┃ ◦ Custom: \`${p}audiosticker Pack|Author\`\n` +
                 `╰┈┈⬡\n\n` +
-                `「いつき～なかの✨」`
+                `「AKSZYN」`
             )
         }
 
@@ -658,7 +658,7 @@ async function handler(m, { sock }) {
             ? rawText.split('|').map(s => s.trim())
             : [rawText, '']
 
-        const packname = customPack || config.sticker?.packname || config.bot?.name || 'Itsuki'
+        const packname = customPack || config.sticker?.packname || config.bot?.name || 'AKSZYN'
         const author = customAuth || config.sticker?.author || config.owner?.name || m.pushName || 'Sticker'
 
         const visualNode = hasOwnVisual ? m : quoted

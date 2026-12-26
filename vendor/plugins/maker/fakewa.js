@@ -11,7 +11,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Bikin profil WhatsApp palsu~',
     usage: '.fakewa nama|bio|nomor',
-    example: '.fakewa Itsuki|Idol terbaik!|6281234567890',
+    example: '.fakewa AKSZYN|Idol terbaik!|6281234567890',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -169,11 +169,11 @@ async function handler(m, { sock }) {
     if (!input) {
         return m.reply(
             `🌟 *ꜰᴀᴋᴇ ᴡʜᴀᴛsᴀᴘᴘ ᴘʀᴏꜰɪʟ*\n\n` +
-            `"Mau bikin profil palsu? Oke いつき～なかの✨ bantu~"\n\n` +
+            `"Mau bikin profil palsu? Oke AKSZYN bantu~"\n\n` +
             `📌 *Format:*\n` +
             `\`${m.prefix}fakewa nama|bio|nomor\`\n\n` +
             `📌 *Contoh:*\n` +
-            `\`${m.prefix}fakewa Itsuki|Idol terbaik!|6281234567890\`\n\n` +
+            `\`${m.prefix}fakewa AKSZYN|Idol terbaik!|6281234567890\`\n\n` +
             `> Reply atau kirim gambar untuk PP nya ya~ 💖`
         )
     }

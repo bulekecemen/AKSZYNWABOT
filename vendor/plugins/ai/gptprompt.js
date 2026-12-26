@@ -4,9 +4,9 @@ const pluginConfig = {
     name: ['gptprompt'],
     alias: ['gpts', 'aichat'],
     category: 'ai',
-    description: 'Chat dengan AI menggunakan persona custom (Style Itsuki ✨)',
+    description: 'Chat dengan AI menggunakan persona custom (Style AKSZYN ✨)',
     usage: '.gptprompt prompt | teks',
-    example: '.gptprompt Seolah kamu Itsuki | Halo~',
+    example: '.gptprompt Seolah kamu AKSZYN | Halo~',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -26,12 +26,12 @@ async function handler(m, context) {
     // 🌸 Validasi awal
     if (!text) {
         return m.reply(
-`🌸 *Itsuki says~* ✨
+`🌸 *AKSZYN says~* ✨
 
 "Hmm? Kamu manggil aku tapi nggak kasih pesan? Nakal ya~"
 
 📌 *Contoh penggunaan:*
-\`${prefix + command} Seolah kamu Itsuki | Halo~\``
+\`${prefix + command} Seolah kamu AKSZYN | Halo~\``
         );
     }
 
@@ -65,14 +65,14 @@ Formatnya masih kurang lengkap loh!
 
         const result = data.result.trim();
 
-        // 🌸 Template pesan Itsuki
+        // 🌸 Template pesan AKSZYN
         const finalText =
-`╭━━━『 🌸 *Itsuki Chat* 🌸 』━━━
+`╭━━━『 🌸 *AKSZYN Chat* 🌸 』━━━
 │
 │ 💬 *Kamu bilang:*
 │ ${isi}
 │
-│ ✨ *いつき～なかの✨ menjawab:*
+│ ✨ *AKSZYN menjawab:*
 │ ${result}
 │
 ╰━━━━━━━━━━━━━━━━━━━
@@ -94,7 +94,7 @@ Formatnya masih kurang lengkap loh!
         return m.reply(
 `🌸 *Gomen ne...* 😭💔
 
-Sepertinya いつき～なかの✨ lagi kehilangan sinarnya...
+Sepertinya AKSZYN lagi kehilangan sinarnya...
 
 📌 *Error:*
 \`${e.message}\`

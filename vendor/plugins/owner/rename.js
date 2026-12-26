@@ -129,7 +129,7 @@ Begini caranya ya~
 
 Contohnya gini:
 » \`.rename nakano|ourinn\`
-» \`.rename Ourin-AI|Itsuki-Nakano\`
+» \`.rename Ourin-AI|AKSZYN-AKSZYN\`
 
 Aku tunggu ya~ 💕`)
     }

@@ -6,7 +6,7 @@ const pluginConfig = {
     name: 'iqcv2',
     alias: ['iqcv2', 'chatiphone'],
     category: 'tools',
-    description: 'Bikin fake chat iPhone ala Itsuki ✨',
+    description: 'Bikin fake chat iPhone ala AKSZYN ✨',
     usage: '.iqcv2 <teks>',
     example: '.iqcv2 Halo Sayang!',
     isOwner: false,
@@ -72,7 +72,7 @@ async function handler(m, { sock }) {
         
         let caption = `🌸 *Tadaaa~! Chat iPhone-nya sudah jadi!* 🌸\n\n`
         caption += `Gimana? Kelihatan asli kan? Hehe...\nKebohongan yang indah adalah bentuk cinta yang sempurna! 💖\n\n`
-        caption += `> ✨ *Itsuki Stage Production*`
+        caption += `> ✨ *AKSZYN Stage Production*`
 
         await sock.sendMessage(m.chat, {
             image: buffer,

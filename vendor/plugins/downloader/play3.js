@@ -63,7 +63,7 @@ const MAX_ORIGINAL_AUDIO_MB = 25
 const MAX_ORIGINAL_AUDIO_SIZE = MAX_ORIGINAL_AUDIO_MB * 1024 * 1024
 
 const LRCLIB_API = 'https://lrclib.net/api'
-const LRCLIB_USER_AGENT = 'Itsuki-Play3/1.0 (https://github.com/)'
+const LRCLIB_USER_AGENT = 'AKSZYN-Play3/1.0 (https://github.com/)'
 const YOUTUBE_ID_REGEX = /(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?)\/|shorts\/|.*[?&]v=)|youtu\.be\/)([^"&?\/\s]{11})/
 
 /* =========================================================
@@ -372,7 +372,7 @@ function createMusicPlayer({ title, artist, album, duration, audioSrc, imageSrc,
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#180d25">
-<title>Itsuki Music Player</title>
+<title>AKSZYN Music Player</title>
 <style>
 :root{color-scheme:dark;--bg:#100a1c;--panel:#1c1128;--pink:#ff83c5;--pink2:#ffb5df;--violet:#bca2ff;--text:#fff8ff;--muted:#c4b5ce;--line:rgba(255,255,255,.12);font-family:ui-rounded,system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -476,7 +476,7 @@ input[type=range]{width:100%;accent-color:var(--pink);height:4px}
       <div class="song-row">
         <div class="song-info">
           <div class="song-title" id="songTitle">Starlight Memories</div>
-          <div class="song-artist" id="songArtist">Itsuki · Demo Track</div>
+          <div class="song-artist" id="songArtist">AKSZYN · Demo Track</div>
           <div class="song-tag">✦ <span id="songAlbum">Dreamy night collection</span></div>
         </div>
         <button class="fav" id="favoriteBtn" aria-label="Tambahkan ke favorit" aria-pressed="false" title="Favorit">
@@ -758,7 +758,7 @@ input[type=range]{width:100%;accent-color:var(--pink);height:4px}
     const track = currentTrack();
     els.title.textContent = track.title || 'Untitled';
     els.artist.textContent = track.artist || 'Unknown artist';
-    els.album.textContent = track.album || 'Itsuki collection';
+    els.album.textContent = track.album || 'AKSZYN collection';
     renderCover(track); renderLyrics();
     els.fill.style.width = '0%'; els.current.textContent = '0:00'; els.duration.textContent = '0:00';
 
@@ -843,7 +843,7 @@ input[type=range]{width:100%;accent-color:var(--pink);height:4px}
       ...currentTrack(),
       title: $('editTitle').value.trim() || 'Untitled',
       artist: $('editArtist').value.trim() || 'Unknown artist',
-      album: $('editAlbum').value.trim() || 'Itsuki collection',
+      album: $('editAlbum').value.trim() || 'AKSZYN collection',
       audio: audioUrl, cover: coverUrl, lyrics: parsedLyrics
     };
     els.modal.style.display = 'none';

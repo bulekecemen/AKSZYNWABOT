@@ -765,7 +765,7 @@ async function serialize(sock, msg, store = {}) {
                     forwardingScore: 9,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                        newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                        newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                         serverMessageId: Math.floor(Math.random() * 1000000)
                     }
                 },
@@ -782,7 +782,7 @@ async function serialize(sock, msg, store = {}) {
         matchedText: saluranLinkV3,
         previewType: 0,
         renderLargerThumbnail: true,
-        title: config.bot?.name || 'Itsuki',
+        title: config.bot?.name || 'AKSZYN',
         description: `Pengembang: ${config.bot?.developer || 'Developer'} | Versi: ${config.bot?.version || '1.0.0'}`,
         contextInfo: {
             ...contextInfo,
@@ -790,7 +790,7 @@ async function serialize(sock, msg, store = {}) {
             forwardingScore: 9,
             forwardedNewsletterMessageInfo: {
                 newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                 serverMessageId: Math.floor(Math.random() * 1000000)
             }
         }
@@ -844,7 +844,7 @@ async function serialize(sock, msg, store = {}) {
                     forwardingScore: 9,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                        newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                        newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                         serverMessageId: Math.floor(Math.random() * 1000000)
                     }
                 },
@@ -945,13 +945,13 @@ async function serialize(sock, msg, store = {}) {
                                 locationMessage: {
                                     degreesLatitude: 0,
                                     degreesLongitude: 0,
-                                    name: config.bot?.name || 'Itsuki',
+                                    name: config.bot?.name || 'AKSZYN',
                                     address: config.bot?.developer || 'WhatsApp Bot',
                                     jpegThumbnail: thumbV8Resized
                                 }
                             },
                             body: { text },
-                            footer: { text: config.bot?.name || 'Itsuki' },
+                            footer: { text: config.bot?.name || 'AKSZYN' },
                             contextInfo: {
                                 mentionedJid: options?.mentions || [m?.sender] || [],
                                 isForwarded: true,
@@ -995,7 +995,7 @@ async function serialize(sock, msg, store = {}) {
                     ],
                     locationMessage: {
                         jpegThumbnail: thumbV9Resized || undefined,
-                        name: config.bot?.name || 'Itsuki',
+                        name: config.bot?.name || 'AKSZYN',
                         address: `v${config.bot?.version || '1.0.0'} | ${config.bot?.developer || 'Developer'}`
                     },
                     contentText: `Hai *${m.pushName || 'Kamu'}* 👋`,
@@ -1007,7 +1007,7 @@ async function serialize(sock, msg, store = {}) {
                         forwardingScore: 9,
                         forwardedNewsletterMessageInfo: {
                             newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                            newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                            newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                             serverMessageId: Math.floor(Math.random() * 1000000)
                         }
                     }
@@ -1051,7 +1051,7 @@ async function serialize(sock, msg, store = {}) {
                     forwardingScore: 9999,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                        newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                        newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                         serverMessageId: 127
                     }
                 }
@@ -1059,7 +1059,7 @@ async function serialize(sock, msg, store = {}) {
         }
     }
     return sock.sendBusinessCard(m.chat, {
-        title: config.bot?.name || 'Itsuki',
+        title: config.bot?.name || 'AKSZYN',
         subtitle: `v${config.bot?.version || '1.0.0'} | ${config.bot?.developer || config.owner?.name || 'Developer'}`,
         body: text,
         footer: config.info?.website || config.saluran?.link || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
@@ -1069,7 +1069,7 @@ async function serialize(sock, msg, store = {}) {
             forwardingScore: 9,
             forwardedNewsletterMessageInfo: {
                 newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                 serverMessageId: 127
             }
         },
@@ -1099,7 +1099,7 @@ async function serialize(sock, msg, store = {}) {
         else if (replyVariant === 12) {
             // V12: ANIMATED BOT NAME - text animasi loop via message edit
             const delayV12 = (ms) => new Promise(r => setTimeout(r, ms))
-            const charsV12 = [...(config.bot?.name || 'Itsuki')]
+            const charsV12 = [...(config.bot?.name || 'AKSZYN')]
             const saluranLinkV12 = config.saluran?.link || config.info?.website || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
 
             const sentMsgV12 = await sock.sendMessage(m.chat, { text: '❁ ...' }, { quoted: quotedMsg })
@@ -1154,7 +1154,7 @@ async function serialize(sock, msg, store = {}) {
                     status: 'INQUIRY',
                     surface: 'CATALOG',
                     message: text,
-                    orderTitle: config.bot?.name || 'Itsuki',
+                    orderTitle: config.bot?.name || 'AKSZYN',
                     token: 'nakano-catalog-v13',
                     sellerJid: config.bot?.number ? `${config.bot.number}@s.whatsapp.net` : m.sender,
                     totalAmount1000: '0',
@@ -1207,7 +1207,7 @@ else if (replyVariant === 14) {
         rich.addCode(options.codeLang || 'javascript', options.code)
     }
 
-    rich.setFooter(config.bot?.name || 'Itsuki')
+    rich.setFooter(config.bot?.name || 'AKSZYN')
 
     return await rich.send(m.chat, { quoted: quotedMsg })
 }
@@ -1222,7 +1222,7 @@ else if (replyVariant === 14) {
             const extContentV15 = {
                 text: `${linkV15}\n${text}`,
                 matchedText: linkV15,
-                title: config.bot?.name || 'Itsuki',
+                title: config.bot?.name || 'AKSZYN',
                 description: `Hello ${m.pushName || 'Kamu'}`,
                 previewType: 1,
                 inviteLinkGroupTypeV2: 0,
@@ -1234,7 +1234,7 @@ else if (replyVariant === 14) {
                         forwardedNewsletterMessageInfo: {
                             newsletterJid: config.saluran.id,
                             serverMessageId: -1,
-                            newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki'
+                            newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN'
                         }
                     } : {}),
                     forwardOrigin: 0
@@ -1271,7 +1271,7 @@ else if (replyVariant === 14) {
             }
 
             // quoted: fake contact (port dari ourin #11)
-            const botNameV15 = config.bot?.name || 'Itsuki'
+            const botNameV15 = config.bot?.name || 'AKSZYN'
             const senderNumV15 = (m.sender || '').split('@')[0]
             const fakeContactV15 = {
                 key: { fromMe: false, participant: '0@s.whatsapp.net', remoteJid: 'status@broadcast' },
@@ -1293,7 +1293,7 @@ else if (replyVariant === 14) {
             // V16: product card via AIRich. Renderer kartu produk TIDAK mau gambar dari CDN WA (mmg.whatsapp.net),
             // jadi pakai URL asli dari config.assets (sumber SRT), tanpa upload ke host luar.
             const { AIRich, prepareWAMessageMedia } = require('nakano')
-            const brandV16 = config.bot?.name || 'Itsuki'
+            const brandV16 = config.bot?.name || 'AKSZYN'
             const labelV16 = options.cardLabel || `[ ${brandV16} ]`
 
             const isHttpV16 = (v) => typeof v === 'string' && /^https?:\/\//i.test(v)

@@ -34,9 +34,9 @@ async function handler(m, { sock }) {
                     `🎤 *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ — ʙᴀᴄᴋsᴛᴀɢᴇ* ✨\n\n` +
                     `╭┈┈⬡「 💫 *ʀᴇsᴛᴀʀᴛ ᴛɪᴍᴇ* 」\n` +
                     `┃\n` +
-                    `┃ 🎀 いつき～なかの✨ mau istirahat sebentar yaa~\n` +
+                    `┃ 🎀 AKSZYN mau istirahat sebentar yaa~\n` +
                     `┃ ✨ Panggung bot akan dimulai ulang.\n` +
-                    `┃ 💕 Jangan khawatir, いつき～なかの✨ bakal kembali!\n` +
+                    `┃ 💕 Jangan khawatir, AKSZYN bakal kembali!\n` +
                     `┃\n` +
                     `╰┈┈⬡\n\n` +
                     `╭┈┈⬡「 📊 *ʙᴀᴄᴋsᴛᴀɢᴇ ɪɴғᴏ* 」\n` +
@@ -47,7 +47,7 @@ async function handler(m, { sock }) {
                     `╭┈┈⬡「 🎀 *ᴘᴇʀsɪᴀᴘᴀɴ* 」\n` +
                     `┃ 💫 Menyiapkan proses baru...\n` +
                     `┃ 🔄 Memindahkan panggung...\n` +
-                    `┃ 🎤 いつき～なかの✨ akan kembali sebentar lagi~\n` +
+                    `┃ 🎤 AKSZYN akan kembali sebentar lagi~\n` +
                     `╰┈┈⬡\n\n` +
                     `> ✨ Restart dimulai dalam 2 detik...\n` +
                     `> 💕 Proses startup biasanya membutuhkan 10–30 detik.\n\n` +
@@ -132,7 +132,7 @@ async function handler(m, { sock }) {
             `💔 *ʀᴇsᴛᴀʀᴛ ɢᴀɢᴀʟ~* 🎤\n\n` +
             `╭┈┈⬡「 🎀 *ʙᴀᴄᴋsᴛᴀɢᴇ ᴇʀʀᴏʀ* 」\n` +
             `┃\n` +
-            `┃ ❌ いつき～なかの✨ belum berhasil kembali ke panggung.\n` +
+            `┃ ❌ AKSZYN belum berhasil kembali ke panggung.\n` +
             `┃\n` +
             `┃ 📝 Error:\n` +
             `┃ > ${error.message}\n` +
@@ -140,7 +140,7 @@ async function handler(m, { sock }) {
             `╰┈┈⬡\n\n` +
             `> 💫 Jangan panik yaa~\n` +
             `> 🎤 Coba jalankan command restart lagi.\n` +
-            `> ✨ いつき～なかの✨ masih ada di backstage~`
+            `> ✨ AKSZYN masih ada di backstage~`
         )
     }
 }

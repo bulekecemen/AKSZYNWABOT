@@ -3,7 +3,7 @@
 ‎✧ Category: tools
 ‎✧ Original author: kyzz (masih pemula)
 ‎✧ Channel : https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w
-‎✧ Note    : Dikonversi ke format CJS Itsuki Bot, kredit original tetap dipertahankan
+‎✧ Note    : Dikonversi ke format CJS AKSZYN Bot, kredit original tetap dipertahankan
 **/
 
 const config = require('../../config')
@@ -35,7 +35,7 @@ async function handler(m, { sock }) {
     if (!text) {
         return m.reply(
             `╭┈┈⬡「 📦 ᴡᴇʙ2ᴀᴘᴋ 」\n` +
-            `┃ Kasih いつき～なかの✨ URL + nama app-nya dulu~ ✨\n` +
+            `┃ Kasih AKSZYN URL + nama app-nya dulu~ ✨\n` +
             `┃\n` +
             `┃ ᴜsᴀɢᴇ:\n` +
             `┃ ${m.prefix}web2apk <url>|<nama app>|<versi (opsional)>|<version code (opsional)>\n` +
@@ -114,7 +114,7 @@ const iconBuffer = await m.quoted.download()
             `╭┈┈⬡「 ❌ ᴀᴅᴜʜ, ɢᴀɢᴀʟ 」\n` +
             `┃ ${error.message}\n` +
             `┃\n` +
-            `┃ Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~\n` +
+            `┃ Coba lagi ya, AKSZYN janji next take bakal lebih bagus~\n` +
             `╰┈┈┈┈┈┈┈┈⬡`
         )
     }

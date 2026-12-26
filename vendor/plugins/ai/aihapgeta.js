@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aihapgeta",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Hapgeta (/api/v1/ai/hapgeta).",
+    description: "Endpoint AKSZYN - Hapgeta (/api/v1/ai/hapgeta).",
     usage: ".aihapgeta <action> [type=... text=... prompt=...]",
     example: ".aihapgeta contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/hapgeta",
     defaultKey: "action",
-    title: "いつき～なかの✨ - Hapgeta",
+    title: "AKSZYN - Hapgeta",
     usage: ".aihapgeta <action> [type=... text=... prompt=...]",
     example: ".aihapgeta contoh"
 }

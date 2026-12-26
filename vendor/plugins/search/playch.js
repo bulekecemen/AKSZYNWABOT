@@ -139,7 +139,7 @@ async function handler(m, { sock }) {
         }, 30000)
 
     } catch (e) {
-        console.error('[PlayCH Itsuki Nakano]', e)
+        console.error('[PlayCH AKSZYN]', e)
         m.react('❌')
         const msg = e?.response?.status ? `HTTP ${e.response.status} saat ambil audio` : (e.message || String(e))
         m.reply(`

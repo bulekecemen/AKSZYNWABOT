@@ -224,7 +224,7 @@ async function handler(m, { sock }) {
 
     // ===== MENU =====
     if (!sub) {
-        return m.reply(`🌸 *Itsuki - Komiku*
+        return m.reply(`🌸 *AKSZYN - Komiku*
 
 ╭┈┈⬡「 📚 MENU 」
 ┃ 🔎 *search*

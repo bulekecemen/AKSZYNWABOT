@@ -18,7 +18,7 @@ async function handler(m, { sock }) {
     const isImage = m.isImage || (m.quoted && m.quoted.type === 'imageMessage')
 
     if (!isImage) {
-        return m.reply(`✨ *Itsuki Fake DM*\n\n> Reply atau kirim gambar ya, senpai~ biar aku edit! 🎤`)
+        return m.reply(`✨ *AKSZYN Fake DM*\n\n> Reply atau kirim gambar ya, senpai~ biar aku edit! 🎤`)
     }
 
     m.react('🕕')
@@ -68,7 +68,7 @@ async function handler(m, { sock }) {
 
         await sock.sendMessage(m.chat, {
             image: Buffer.from(response.data),
-            caption: `✨ *Itsuki Fake DM*\n\n> Tadaaa~! Ini dia hasilnya, Senpai! Hehe~ 🤭💖`
+            caption: `✨ *AKSZYN Fake DM*\n\n> Tadaaa~! Ini dia hasilnya, Senpai! Hehe~ 🤭💖`
         }, { quoted: m })
 
         m.react('✨')
@@ -76,7 +76,7 @@ async function handler(m, { sock }) {
     } catch (error) {
         console.error('Error Details:', error.message)
         m.react('❌')
-        m.reply(`❌ *Itsuki Error*\n\n> ${error.message}`)
+        m.reply(`❌ *AKSZYN Error*\n\n> ${error.message}`)
     }
 }
 

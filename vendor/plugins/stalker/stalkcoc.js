@@ -111,12 +111,12 @@ function sectionLabel(ctx, x, y, title, sub, col = '#a855f7') {
     }
 }
 
-// ── Warna Itsuki theme ────────────────────────────────────────────────
+// ── Warna AKSZYN theme ────────────────────────────────────────────────
 const C = {
     // Background
     bg0: '#0a0015',
     bg2: '#140a2a',
-    // Accent Itsuki — pink/magenta/purple star
+    // Accent AKSZYN — pink/magenta/purple star
     glowA: '#e040a0',   // pink utama
     glowB: '#7b1fa2',   // ungu
     glowC: '#f48fb1',   // pink muda
@@ -268,7 +268,7 @@ async function generateCocCanvas(data) {
     ctx.fillText(`${r.tag || ''}  ·  ${r.clan?.name || 'No Clan'}`, nameX, curY + 57)
     ctx.font = '11px SFRegular'
     ctx.fillStyle = C.text2
-    ctx.fillText('Clash of Clans  ·  Itsuki Bot', nameX, curY + 75)
+    ctx.fillText('Clash of Clans  ·  AKSZYN Bot', nameX, curY + 75)
 
     // Live badge
     const bw = 116, bh = 26, bx = W - PAD - bw, by = curY + (hH - bh) / 2
@@ -651,7 +651,7 @@ async function generateCocCanvas(data) {
     ctx.font = '10px SFRegular'
     ctx.fillStyle = C.text3
     ctx.textAlign = 'center'
-    ctx.fillText('Itsuki Bot  ·  いつき～なかの✨  ·  Clash of Clans Stats', W / 2, H - PAD - 3)
+    ctx.fillText('AKSZYN Bot  ·  AKSZYN  ·  Clash of Clans Stats', W / 2, H - PAD - 3)
 
     return canvas.toBuffer('image/jpeg', { quality: 96 })
 }
@@ -669,7 +669,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}stalkcoc 8PG0GQ9QU\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap cek stats COC kamu~ 🌸`
+            `> 💖 AKSZYN siap cek stats COC kamu~ 🌸`
         )
     }
 
@@ -723,7 +723,7 @@ async function handler(m, { sock }) {
                     `│ 📊 *EXP:*      ${ms.experience}\n` +
                     `└─────────────────\n\n` +
                     `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-                    `> 💖 いつき～なかの✨ selalu ada buat kamu~ 🌸⭐`,
+                    `> 💖 AKSZYN selalu ada buat kamu~ 🌸⭐`,
                 mimetype: 'image/jpeg'
             },
             { quoted: m }
@@ -748,7 +748,7 @@ async function handler(m, { sock }) {
             `*Heroes:*\n` +
             (r.units?.heroes || []).map(h => `> • ${h.name} — ${h.level}`).join('\n') +
             `\n\n✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ selalu ada buat kamu~ 🌸⭐`
+            `> 💖 AKSZYN selalu ada buat kamu~ 🌸⭐`
         )
     }
 }

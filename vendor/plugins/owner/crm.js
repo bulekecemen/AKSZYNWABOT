@@ -305,7 +305,7 @@ async function handler(m, { sock, args }) {
       await m.react('❌');
       return m.reply(
         `╭┈┈⬡「 ᴄʀᴍ 」\n` +
-        `│ いつき～なかの✨ nggak nemu isi pesannya di store nih 😣\n` +
+        `│ AKSZYN nggak nemu isi pesannya di store nih 😣\n` +
         `│ (biasanya kejadian kalau reply ke Status/pesan lama\n` +
         `│  sebelum bot terakhir restart)\n` +
         `╰┈┈⬡`
@@ -463,7 +463,7 @@ async function handler(m, { sock, args }) {
     await m.react('❌');
     return m.reply(
       `╭┈┈⬡「 ᴄʀᴍ 」\n` +
-      `│ Aduh, いつき～なかの✨ gagal ambil raw-nya 😖\n` +
+      `│ Aduh, AKSZYN gagal ambil raw-nya 😖\n` +
       `│ Coba reply pesan lain / cek lagi link-nya deh~\n` +
       `╰┈┈⬡`
     );

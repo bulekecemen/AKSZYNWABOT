@@ -56,7 +56,7 @@ async function handler(m, { sock }) {
         })
 
         reply += `\n╭───────────────────────⬡
-┃ ✨ Itsuki Idol
+┃ ✨ AKSZYN Idol
 ╰───────────────────────⬡`
 
         return m.reply(reply, { mentions: sorted.map(v => v[0]) })

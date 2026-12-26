@@ -1,7 +1,7 @@
 const { getDatabase } = require('../../src/lib/database')
 const config = require('../../config')
 
-// 🌸 Itsuki Config
+// 🌸 AKSZYN Config
 const pluginConfig = {
     name: 'antidana',
     alias: ['antiscam', 'danafilter'],
@@ -69,7 +69,7 @@ async function handleDanaScam(m, sock, db) {
 
             await sock.sendMessage(m.chat, {
                 text:
-`🌸 *いつき～なかの✨ melihat semuanya...* 👁️✨
+`🌸 *AKSZYN melihat semuanya...* 👁️✨
 
 🚫 @${senderTag} terdeteksi menyebarkan *link scam DANA*...
 Dan... maaf ya~ aku harus mengeluarkanmu dari panggung ini 💔
@@ -82,7 +82,7 @@ Dan... maaf ya~ aku harus mengeluarkanmu dari panggung ini 💔
             await m.reply(
 `⚠️ *Ehh...? Gagal mengeluarkan dia...* 😣
 
-Sepertinya いつき～なかの✨ bukan admin... bantu aku ya~`,
+Sepertinya AKSZYN bukan admin... bantu aku ya~`,
 { mentions: [m.sender] })
         }
 
@@ -147,7 +147,7 @@ async function handler(m, { sock }) {
         return m.reply(
 `🌸 *Yay~ fitur aktif!* ✨
 
-Sekarang いつき～なかの✨ akan menjaga grup ini dari scam DANA ya~ 💖`
+Sekarang AKSZYN akan menjaga grup ini dari scam DANA ya~ 💖`
         )
     }
 
@@ -159,7 +159,7 @@ Sekarang いつき～なかの✨ akan menjaga grup ini dari scam DANA ya~ 💖`
         return m.reply(
 `💤 *Fitur dimatikan...*
 
-Kalau butuh いつき～なかの✨ lagi, panggil saja ya~`
+Kalau butuh AKSZYN lagi, panggil saja ya~`
         )
     }
 
@@ -183,7 +183,7 @@ Gunakan:
         return m.reply(
 `🌸 *Mode berhasil diubah!* ✨
 
-Sekarang いつき～なかの✨ akan menggunakan metode *${method}* 💖`
+Sekarang AKSZYN akan menggunakan metode *${method}* 💖`
         )
     }
 

@@ -22,10 +22,10 @@ const pluginConfig = {
 }
 
 const AI = {
-    ok:      (msg) => `✨ *${msg}*\n\n> いつき～なかの✨ seneng bisa bantu kamu~ 💖`,
-    err:     (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, いつき～なかの✨ tetap di sini buat bantu kamu! ✨`,
+    ok:      (msg) => `✨ *${msg}*\n\n> AKSZYN seneng bisa bantu kamu~ 💖`,
+    err:     (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, AKSZYN tetap di sini buat bantu kamu! ✨`,
     warn:    (msg) => `🌸 *Hmm~ Perhatiin dulu ya!*\n\n> ${msg}`,
-    loading: ()    => `⏳ *Sabar ya~*\n\n> いつき～なかの✨ lagi proses buat kamu! 💫`,
+    loading: ()    => `⏳ *Sabar ya~*\n\n> AKSZYN lagi proses buat kamu! 💫`,
 }
 
 function extractPluginInfo(code) {
@@ -166,7 +166,7 @@ async function executeReplace(m, { code, fileName, folderName, extracted }) {
                 `💔 *Aduh~ Ada command yang bentrok nih!*\n\n` +
                 `${lines}\n\n` +
                 `> Command di atas sudah dipakai plugin lain, jadi gak bisa dipasang bareng ya~ ✨\n` +
-                `> Ganti dulu nama command/alias-nya, terus upload ulang. いつき～なかの✨ gak mau sampe ada plugin yang ketubruk! 🌸`
+                `> Ganti dulu nama command/alias-nya, terus upload ulang. AKSZYN gak mau sampe ada plugin yang ketubruk! 🌸`
             )
         }
 
@@ -240,7 +240,7 @@ async function executeReplace(m, { code, fileName, folderName, extracted }) {
 
         previewText +=
             `╰┈┈⬡\n\n` +
-            `> Yeay~ Plugin-nya udah berhasil ${isNewFile ? 'ditambahkan' : 'diganti'} sama いつき～なかの✨! 💖✨\n` +
+            `> Yeay~ Plugin-nya udah berhasil ${isNewFile ? 'ditambahkan' : 'diganti'} sama AKSZYN! 💖✨\n` +
             `> Plugin langsung aktif dan siap dipakai tanpa restart~\n` +
             `> Kalau ada masalah, kamu bisa restore backup dengan:\n` +
             `> \`${m.prefix}ganticode restore ${fileName}\``
@@ -268,7 +268,7 @@ async function handler(m, { sock }) {
             return m.reply(AI.err(
                 `Sebutin nama plugin yang mau dilihat backup-nya ya~\n\n` +
                 `> Contoh: \`${m.prefix}ganticode listbackup tiktok\`\n` +
-                `> Nanti いつき～なかの✨ tampilkan semua versi backup yang tersedia~ 💖`
+                `> Nanti AKSZYN tampilkan semua versi backup yang tersedia~ 💖`
             ))
         }
 
@@ -338,7 +338,7 @@ async function handler(m, { sock }) {
                 `┃ 📦 Diambil dari: \`${backupFile}\`\n` +
                 `┃ 🔄 Hot reload: ${reloadResult.success ? '✅ Sukses dimuat ulang' : '⚠️ Tertunda, coba restart manual'}\n` +
                 `╰┈┈⬡\n\n` +
-                `> いつき～なかの✨ udah berhasil mengembalikan plugin-nya ke versi lama~ 💖\n` +
+                `> AKSZYN udah berhasil mengembalikan plugin-nya ke versi lama~ 💖\n` +
                 `> Semoga versi ini lebih cocok buat kamu ya! ✨`
             )
         } catch (e) {
@@ -374,7 +374,7 @@ async function handler(m, { sock }) {
             `> • Code lama akan di-backup otomatis sebelum diganti\n` +
             `> • Plugin dengan command bentrok akan ditolak\n` +
             `> • Kode berbahaya butuh konfirmasi tambahan\n\n` +
-            `> Yuk kirim plugin-nya, いつき～なかの✨ siap bantu! 💖`
+            `> Yuk kirim plugin-nya, AKSZYN siap bantu! 💖`
         )
     }
 
@@ -391,7 +391,7 @@ async function handler(m, { sock }) {
             return m.reply(
                 `💔 *File-nya bukan .js nih~*\n\n` +
                 `> File yang kamu kirim: \`${docFileName}\`\n` +
-                `> いつき～なかの✨ cuma bisa terima file dengan ekstensi \`.js\` ya~ 🌸\n\n` +
+                `> AKSZYN cuma bisa terima file dengan ekstensi \`.js\` ya~ 🌸\n\n` +
                 `> Rename dulu file-nya, terus kirim ulang ya! 💖`
             )
         }
@@ -410,7 +410,7 @@ async function handler(m, { sock }) {
     } else if (quoted.isImage || quoted.isVideo || quoted.isAudio || quoted.isSticker) {
         return m.reply(AI.err(
             `Yang di-reply harus file \`.js\` ya, bukan media~ 🌸\n\n` +
-            `> Kalau kamu reply gambar/video/audio, いつき～なかの✨ gak bisa baca code-nya.\n` +
+            `> Kalau kamu reply gambar/video/audio, AKSZYN gak bisa baca code-nya.\n` +
             `> Kirim file code plugin-nya ya! 💖`
         ))
     } else {
@@ -429,7 +429,7 @@ async function handler(m, { sock }) {
     if (code.includes('\x00') || /[\x00-\x08\x0E-\x1F\x7F]/.test(code)) {
         return m.reply(AI.err(
             `File-nya sepertinya binary atau corrupt nih~ 🌸\n\n` +
-            `> いつき～なかの✨ mendeteksi karakter non-teks di dalam file.\n` +
+            `> AKSZYN mendeteksi karakter non-teks di dalam file.\n` +
             `> Pastiin file-nya benar-benar source code JavaScript (bukan hasil compress/encrypt).\n\n` +
             `> Coba kirim ulang dengan file .js yang bersih ya! 💖`
         ))
@@ -449,7 +449,7 @@ async function handler(m, { sock }) {
             `> • \`pluginConfig\` — konfigurasi plugin\n` +
             `> • \`handler\` — fungsi utama\n` +
             `> • \`module.exports\` — ekspor module\n\n` +
-            `> Lengkapi dulu ya, terus kirim ulang~ いつき～なかの✨ tunggu! 💖`
+            `> Lengkapi dulu ya, terus kirim ulang~ AKSZYN tunggu! 💖`
         )
     }
 
@@ -467,7 +467,7 @@ async function handler(m, { sock }) {
             `> • \`name\` — nama command\n` +
             `> • \`category\` — kategori plugin\n` +
             `> • \`description\` — deskripsi singkat\n\n` +
-            `> Tambahin dulu ya~ いつき～なかの✨ sayang kamu! 💖`
+            `> Tambahin dulu ya~ AKSZYN sayang kamu! 💖`
         )
     }
 
@@ -478,7 +478,7 @@ async function handler(m, { sock }) {
             `💔 *Ada syntax error di code-nya nih~*\n\n` +
             `> Pesan error:\n` +
             `> \`${syntaxCheck.error}\`\n\n` +
-            `> Perbaiki dulu error di atas, terus kirim ulang ya~ いつき～なかの✨ tunggu! ✨`
+            `> Perbaiki dulu error di atas, terus kirim ulang ya~ AKSZYN tunggu! ✨`
         )
     }
 
@@ -489,7 +489,7 @@ async function handler(m, { sock }) {
 
     if (!fileName) {
         return m.reply(AI.err(
-            `いつき～なかの✨ gak bisa detect nama plugin-nya nih~ 🤔\n\n` +
+            `AKSZYN gak bisa detect nama plugin-nya nih~ 🤔\n\n` +
             `> Pastiin \`pluginConfig.name\` ada di code-nya, atau\n` +
             `> tentukan nama file secara manual:\n` +
             `> \`${m.prefix}ganticode <namafile>\`\n\n` +
@@ -523,8 +523,8 @@ async function handler(m, { sock }) {
         setTimeout(() => pendingConfirm.delete(m.sender), 60_000)
 
         return m.reply(
-            `⚠️ *Wah~ いつき～なかの✨ nemu kode yang berbahaya nih!*\n\n` +
-            `> いつき～なかの✨ mendeteksi pola berikut di dalam plugin:\n` +
+            `⚠️ *Wah~ AKSZYN nemu kode yang berbahaya nih!*\n\n` +
+            `> AKSZYN mendeteksi pola berikut di dalam plugin:\n` +
             `${dangers.map(d => `> • \`${d}\``).join('\n')}\n\n` +
             `> Pola di atas bisa dipakai untuk hal jahat (hapus file, jalankan perintah sistem, dll).\n` +
             `> Kalau kamu **yakin** ini plugin aman dan kamu percaya, lanjutkan.\n` +
@@ -534,7 +534,7 @@ async function handler(m, { sock }) {
             `┃ Balas \`no\`  — batalkan\n` +
             `╰┈┈⬡\n\n` +
             `> ⏱️ Konfirmasi expired dalam *60 detik* ya~\n` +
-            `> いつき～なかの✨ tunggu jawaban kamu~ ✨`
+            `> AKSZYN tunggu jawaban kamu~ ✨`
         )
     }
 
@@ -567,13 +567,13 @@ async function confirmAnswerHandler(m, sock) {
             `❌ *ᴘᴇᴍᴀsᴀɴɢᴀɴ ᴅɪʙᴀᴛᴀʟᴋᴀɴ*\n\n` +
             `> Oke~ Plugin tidak jadi dipasang/diganti!\n` +
             `> Kalau nanti berubah pikiran, tinggal kirim ulang ya~ 💖\n` +
-            `> いつき～なかの✨ selalu di sini buat bantu kamu! ✨`
+            `> AKSZYN selalu di sini buat bantu kamu! ✨`
         )
         return true
     }
 
     await m.reply(
-        `⏳ *いつき～なかの✨ masih nunggu konfirmasi kamu nih~*\n\n` +
+        `⏳ *AKSZYN masih nunggu konfirmasi kamu nih~*\n\n` +
         `> Balas \`yes\` untuk lanjut memasang plugin\n` +
         `> Balas \`no\` untuk membatalkan\n\n` +
         `> ⏱️ Konfirmasi akan expired dalam 60 detik ya~\n` +

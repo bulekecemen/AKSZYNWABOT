@@ -589,7 +589,7 @@ Semua foto album
 
 🎀 Reply fotonya dulu yaa~
 
-*Itsuki siap membantu~!* ✨
+*AKSZYN siap membantu~!* ✨
 
 \* HEIC/HEIF tergantung dukungan Sharp.`
     );
@@ -626,7 +626,7 @@ npm install pdf-lib
 
 Setelah itu restart bot yaa~ ✨
 
-🎤 *Itsuki siap membantu lagi!* 💕`
+🎤 *AKSZYN siap membantu lagi!* 💕`
             );
         }
 
@@ -999,7 +999,7 @@ dan masukkan ke dalam PDF~
 
 Jangan lupa disimpan yaa! ✨
 
-🎀 *Itsuki siap membantu lagi~!*`
+🎀 *AKSZYN siap membantu lagi~!*`
             },
             {
                 quoted: m
@@ -1063,7 +1063,7 @@ Terminal-nya ke aku.
 
 Kita cari masalahnya bareng-bareng! 💕
 
-🎤 *Itsuki tidak akan menyerah~!* ✨`
+🎤 *AKSZYN tidak akan menyerah~!* ✨`
         );
 
     } finally {

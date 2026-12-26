@@ -24,7 +24,7 @@
  * Do not claim this project as your own original work.
  */
 
-// Converted to CJS by 𝘈𝘭𝘸𝘢𝘺𝘴𝘓𝘦𝘯𝘯𝘻 for Itsuki Nakano Bot
+// Converted to CJS by 𝘈𝘭𝘸𝘢𝘺𝘴𝘓𝘦𝘯𝘯𝘻 for AKSZYN Bot
 
 const { generateWAMessageFromContent, prepareWAMessageMedia } = require('nakano');
 const crypto = require('crypto');

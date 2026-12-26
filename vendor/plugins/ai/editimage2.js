@@ -2,7 +2,7 @@
  * EditImage2 (NanoBanana ibbo.ai)
  * Scraper credit: HaidarApis ( https://api.haidarxd.my.id )
  * base: https://ibbo.ai
- * Diadaptasi untuk Itsuki Bot (nakano)
+ * Diadaptasi untuk AKSZYN Bot (nakano)
  */
 
 const https = require('https')
@@ -223,8 +223,8 @@ async function handler(m, { sock }) {
 ┃ ✨ *Contoh:*
 ┃ ${m.prefix || '.'}editimage2 tambahkan kacamata keren
 ┃
-┃ 🌸 _"Serahkan sama Itsuki Nakano, nanti_
-┃ _fotonya Itsuki Nakano percantik!"_ 💖
+┃ 🌸 _"Serahkan sama AKSZYN, nanti_
+┃ _fotonya AKSZYN percantik!"_ 💖
 ╰────────────────╯`
     )
   }
@@ -254,7 +254,7 @@ async function handler(m, { sock }) {
     return m.reply(
       `╭─❖ 🌸 *ɢᴀɢᴀʟ* 🌸 ❖─╮
 ┃
-┃ 💫 _"Uuu... Itsuki Nakano gagal_
+┃ 💫 _"Uuu... AKSZYN gagal_
 ┃ _mengedit gambarnya..."_
 ┃
 ┃ ⭐ *Alasan:* ${String(err.message || err).substring(0, 150)}

@@ -234,7 +234,7 @@ async function sendFallback(m, sock, text, imageBuffer, thumbBuffer, botConfig, 
 }
 
 /* ============================================================================
-   MENU VARIANT 22 — いつき〜なかの✨ "ITSUKI STAGE" RICH HTML
+   MENU VARIANT 22 — AKSZYN "ITSUKI STAGE" RICH HTML
    Tampilan rich response HTML (sama mekanismenya kayak battleshipmp.js)
 
    CARA PASANG (3 langkah):
@@ -454,7 +454,7 @@ button { cursor: pointer; user-select: none; -webkit-user-select: none; }
 
     <div class="topbar">
         <div class="logo">🌸</div>
-        <div class="tb-name"><b id="botName">Nakano Itsuki </b><small><i class="dot"></i><span id="liveText">MEMUAT…</span></small></div>
+        <div class="tb-name"><b id="botName">AKSZYN </b><small><i class="dot"></i><span id="liveText">MEMUAT…</span></small></div>
         <div class="themes" id="themes">
             <button data-t="sakura" class="on" style="background:linear-gradient(135deg,#ff4fb8,#8b5cf6)" type="button"></button>
             <button data-t="aqua" style="background:linear-gradient(135deg,#22d3ee,#3b82f6)" type="button"></button>
@@ -478,7 +478,7 @@ button { cursor: pointer; user-select: none; -webkit-user-select: none; }
                 <div class="fb">★</div>
                 __BANNER_HTML__
                 <div class="shade"></div>
-                <div class="cap"><b id="capName">Nakano Itsuki</b><small>✦ PRIVATE AREA ✦</small></div>
+                <div class="cap"><b id="capName">AKSZYN</b><small>✦ PRIVATE AREA ✦</small></div>
             </div>
 
             <div class="dialog"><div class="face">🌸</div><div><div class="who">ITSUKI BILANG~</div><div class="say"><span id="say"></span><i class="caret"></i></div></div></div>
@@ -494,7 +494,7 @@ button { cursor: pointer; user-select: none; -webkit-user-select: none; }
                 <button class="act" id="aPrefix" type="button"><span class="ic">✨</span><span><b>PREFIX</b><small id="aPrefixS">.</small></span></button>
             </div>
 
-            <div class="foot">✦ <b id="footName">Nakano Itsuki</b> ✦<br><span id="footDate"></span></div>
+            <div class="foot">✦ <b id="footName">AKSZYN</b> ✦<br><span id="footDate"></span></div>
         </section>
 
         <!-- ═════ MENU ═════ -->
@@ -520,7 +520,7 @@ button { cursor: pointer; user-select: none; -webkit-user-select: none; }
             <div class="panel" id="botInfo"></div>
             <div class="h-title">🙋 INFO KAMU</div>
             <div class="panel" id="userInfo"></div>
-            <div class="foot">MADE WITH 💖 BY <b id="footName2">Nakano Itsuki</b></div>
+            <div class="foot">MADE WITH 💖 BY <b id="footName2">AKSZYN</b></div>
         </section>
 
         <!-- ═════ RIWAYAT ═════ -->
@@ -966,7 +966,7 @@ async function sendMenuRichV22Legacy(sock, m, html, botName, trustedUrl) {
                     sources: [{
                         source_type: 'THIRD_PARTY',
                         source_display_name: botName,
-                        source_subtitle: 'Itsuki Stage Menu',
+                        source_subtitle: 'AKSZYN Stage Menu',
                         source_url: trustedUrl
                     }]
                 }
@@ -1108,7 +1108,7 @@ async function handler(m, { sock, config: botConfig, db, uptime }) {
                 try {
                     const { prepareWAMessageMedia } = require('nakano')
                     const saluranIdV4 = botConfig.saluran?.id || 'https://whatsapp.com/channel/0029VbCTsJBBqbrEzlfRbL0o'
-                    const saluranNameV4 = botConfig.saluran?.name || botConfig.bot?.name || 'Itsuki Nakano'
+                    const saluranNameV4 = botConfig.saluran?.name || botConfig.bot?.name || 'AKSZYN'
                     const saluranLinkV4 = botConfig.saluran?.link || 'https://whatsapp.com/channel/0029VbB37bgBfxoAmAlsgE0t'
                     const greeting = getTimeGreeting()
 
@@ -1192,7 +1192,7 @@ async function handler(m, { sock, config: botConfig, db, uptime }) {
                                             {
                                                 name: 'cta_url',
                                                 buttonParamsJson: JSON.stringify({
-                                                    display_text: `✨ Ikuti Saluran ${botConfig.saluran?.name || 'いつき〜なかの✨'}~`,
+                                                    display_text: `✨ Ikuti Saluran ${botConfig.saluran?.name || 'AKSZYN'}~`,
                                                     url: saluranLinkV4,
                                                     merchant_url: saluranLinkV4
                                                 })
@@ -1571,7 +1571,7 @@ Kamu bisa pakai aku buat cari info, ambil data, atau bantu hal-hal sederhana lan
                                 text: cardBody
                             }),
                             footer: proto.Message.InteractiveMessage.Footer.create({
-                                text: `${botConfig.bot?.name || 'いつき〜なかの✨'} • ${cat}`
+                                text: `${botConfig.bot?.name || 'AKSZYN'} • ${cat}`
                             }),
                             nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.fromObject({
                                 buttons: [{
@@ -1604,7 +1604,7 @@ Kamu bisa pakai aku buat cari info, ambil data, atau bantu hal-hal sederhana lan
                                         text: `${getTimeGreeting()} *${m.pushName}!*\n\n> Geser untuk melihat kategori menu\n> Ketuk tombol untuk melihat detail`
                                     }),
                                     footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                                        text: `${botConfig.bot?.name || 'いつき〜なかの✨'} v${botConfig.bot?.version || '1.0'}`
+                                        text: `${botConfig.bot?.name || 'AKSZYN'} v${botConfig.bot?.version || '1.0'}`
                                     }),
                                     carouselMessage: proto.Message.InteractiveMessage.CarouselMessage.fromObject({
                                         cards: carouselCards
@@ -2069,7 +2069,7 @@ Klik tombol di bawah untuk menampilkan menu
                                                 description: 'Menu',
                                                 currencyCode: 'USD',
                                                 priceAmount1000: '1000000000000000',
-                                                retailerId: botConfig.bot?.name || 'いつき〜なかの✨',
+                                                retailerId: botConfig.bot?.name || 'AKSZYN',
                                                 productImageCount: 1
                                             },
                                             businessOwnerJid: businessJid
@@ -2506,7 +2506,7 @@ silahkan tekan tombol dibawah untuk memilih menu`,
                     const { createCanvas, loadImage, GlobalFonts } = require('@napi-rs/canvas');
 
                     /**
-                     * Kartu profil V13 — 1280x560, tema itsuki stage いつき〜なかの✨
+                     * Kartu profil V13 — 1280x560, tema itsuki stage AKSZYN
                      * @param {Object} data { name, level, currentXp, requiredXp, totalExp, rank, role, totalCmds, botName, dateStr, avatarUrl(Buffer/URL), backgroundBuffer }
                      * @returns {Promise<Buffer>} JPEG
                      */
@@ -2602,7 +2602,7 @@ silahkan tekan tombol dibawah untuk memilih menu`,
                         const current = Math.max(0, Math.min(Number(data.currentXp) || 0, required));
                         const pct = Math.max(0, Math.min(current / required, 1));
                         const cleanName = String(data.name || 'User').replace(/[\p{Extended_Pictographic}\uFE0F\u200D]/gu, '').trim() || 'User';
-                        const botName = String(data.botName || 'いつき〜なかの✨');
+                        const botName = String(data.botName || 'AKSZYN');
 
                         // ── seeded random biar bintangnya konsisten per user ──
                         let seed = 0;
@@ -2997,7 +2997,7 @@ silahkan tekan tombol dibawah untuk memilih menu`,
                         rank: rankV13,
                         role: roleV13,
                         totalCmds: totalCmds,
-                        botName: botConfig.bot?.name || 'いつき〜なかの✨',
+                        botName: botConfig.bot?.name || 'AKSZYN',
                         dateStr: timeHelperV13.formatFull('DD MMMM YYYY'),
                         avatarUrl: avatarBufV13,
                         backgroundBuffer: bgBufV13
@@ -3045,7 +3045,7 @@ silahkan tekan tombol dibawah untuk memilih menu`,
 ${categories.map(cat => `│ *${m.prefix}menuitsuki ${cat}*`).join('\n')}
 ╰─────────────`,
                         contextInfo: contextInfoV13,
-                        footer: `${botConfig.bot?.name || 'いつき〜なかの✨'}`,
+                        footer: `${botConfig.bot?.name || 'AKSZYN'}`,
                     }, { quoted: getVerifiedQuoted(botConfig) });
 
                 } catch (v13Error) {
@@ -3468,7 +3468,7 @@ Aku bakal nunggu pilihan kamu di bawah ini 🎀`,
                       title: "💜 Spesial buat kamu",
                       description: "Klik ini... aku punya sesuatu yang menarik ✨",
                       canonical_url: "https://alwayslennz-dev.my.id",
-                      domain: "いつき～なかの✨-Itsuki",
+                      domain: "AKSZYN-AKSZYN",
                       button_index: 0,
                     },
                   }),
@@ -3604,7 +3604,7 @@ Aku bakal nunggu pilihan kamu di bawah ini 🎀`,
                         console.error('[Menu V16] Media prep error:', e.message);
                     }
 
-                    const productIdV16 = `いつき〜なかの✨ Stage~ ✨`;
+                    const productIdV16 = `AKSZYN Stage~ ✨`;
                     const businessJidV16 = botConfig.botNumber
                         ? `${botConfig.botNumber}@s.whatsapp.net`
                         : (m.botJid || sock.user?.id);
@@ -3659,7 +3659,7 @@ Aku bakal nunggu pilihan kamu di bawah ini 🎀`;
                         {
                             name: 'cta_url',
                             buttonParamsJson: JSON.stringify({
-                                display_text: `✨ Ikuti Saluran ${botConfig.saluran?.name || 'いつき〜なかの✨'}~`,
+                                display_text: `✨ Ikuti Saluran ${botConfig.saluran?.name || 'AKSZYN'}~`,
                                 url: saluranLinkV16,
                                 merchant_url: saluranLinkV16
                             })
@@ -3737,7 +3737,7 @@ Aku bakal nunggu pilihan kamu di bawah ini 🎀`;
                                         description: `${totalCmdV16} Fitur tersedia~`,
                                         currencyCode: 'IDR',
                                         priceAmount1000: '0',
-                                        retailerId: botConfig.bot?.name || 'いつき〜なかの✨',
+                                        retailerId: botConfig.bot?.name || 'AKSZYN',
                                         productImageCount: 1
                                     },
                                     businessOwnerJid: businessJidV16
@@ -4685,7 +4685,7 @@ case 21: {
 
 case 22: {
     // =====================================================================
-    // MENU V22 — Itsuki Stage Rich HTML (SELF-CONTAINED: template + helper ada di dalam case ini)
+    // MENU V22 — AKSZYN Stage Rich HTML (SELF-CONTAINED: template + helper ada di dalam case ini)
     // 5 mode (Neon/Alam/Space/Zaman Dulu/Kertas) · PP glitch + preview · pangkat & XP ·
     // gacha command · cari pintar · NEW/HOT · top 5 · tampilan ringkas · background loop
     // Butuh di file menu.js (sudah ada): sendMenuRichV22, getCommandsByCategory, getCategories,
@@ -4706,7 +4706,7 @@ case 22: {
 <div class="sparkles" id="sparkles"></div>
 <div class="topbar">
 <div class="logo">🌸</div>
-<div class="tb-name"><b id="botName">いつき〜なかの✨</b><small><i class="dot"></i><span id="liveText">MEMUAT…</span></small></div>
+<div class="tb-name"><b id="botName">AKSZYN</b><small><i class="dot"></i><span id="liveText">MEMUAT…</span></small></div>
 <div class="themes" id="themes">
 <button data-t="sakura" class="on" style="background:linear-gradient(135deg,#ff2e63,#b3122e)" type="button"></button>
 <button data-t="aqua" style="background:linear-gradient(135deg,#22d3ee,#3b82f6)" type="button"></button>
@@ -4729,7 +4729,7 @@ case 22: {
 <div class="fb">★</div>
 __BANNER_HTML__
 <div class="shade"></div>
-<div class="cap"><b id="capName">いつき〜なかの✨</b><small>✦ ITSUKI STAGE ✦</small></div>
+<div class="cap"><b id="capName">AKSZYN</b><small>✦ ITSUKI STAGE ✦</small></div>
 </div>
 <div class="dialog"><div class="face">🌸</div><div><div class="who">ITSUKI BILANG~</div><div class="say"><span id="say"></span><i class="caret"></i></div></div></div>
 <div class="rank" id="rankCard">
@@ -4780,7 +4780,7 @@ __BANNER_HTML__
 <button class="act" id="aRand" type="button"><span class="ic">🎲</span><span><b>ACAK</b><small>command random</small></span></button>
 <button class="act" id="aPrefix" type="button"><span class="ic">✨</span><span><b>PREFIX</b><small id="aPrefixS">.</small></span></button>
 </div>
-<div class="foot">✦ <b id="footName">いつき〜なかの✨</b> ✦<br><span id="footDate"></span></div>
+<div class="foot">✦ <b id="footName">AKSZYN</b> ✦<br><span id="footDate"></span></div>
 </section>
 <!-- ═════ MENU ═════ -->
 <section class="view" id="v-menu">
@@ -4842,7 +4842,7 @@ __BANNER_HTML__
 </div>
 <div class="h-title">❓ PANDUAN CEPAT</div>
 <div id="faqBox"></div>
-<div class="foot">MADE WITH 💖 BY <b id="footName2">いつき〜なかの✨</b></div>
+<div class="foot">MADE WITH 💖 BY <b id="footName2">AKSZYN</b></div>
 </section>
 <!-- ═════ RIWAYAT ═════ -->
 <section class="view" id="v-hist">
@@ -4883,7 +4883,7 @@ __BANNER_HTML__
 <div class="ms-card">
 <div class="ms-grab"></div>
 <div class="ms-title">🎨 PILIH MODE</div>
-<div class="ms-sub">5 gaya tampilan · semuanya tetap khas いつき〜なかの✨ ✦</div>
+<div class="ms-sub">5 gaya tampilan · semuanya tetap khas AKSZYN ✦</div>
 <div id="msList"></div>
 </div>
 </div>
@@ -5146,7 +5146,7 @@ grp.appendChild(el('b', '', '★ '));
 track.appendChild(grp);
 }
 }
-fillRibbon('rtA', ['いつき〜なかの✨', 'ITSUKI STAGE', 'KIRA KIRA', 'LIVE NOW', 'MENU SPESIAL']);
+fillRibbon('rtA', ['AKSZYN', 'ITSUKI STAGE', 'KIRA KIRA', 'LIVE NOW', 'MENU SPESIAL']);
 var on = String(D.ownerName || D.botName).toUpperCase();
 fillRibbon('rtC', ['OWNER', on, 'DIBUAT OLEH', on, 'OWNER', on]);
 });
@@ -5309,7 +5309,7 @@ db.appendChild(d);
 });
 safe('modes', function () {
 var MODES = [
-{ id: 'neon', ic: '⚡', nm: 'Neon', sh: 'NEON', ds: 'Warna menyala khas Nakano style · mode awal', sw: 'linear-gradient(135deg,#ff2e63,#b3122e,#ff7a8a)' },
+{ id: 'neon', ic: '⚡', nm: 'Neon', sh: 'NEON', ds: 'Warna menyala khas AKSZYN style · mode awal', sw: 'linear-gradient(135deg,#ff2e63,#b3122e,#ff7a8a)' },
 { id: 'nature', ic: '🌿', nm: 'Alam', sh: 'ALAM', ds: 'Hutan senja, kelopak sakura jatuh & kunang-kunang', sw: 'linear-gradient(135deg,#4a0a14,#e11d48 60%,#ff6b81)' },
 { id: 'space', ic: '🪐', nm: 'Space', sh: 'SPACE', ds: 'Lautan bintang, planet bercincin & komet', sw: 'linear-gradient(135deg,#0a0306,#b3122e 60%,#ff2e63)' },
 { id: 'vintage', ic: '📽️', nm: 'Zaman Dulu', sh: 'DULU', ds: 'Pita film, bintik film tua & nuansa sepia', sw: 'linear-gradient(135deg,#3d0b14,#b3122e 60%,#f4d58d)' },
@@ -5701,7 +5701,7 @@ for (i = 0; i < ds.length; i++) h = (h * 31 + ds.charCodeAt(i)) % 1000003;
 var item = ALL[h % ALL.length], cat = D.categories[item.ci];
 $('pickEm').textContent = cat.emoji;
 $('pickCmd').textContent = D.prefix + item.cmd;
-$('pickCat').textContent = 'dari kategori ' + String(cat.key).toUpperCase() + ' · pilihan いつき〜なかの✨ hari ini~';
+$('pickCat').textContent = 'dari kategori ' + String(cat.key).toUpperCase() + ' · pilihan AKSZYN hari ini~';
 $('pick').addEventListener('click', function (e) { doCopy(D.prefix + item.cmd, $('pick'), e); });
 });
 safe('topcats', function () {
@@ -6220,7 +6220,7 @@ function buildMenuV22Extras({ m, db, botConfig, allNames }) {
         ? escapeJsonForScriptV22
         : (s) => String(s).replace(/</g, '\\u003c').replace(/>/g, '\\u003e').replace(/&/g, '\\u0026').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 
-    // --- Itsuki Stage Rich HTML: kartu interaktif (accordion kategori, search, tap-to-copy) ---
+    // --- AKSZYN Stage Rich HTML: kartu interaktif (accordion kategori, search, tap-to-copy) ---
     try {
         const { getCasesByCategory } = require('../../case/nakano');
         const timeHelperV22 = require('../../src/lib/timeHelper');
@@ -6277,7 +6277,7 @@ function buildMenuV22Extras({ m, db, botConfig, allNames }) {
             'Hehe~ akhirnya kamu datang juga! Aku udah siapin panggung buat kamu ✨ Pilih kategori yang kamu suka ya~',
             'Yeay, ada penonton setia! 🎀 Ketuk kategori di bawah, nanti aku tunjukin semua fitur andalanku~',
             'Kamu tahu nggak? Setiap kamu buka menu, rasanya kayak lagi konser solo 🌸 Yuk mulai pertunjukannya!',
-            'Aku いつき〜なかの✨, Assistent virtual yang siap nemenin kamu kapan aja 💖 Mau cari fitur apa hari ini?',
+            'Aku AKSZYN, Assistent virtual yang siap nemenin kamu kapan aja 💖 Mau cari fitur apa hari ini?',
             'Spotlight nyala~ ⭐ Semua fitur udah rapi di bawah, tinggal kamu pilih. Aku tunggu ya!'
         ];
 

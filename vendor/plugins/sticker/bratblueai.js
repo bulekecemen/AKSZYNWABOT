@@ -6,7 +6,7 @@ const pluginConfig = {
     name: 'bratblueai',
     alias: ['bratblue', 'bratai', 'bratchara'],
     category: 'sticker',
-    description: 'Hehe~ いつき～なかの✨ buatin sticker karakter Blue Archive dengan speech bubble brat style~ ⭐',
+    description: 'Hehe~ AKSZYN buatin sticker karakter Blue Archive dengan speech bubble brat style~ ⭐',
     usage: '.bratblueai <teks kamu>',
     example: '.bratblueai It\'s that I know absolutely nothing!',
     cooldown: 10,
@@ -135,7 +135,7 @@ async function handler(m, { sock }) {
     } catch (err) {
         console.error('Bratblueai error:', err)
         m.react('❌')
-        m.reply(`Aduh~ いつき～なかの✨ gagal bikin stickernya nih... coba lagi nanti ya! ⭐\n> ${err.message}`)
+        m.reply(`Aduh~ AKSZYN gagal bikin stickernya nih... coba lagi nanti ya! ⭐\n> ${err.message}`)
     }
 }
 

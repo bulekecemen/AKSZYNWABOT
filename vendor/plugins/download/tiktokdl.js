@@ -598,9 +598,9 @@ async function handler(m, { sock }) {
     }
 
     try {
-        const botName = global.botConfig?.bot?.name || 'Itsuki'
+        const botName = global.botConfig?.bot?.name || 'AKSZYN'
         const caption =
-            `🌸✨ *Itsuki Downloader* ✨🌸\n\n` +
+            `🌸✨ *AKSZYN Downloader* ✨🌸\n\n` +
             `> 🎬 Judul: *${result.title}*\n` +
             `> ⏱ Durasi: ${result.duration}\n` +
             `> 👤 Author: ${result.author}\n\n` +

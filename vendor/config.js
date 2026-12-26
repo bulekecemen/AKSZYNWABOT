@@ -1,4 +1,4 @@
-// ╭┈┈⬡ baca dulu ya~ semua pengaturan いつき～なかの✨ ada di bawah ini, jangan buru-buru~ ✨
+// ╭┈┈⬡ baca dulu ya~ semua pengaturan AKSZYN ada di bawah ini, jangan buru-buru~ ✨
 
 // Termux memakai env PREFIX untuk path sistem (/data/data/.../usr). Nilai path diabaikan.
 const envPrefix = String(process.env.BOT_PREFIX || process.env.PREFIX || '').trim()
@@ -7,25 +7,25 @@ const safeEnvPrefix = envPrefix && !envPrefix.startsWith('/') ? envPrefix : ''
 const config = {
 
     info: {
-        website: 'https://codeku.itsuki-nakano.my.id',
+        website: 'https://github.com/bulekecemen/AKSZYNWABOT',
         grupwa: 'https://chat.whatsapp.com/HmIahy6SMKuDIhl4IFCyTT?s=cl&p=a&iam=2'
     },
 
     owner: {
-        name: process.env.OWNER_NAME || 'Owner',                    // Nama owner~ orang spesialnya いつき～なかの✨
+        name: process.env.OWNER_NAME || 'AKSZYN',                    // Nama owner~ orang spesialnya AKSZYN
         number: (process.env.OWNER_NUMBER || '').split(',').map(n => n.replace(/\D/g, '')).filter(Boolean) // Format: 628xxx (tanpa + atau 0), diisi dari config.js root atau OWNER_NUMBER
     },
 
     session: {
-        pairingNumber: process.env.PAIRING_NUMBER || '',   // Nomor WA yang akan di-pair sama いつき～なかの✨ (dari config.js root atau PAIRING_NUMBER)
+        pairingNumber: process.env.PAIRING_NUMBER || '',   // Nomor WA yang akan di-pair sama AKSZYN (dari config.js root atau PAIRING_NUMBER)
         pairingCode: process.env.PAIRING_CODE || 'ITSUKIMD',   // Kode pairing custom, WAJIB 8 karakter (huruf/angka)
         usePairingCode: true              // true = Pairing Code, false = QR Code
     },
 
         bot: {
-    name: process.env.BOT_NAME || 'Itsu Lite',
+    name: process.env.BOT_NAME || 'AKSZYN',
     version: '5.1.0',
-    developer: 'AlwaysLennz (didukung oleh いつき～なかの✨)',
+    developer: 'AKSZYN',
     tqtoStyle: 'v1'
     },
 
@@ -33,13 +33,13 @@ const config = {
     tqto: {
         style: 'v3',            // dipakai kalau .settqto belum pernah diset
         live: {
-            photo: 'https://u.pone.rs/huhwycuf.jpg',          // URL foto AlwaysLennz  (kosong = PP WhatsApp owner utama)
+            photo: 'https://u.pone.rs/huhwycuf.jpg',          // URL foto AKSZYN  (kosong = PP WhatsApp owner utama)
             video: 'https://u.pone.rs/geuwdzah.mp4',          // URL mp4 4-6 detik, persegi, < 1.5 MB (kosong = animasi bintang)
             photoHold: 3,       // lama foto diam sebelum fade ke video (detik)
             aura: true          // aura di border PP pas video tampil
         },
         owners: {
-            main:   { name: 'AlwaysLennz',    number: '6285165823662', photo: 'https://u.pone.rs/huhwycuf.jpg' },
+            main:   { name: 'AKSZYN',    number: '6282343874881', photo: 'https://u.pone.rs/huhwycuf.jpg' },
             owner1: { name: '-', number: '', photo: '' },
             owner2: { name: '-',  number: '', photo: '' }
         }
@@ -81,7 +81,7 @@ const config = {
             'itsukinakanopagi': 'https://cdn.zass.in/S6ldAUo0uE.jpg',        // itsukinakanopagi.jpg
             'itsukinakanomalam': 'https://cdn.zass.in/hlwSdpZ5aW.jpg',       // itsukinakanomalam.jpg
             'pp-kosong': 'assets/images/pp-kosong.jpg',          // pp-kosong.jpg (avatar kosong / fallback)
-            'sea': 'https://cdn.zass.in/S6ldAUo0uE.jpg',                // AlwaysLennz .jpg
+            'sea': 'https://cdn.zass.in/S6ldAUo0uE.jpg',                // AKSZYN .jpg
             'test': 'assets/images/test.webp',               // test.webp
             'nokia_template': 'https://files.catbox.moe/kty46c.jpg',     // nokia_template.jpg
             // ── opsional: dulu dicek oleh kode tapi filenya memang tidak ada di assets ──
@@ -177,89 +177,89 @@ const config = {
     
     vercel: {
         // ambil token vercel di: https://vercel.com/account/tokens
-        token: 'YOUR_VERCEL_TOKEN'                        // Token Vercel~ wajib diisi biar .deploy nya いつき～なかの✨ bisa jalan ✨
+        token: 'YOUR_VERCEL_TOKEN'                        // Token Vercel~ wajib diisi biar .deploy nya AKSZYN bisa jalan ✨
     },
     
     github: {
         token: 'YOUR_GITHUB_TOKEN',   // ⚠️masukin token github
         owner: 'fiturmediafire-beep',
-        repo: 'Itsuki-ai-Tourl',
+        repo: 'AKSZYN-ai-Tourl',
         branch: 'main',
         folder: 'uploads'
     },
 
     store: {
         payment: [
-    { name: 'Dana', number: '628xxxxxxxxxxxx', holder: 'YourName' },
-    { name: 'OVO', number: '628xxxxxxxxxxxx', holder: 'YourName' },
-    { name: 'GoPay', number: '62xxxxxxxxx', holder: 'YourName' },
-    { name: 'ShopeePay', number: '62xxxxxxxxx', holder: 'YourName' }
+    { name: 'Dana', number: '628xxxxxxxxxxxx', holder: 'AKSZYN' },
+    { name: 'OVO', number: '628xxxxxxxxxxxx', holder: 'AKSZYN' },
+    { name: 'GoPay', number: '62xxxxxxxxx', holder: 'AKSZYN' },
+    { name: 'ShopeePay', number: '62xxxxxxxxx', holder: 'AKSZYN' }
         ],
         qris: '-'
     },
 
     donasi: {
         payment: [
-    { name: 'Dana', number: '08xxxxxxxxxxxx', holder: 'YourName ♡ いつき～なかの✨ berterima kasih' },
-    { name: 'GoPay', number: '08xxxxxxxxxx', holder: 'YourName ♡ いつき～なかの✨ berterima kasih' },
-    { name: 'OVO', number: '08xxxxxxxxxxxx', holder: 'YourName ♡ いつき～なかの✨ berterima kasih' }
+    { name: 'Dana', number: '08xxxxxxxxxxxx', holder: 'AKSZYN ♡ AKSZYN berterima kasih' },
+    { name: 'GoPay', number: '08xxxxxxxxxx', holder: 'AKSZYN ♡ AKSZYN berterima kasih' },
+    { name: 'OVO', number: '08xxxxxxxxxxxx', holder: 'AKSZYN ♡ AKSZYN berterima kasih' }
         ],
         links: [
             { name: 'Saweria', url: 'saweria.co/username' },
             { name: 'Trakteer', url: 'trakteer.id/username' }
         ],
         benefits: [
-    'Bantu いつき～なかの✨ tetap bersinar di panggung ini~ ✨',
-    'Bikin dunia いつき～なかの✨ jadi lebih stabil dan hangat~',
-    'Fitur baru? いつき～なかの✨ kasih lebih cepat khusus buat kamu~ ♡',
-    'Kamu jadi lebih dekat dengan いつき～なかの✨… spesial loh~'
+    'Bantu AKSZYN tetap bersinar di panggung ini~ ✨',
+    'Bikin dunia AKSZYN jadi lebih stabil dan hangat~',
+    'Fitur baru? AKSZYN kasih lebih cepat khusus buat kamu~ ♡',
+    'Kamu jadi lebih dekat dengan AKSZYN… spesial loh~'
         ],
         qris: '-'
     },
 
     energi: {
-        enabled: true, // Kalau true, sistem energi/limit いつき～なかの✨ bekerja
+        enabled: true, // Kalau true, sistem energi/limit AKSZYN bekerja
         default: 99999,
         premium: 99999999,
         owner: -1
     },
 
     sticker: {
-    packname: 'Itsuki ✨ Chan  Mode ♡',
-    author: 'YourName\n\nTerima kasih sudah mendukung いつき～なかの✨ ya~ ♡'
+    packname: 'AKSZYN',
+    author: 'AKSZYN'
     },
 
     saluran: {
     id: '120363412274875891@newsletter',
-    name: '= いつき〜なかの✨ Nakano Channel ✨ ♡ =',
+    name: 'AKSZYN',
     link: 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
     },
 
     groupProtection: {
-    antilink: 'Eh~ @%user% kirim link ya? いつき～なかの✨ gak suka itu loh… jadi pesannya aku hapus ya~ ♡',
-    antilinkKick: 'Hmm~ @%user% kirim link… いつき～なかの✨ sedih, jadi kamu harus keluar dulu ya~ bye bye~ ✨',
-    antilinkGc: 'Ara~ @%user% kirim link grup WA? Itu rahasia loh… jadi いつき～なかの✨ hapus ya~',
-    antilinkGcKick: 'Yahh @%user%… kirim link grup itu gak boleh loh~ jadi いつき～なかの✨ keluarkan ya~ ♡',
-    antilinkAll: 'Hmm~ @%user% kirim sesuatu yang mencurigakan ya? いつき～なかの✨ hapus aja deh~',
-    antilinkAllKick: 'Maaf ya @%user%… いつき～なかの✨ gak punya pilihan lいつき～なかの✨n~ kamu harus keluar dulu ✨',
-    antitagsw: 'Eh? @%user% mいつき～なかの✨n tag status? いつき～なかの✨ hapus ya, itu ganggu loh~',
-    antiviewonce: 'Ufufu~ pesan sekali lihat dari @%user% berhasil いつき～なかの✨ intip~ rahasia terbongkar~ 👁️',
-    antiremove: 'Eh~ @%user% hapus pesan? いつき～なかの✨ masih ingat kok… ini dia isinya~',
-    antihidetag: 'Hidetag dari @%user%? Nggak bisa sembunyi dari いつき～なかの✨ loh~ aku hapus ya~',
-    antitoxicWarn: 'Nee~ @%user% ngomongnya kasar banget… いつき～なかの✨ kasih peringatan ya (%warn%/%max%)… jangan bikin いつき～なかの✨ kecewa lagi ya~ ♡',
-    antitoxicAction: 'Yahh… @%user% kelewatan… いつき～なかの✨ harus %method% kamu sekarang… (%warn%/%max%)',
-    antidocument: 'Hmm~ dokumen dari @%user%? いつき～なかの✨ hapus dulu ya, biar aman~',
-    antisticker: 'Sticker dari @%user%? Hehe~ lucu sih… tapi tetap いつき～なかの✨ hapus ya~',
-    antimedia: 'Media dari @%user% terlalu berisik~ いつき～なかの✨ hapus aja ya~',
-    antibot: 'Ara ara~ @%user% ternyata bot ya? いつき～なかの✨ gak suka sいつき～なかの✨ngan… jadi aku kick ya~ 🤖✨',
-    notAdmin: 'Ehh… いつき～なかの✨ belum jadi admin… jadi belum bisa apa-apa nih… bantuin いつき～なかの✨ dong? ♡'
+    antilink: 'Eh~ @%user% kirim link ya? AKSZYN gak suka itu loh… jadi pesannya aku hapus ya~ ♡',
+    antilinkKick: 'Hmm~ @%user% kirim link… AKSZYN sedih, jadi kamu harus keluar dulu ya~ bye bye~ ✨',
+    antilinkGc: 'Ara~ @%user% kirim link grup WA? Itu rahasia loh… jadi AKSZYN hapus ya~',
+    antilinkGcKick: 'Yahh @%user%… kirim link grup itu gak boleh loh~ jadi AKSZYN keluarkan ya~ ♡',
+    antilinkAll: 'Hmm~ @%user% kirim sesuatu yang mencurigakan ya? AKSZYN hapus aja deh~',
+    antilinkAllKick: 'Maaf ya @%user%… AKSZYN gak punya pilihan lain~ kamu harus keluar dulu ✨',
+    antitagsw: 'Eh? @%user% main tag status? AKSZYN hapus ya, itu ganggu loh~',
+    antiviewonce: 'Ufufu~ pesan sekali lihat dari @%user% berhasil AKSZYN intip~ rahasia terbongkar~ 👁️',
+    antiremove: 'Eh~ @%user% hapus pesan? AKSZYN masih ingat kok… ini dia isinya~',
+    antihidetag: 'Hidetag dari @%user%? Nggak bisa sembunyi dari AKSZYN loh~ aku hapus ya~',
+    antitoxicWarn: 'Nee~ @%user% ngomongnya kasar banget… AKSZYN kasih peringatan ya (%warn%/%max%)… jangan bikin AKSZYN kecewa lagi ya~ ♡',
+    antitoxicAction: 'Yahh… @%user% kelewatan… AKSZYN harus %method% kamu sekarang… (%warn%/%max%)',
+    antidocument: 'Hmm~ dokumen dari @%user%? AKSZYN hapus dulu ya, biar aman~',
+    antisticker: 'Sticker dari @%user%? Hehe~ lucu sih… tapi tetap AKSZYN hapus ya~',
+    antimedia: 'Media dari @%user% terlalu berisik~ AKSZYN hapus aja ya~',
+    antibot: 'Ara ara~ @%user% ternyata bot ya? AKSZYN gak suka sembarangan… jadi aku kick ya~ 🤖✨',
+    notAdmin: 'Ehh… AKSZYN belum jadi admin… jadi belum bisa apa-apa nih… bantuin AKSZYN dong? ♡'
 },
 
     features: {
         antiSpam: true,
         antiSpamInterval: 3000,
-        antiCall: true, // Kalau true, いつき～なかの✨ bakal nolak panggilan masuk~
-        blockIfCall: true, // Kalau true, いつき～なかの✨ blokir nomor yang berani nelpon いつき～なかの✨~
+        antiCall: true, // Kalau true, AKSZYN bakal nolak panggilan masuk~
+        blockIfCall: true, // Kalau true, AKSZYN blokir nomor yang berani nelpon AKSZYN~
         autoTyping: false,
         autoRead: true,
         logMessage: true,
@@ -268,7 +268,7 @@ const config = {
     },
 
     registration: {
-        enabled: false, // Kalau true, harus daftar dulu ya sebelum main sama いつき～なかの✨~
+        enabled: false, // Kalau true, harus daftar dulu ya sebelum main sama AKSZYN~
         rewards: {
             koin: 30000,
             energi: 300,
@@ -289,25 +289,25 @@ const config = {
     },
 
     messages: {
-    wait: 'Tunggu bentar ya~ いつき～なかの✨ lagi proses dengan penuh cinta… jangan kemana-mana~ ♡',
-    success: 'Yatta~ berhasil loh! いつき～なかの✨ sudah menyelesいつき～なかの✨kan permintaan kamu dengan sempurna ✨',
-    error: 'Eh… gagal ya? Maaf ya… mungkin いつき～なかの✨ lagi capek sedikit… coba lagi nanti ya~',
+    wait: 'Tunggu bentar ya~ AKSZYN lagi proses dengan penuh cinta… jangan kemana-mana~ ♡',
+    success: 'Yatta~ berhasil loh! AKSZYN sudah menyelesaikan permintaan kamu dengan sempurna ✨',
+    error: 'Eh… gagal ya? Maaf ya… mungkin AKSZYN lagi capek sedikit… coba lagi nanti ya~',
 
-    ownerOnly: 'Hmm~ fitur ini cuma untuk orang spesialnya いつき～なかの✨ loh… kamu belum termasuk~ ♡',
-    premiumOnly: 'Ara~ ini khusus Premium loh~ kalau mau lebih dekat sama いつき～なかの✨, upgrade dulu ya~ ✨',
+    ownerOnly: 'Hmm~ fitur ini cuma untuk orang spesialnya AKSZYN loh… kamu belum termasuk~ ♡',
+    premiumOnly: 'Ara~ ini khusus Premium loh~ kalau mau lebih dekat sama AKSZYN, upgrade dulu ya~ ✨',
 
-    groupOnly: 'Hehe~ ini cuma bisa dipakいつき～なかの✨ di grup loh~ いつき～なかの✨ butuh banyak orang biar seru~',
+    groupOnly: 'Hehe~ ini cuma bisa dipakai di grup loh~ AKSZYN butuh banyak orang biar seru~',
     privateOnly: 'Ini rahasia kita berdua aja ya… cuma bisa di chat pribadi loh~ ♡',
 
-    adminOnly: 'Ehh~ kamu belum admin… いつき～なかの✨ butuh yang punya kekuatan lebih nih~',
-    botAdminOnly: 'いつき～なかの✨ belum jadi admin… gimana mau bantu kamu coba? Jadikan dulu ya~ ✨',
+    adminOnly: 'Ehh~ kamu belum admin… AKSZYN butuh yang punya kekuatan lebih nih~',
+    botAdminOnly: 'AKSZYN belum jadi admin… gimana mau bantu kamu coba? Jadikan dulu ya~ ✨',
     
-    cooldown: 'Sabar ya~ jangan buru-buru… tunggu %time% detik lagi, nanti いつき～なかの✨ layani lagi kok~ ♡',
-    energiExceeded: 'Yahh… energi kamu habis… いつき～なかの✨ jadi gak bisa bantu… istirahat dulu atau jadi Premium ya~ ✨',
+    cooldown: 'Sabar ya~ jangan buru-buru… tunggu %time% detik lagi, nanti AKSZYN layani lagi kok~ ♡',
+    energiExceeded: 'Yahh… energi kamu habis… AKSZYN jadi gak bisa bantu… istirahat dulu atau jadi Premium ya~ ✨',
 
-    banned: 'Hmm… いつき～なかの✨ sedih… kamu sudah melanggar aturan… jadi gak bisa main bareng lagi… 🚫',
+    banned: 'Hmm… AKSZYN sedih… kamu sudah melanggar aturan… jadi gak bisa main bareng lagi… 🚫',
 
-    rejectCall: 'Ehh jangan ditelepon dong~ いつき～なかの✨ malu… chat aja ya~ ♡'
+    rejectCall: 'Ehh jangan ditelepon dong~ AKSZYN malu… chat aja ya~ ♡'
 },
 
     database: { path: './database/main' },
@@ -318,7 +318,7 @@ const config = {
     dev: {
         enabled: process.env.NODE_ENV === 'development',
         watchPlugins: true,    // Hot reload plugins~ ini aman kok
-        watchSrc: false,       // DIMATIKAN - reload src bikin koneksi いつき～なかの✨ konflik 440
+        watchSrc: false,       // DIMATIKAN - reload src bikin koneksi AKSZYN konflik 440
         debugLog: false        // Tampilkan stack trace kalau perlu
     },
 
@@ -373,7 +373,7 @@ const config = {
         ownerPanels: []
     },
 
-    // CATATAN: ini di versi free gak ada ya~ adanya cuma di sc pt いつき～なかの✨
+    // CATATAN: ini di versi free gak ada ya~ adanya cuma di sc pt AKSZYN
     //  daftar di: https://pakasir.com/
     pakasir: {
         enabled: true,
@@ -384,7 +384,7 @@ const config = {
         pollingInterval: 5000
     },
     
-    // CATATAN: ini di versi free gak ada ya~ adanya cuma di sc pt いつき～なかの✨
+    // CATATAN: ini di versi free gak ada ya~ adanya cuma di sc pt AKSZYN
     // Ambil apikey di: https://ditznesia.id -> Daftar -> Masuk ke Profile -> Ambil Apikey
     jasaotp: {
         apiKey: '',
@@ -398,7 +398,7 @@ const config = {
         ? [process.env.GEMINI_API_KEY]
         : ['', '', ''], // isi GEMINI_API_KEY lewat environment
 
-    // ✨ APIkey rahasia いつき～なかの✨ ✨
+    // ✨ APIkey rahasia AKSZYN ✨
     APIkey: {
         vamx: process.env.VAMX_API_KEY || '',   // ⬅️ isi key VamxAPI kamu di sini (bisa juga lewat env VAMX_API_KEY)
         lolhuman: process.env.LOLHUMAN_API_KEY || '',
@@ -433,7 +433,7 @@ if (rootConfig && typeof rootConfig === 'object') {
 }
 
 // ╭┈┈⬡ HELPER FUNCTIONS ✨
-// Jangan diubah-ubah ya, nanti いつき～なかの✨ ngambek loh~
+// Jangan diubah-ubah ya, nanti AKSZYN ngambek loh~
 // ╰┈┈⬡
 
 function isOwner(number) {

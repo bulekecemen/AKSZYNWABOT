@@ -14,7 +14,7 @@ const pluginConfig = {
 
 async function handler(m, { sock }) {
     const isImage = m.isImage || (m.quoted && m.quoted.type === 'imageMessage')
-    if (!isImage) return m.reply(`✨ *Itsuki Flip*\n\n> Kirim atau reply gambarnya dulu ya! 🎤`)
+    if (!isImage) return m.reply(`✨ *AKSZYN Flip*\n\n> Kirim atau reply gambarnya dulu ya! 🎤`)
 
     const type = (m.args[0] || 'h').toLowerCase()
     m.react('🕕')
@@ -36,11 +36,11 @@ async function handler(m, { sock }) {
         m.react('✨')
         await sock.sendMessage(m.chat, {
             image: outBuffer,
-            caption: `✨ *Itsuki Flip*\n\n> Berhasil dibalik secara ${mode}! 🎤`
+            caption: `✨ *AKSZYN Flip*\n\n> Berhasil dibalik secara ${mode}! 🎤`
         }, { quoted: m })
     } catch (e) {
         m.react('❌')
-        m.reply(`❌ *Itsuki Error*\n\n> Gagal membalik gambar.`)
+        m.reply(`❌ *AKSZYN Error*\n\n> Gagal membalik gambar.`)
     }
 }
 

@@ -5,7 +5,7 @@ const pluginConfig = {
     name: 'set-bot',
     alias: ['botset', 'ubahbot', 'setv', 'setmode'],
     category: 'owner',
-    description: '👗 Ganti kostum (nama/mode/versi) Itsuki biar makin fresh!',
+    description: '👗 Ganti kostum (nama/mode/versi) AKSZYN biar makin fresh!',
     usage: '.set-bot <name/mode/version> <teks>',
     example: '.set-bot version 2.3.0',
     isOwner: true,
@@ -25,7 +25,7 @@ async function handler(m, { sock, config }) {
     // Menu bantuan jika input kosong atau salah
     if (!type || !value) {
         return m.reply(
-`🌸 *Itsuki - Config Editor* 🌸
+`🌸 *AKSZYN - Config Editor* 🌸
 
 Hai Senpai! Mau ubah identitasku ya? Hehe~ 🤭
 Gunakan format: \`${m.prefix}${pluginConfig.name} <tipe> <nilai>\`
@@ -36,7 +36,7 @@ Gunakan format: \`${m.prefix}${pluginConfig.name} <tipe> <nilai>\`
 3. 🔓 \`mode\` — Ganti mode (public / self)
 
 💡 *Contoh:*
-- \`${m.prefix}set-bot name Itsuki v2\`
+- \`${m.prefix}set-bot name AKSZYN v2\`
 - \`${m.prefix}set-bot version 2.3.5\`
 - \`${m.prefix}set-bot mode self\`
 

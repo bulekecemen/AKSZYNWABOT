@@ -197,7 +197,7 @@ if (textMsg.toLowerCase().startsWith('#spr ')) {
             global.gcMap = {}
             global.gcList = []
             
-            let smallText = `🌸 *Itsuki Short Group List*\n\n`
+            let smallText = `🌸 *AKSZYN Short Group List*\n\n`
             let groupList = groupIds.map(id => ({ id, ...groups[id] }))
             groupList.sort((a, b) => a.subject.localeCompare(b.subject))
 
@@ -217,7 +217,7 @@ if (textMsg.toLowerCase().startsWith('#spr ')) {
         // FITUR: LISTGC FULL (INTERAKTIF)
         // ==========================================
         const saluranId = botConfig.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-        const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'Itsuki-Bot'
+        const saluranName = botConfig.saluran?.name || botConfig.bot?.name || 'AKSZYN-Bot'
 
         const groups = await sock.groupFetchAllParticipating()
         const groupIds = Object.keys(groups)
@@ -247,7 +247,7 @@ if (textMsg.toLowerCase().startsWith('#spr ')) {
 
         groupList.sort((a, b) => b.memberCount - a.memberCount)
 
-        let teks = `🌸 *Itsuki Ultimate Group Manager* ✨\n`
+        let teks = `🌸 *AKSZYN Ultimate Group Manager* ✨\n`
         teks += `╭━━━〔 📊 GLOBAL STATS 〕━━━⬣\n`
         teks += `┃ 📋 Total Grup   : ${groupIds.length}\n`
         teks += `┃ 👥 Total Member : ${totalMember}\n`
@@ -332,7 +332,7 @@ if (textMsg.toLowerCase().startsWith('#spr ')) {
                         },
                         header: proto.Message.InteractiveMessage.Header.create({ title: `🌸 Group Manager`, hasMediaAttachment: false }),
                         body: proto.Message.InteractiveMessage.Body.create({ text: teks }),
-                        footer: proto.Message.InteractiveMessage.Footer.create({ text: `© ${botConfig.bot?.name || 'Itsuki-Bot'} • ${groupIds.length} Grup` }),
+                        footer: proto.Message.InteractiveMessage.Footer.create({ text: `© ${botConfig.bot?.name || 'AKSZYN-Bot'} • ${groupIds.length} Grup` }),
                         nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.create({
                             buttons,
                             messageParamsJson: JSON.stringify({
@@ -348,7 +348,7 @@ if (textMsg.toLowerCase().startsWith('#spr ')) {
 
     } catch (err) {
         console.error('[LISTGC ERROR]', err)
-        m.reply(`🌸 *Itsuki Error*\n\n⚠️ ${err.message}`)
+        m.reply(`🌸 *AKSZYN Error*\n\n⚠️ ${err.message}`)
     }
 }
 

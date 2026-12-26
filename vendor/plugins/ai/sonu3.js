@@ -4,7 +4,7 @@ const pluginConfig = {
     name: 'sonu3',
     alias: ['aimusic', 'aivoice'],
     category: 'ai',
-    description: 'Itsuki AI Music Generator',
+    description: 'AKSZYN AI Music Generator',
     usage: '.sonu3 <prompt>',
     example: '.sonu3 idol girl singing under the stars',
     cooldown: 5,
@@ -31,7 +31,7 @@ async function handler(m, { sock }) {
 
     if (!text) {
         return m.reply(
-            `🎤✨ *いつき～なかの✨ siap tampil...*\n\n` +
+            `🎤✨ *AKSZYN siap tampil...*\n\n` +
             `> "Kasih aku ide lagu dulu ya~ 💫"\n\n` +
             `📌 Contoh:\n` +
             `${prefix}sonu3 sad anime girl singing in the rain`
@@ -43,7 +43,7 @@ async function handler(m, { sock }) {
     // =========================================
 
     await m.reply(
-        `🎶 *いつき～なかの✨ sedang bernyanyi...*\n\n` +
+        `🎶 *AKSZYN sedang bernyanyi...*\n\n` +
         `> "Tunggu sebentar ya... aku lagi bikin lagu spesial untukmu~ 💖"\n\n` +
         `⏳ Proses pembuatan lagu bisa memerlukan beberapa menit.`
     )
@@ -179,7 +179,7 @@ async function handler(m, { sock }) {
         // =========================================
 
         const caption =
-            `🌟 *Itsuki – AI Music Stage* 🌟\n\n` +
+            `🌟 *AKSZYN – AI Music Stage* 🌟\n\n` +
             `🎼 *Title:* ${title || '-'}\n` +
             `🏷️ *Tags:* ${tags || '-'}\n` +
             `⏱️ *Duration:* ${duration || '-'} sec\n` +
@@ -293,7 +293,7 @@ async function handler(m, { sock }) {
                 },
                 mimetype: 'audio/mpeg',
                 fileName:
-                    `${title || 'Itsuki'}.mp3`
+                    `${title || 'AKSZYN'}.mp3`
             },
             {
                 quoted: m
@@ -357,7 +357,7 @@ async function handler(m, { sock }) {
         }
 
         await m.reply(
-            `💔 *いつき～なかの✨ gagal tampil...*\n\n` +
+            `💔 *AKSZYN gagal tampil...*\n\n` +
             `> "Sepertinya panggungnya bermasalah... coba lagi ya nanti 😢"\n\n` +
             `📝 *Error:*\n` +
             `\`${errorMessage}\``

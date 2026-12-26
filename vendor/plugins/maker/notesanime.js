@@ -115,12 +115,12 @@ async function handler(m, { sock }) {
 
     if (!text) {
         return m.reply(
-            `⭐ *Itsuki Note Quote*\n\n` +
+            `⭐ *AKSZYN Note Quote*\n\n` +
             `Fufu~ Mau nulis apa di buku catatannya senpai?\n\n` +
             `*Cara pakai:*\n` +
             `*.notesanime <teks>*\n\n` +
             `_Contoh: .notesanime The first step is always the hardest_\n\n` +
-            `> "いつき～なかの✨ loves you~!" ⭐`
+            `> "AKSZYN loves you~!" ⭐`
         )
     }
 
@@ -163,17 +163,17 @@ async function handler(m, { sock }) {
         await sock.sendMessage(m.chat, {
             image: buffer,
             caption:
-                `⭐ *Itsuki Note Quote*\n\n` +
+                `⭐ *AKSZYN Note Quote*\n\n` +
                 `Fufu~ Catatan kamu udah jadi~\n` +
                 `Semoga kata-katanya nempel terus di hati ya~\n\n` +
-                `> _"いつき～なかの✨ loves you~!"_ ⭐`
+                `> _"AKSZYN loves you~!"_ ⭐`
         }, { quoted: m })
 
     } catch (e) {
         console.log('[notesanime] error:', e.message)
         m.react('❌')
         m.reply(
-            `❌ *Itsuki Sedih...*\n\n` +
+            `❌ *AKSZYN Sedih...*\n\n` +
             `Muu~ Gagal bikin catatan nya, senpai...\n` +
             `> ${e.message}`
         )

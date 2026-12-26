@@ -60,7 +60,7 @@ async function handler(m, { sock }) {
     if (!isValid) {
         return m.reply(
             `📦 *ᴍᴇʟᴇᴅᴀᴋ* 💥\n\n` +
-            `> いつき～なかの✨ butuh gambar atau stiker dulu dong~ ✨\n\n` +
+            `> AKSZYN butuh gambar atau stiker dulu dong~ ✨\n\n` +
             `> Kirim atau reply gambar/stiker dengan ${m.prefix}meledak`
         )
     }
@@ -132,7 +132,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> ${error?.message || 'Unknown error'}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`
         )
     }
 }

@@ -1006,7 +1006,7 @@ async function handler(
                         `│\n` +
                         `│ Isinya terlalu panjang untuk\n` +
                         `│ dikirim dalam satu pesan.\n` +
-                        `│ いつき～なかの✨ kirim ulang sebagai file ya~ ✨\n` +
+                        `│ AKSZYN kirim ulang sebagai file ya~ ✨\n` +
                         `╰┈┈⬡`
                 }
             );

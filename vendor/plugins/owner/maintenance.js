@@ -18,8 +18,8 @@ const pluginConfig = {
 }
 
 const AI = {
-    ok:   (msg) => `✨ *${msg}*\n\n> いつき～なかの✨ seneng bisa bantu kamu~ 💖`,
-    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, いつき～なかの✨ tetap di sini! ✨`,
+    ok:   (msg) => `✨ *${msg}*\n\n> AKSZYN seneng bisa bantu kamu~ 💖`,
+    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, AKSZYN tetap di sini! ✨`,
     warn: (msg) => `🌸 *Hmm~ Perhatiin dulu ya!*\n\n> ${msg}`,
 }
 
@@ -30,7 +30,7 @@ function isMaintenanceActive(db) {
 
 function getMaintenanceMsg(db) {
     return db.setting('maintenanceMsg') ||
-        '🔧 Bot sedang dalam mode maintenance~\n\nTunggu sebentar ya, いつき～なかの✨ balik lagi segera! 💕⭐'
+        '🔧 Bot sedang dalam mode maintenance~\n\nTunggu sebentar ya, AKSZYN balik lagi segera! 💕⭐'
 }
 
 async function handler(m, { sock }) {
@@ -84,13 +84,13 @@ async function handler(m, { sock }) {
         // Custom pesan jika ada
         const customMsg = m.args.slice(1).join(' ').trim()
         const finalMsg = customMsg ||
-            `🔧 *Bot Maintenance*\n\nBot lagi diperbaiki sama owner~\nTunggu sebentar ya, いつき～なかの✨ balik lagi segera! 💕⭐`
+            `🔧 *Bot Maintenance*\n\nBot lagi diperbaiki sama owner~\nTunggu sebentar ya, AKSZYN balik lagi segera! 💕⭐`
 
         db.setting('maintenanceMode', true)
         db.setting('maintenanceMsg', finalMsg)
         db.setting('maintenanceSince', Date.now())
 
-        const botName = config.bot?.name || 'Itsuki'
+        const botName = config.bot?.name || 'AKSZYN'
 
         m.react('🔧')
         return m.reply(

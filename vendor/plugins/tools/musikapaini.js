@@ -13,7 +13,7 @@ const pluginConfig = {
     name: 'musikapaini',
     alias: ['whatmusic', 'shazam', 'idmusik', 'ai-shazam'],
     category: 'tools',
-    description: 'Identifikasi lagu lewat suara bersama いつき～なかの✨-chan! ✨',
+    description: 'Identifikasi lagu lewat suara bersama AKSZYN-chan! ✨',
     usage: '.musikapaini (reply audio)',
     example: '.musikapaini',
     cooldown: 15,
@@ -105,7 +105,7 @@ async function uploadToTmpFiles(buffer, filename) {
         timeout: 60000
     })
 
-    if (!res.data?.data?.url) throw new Error('Duh, いつき～なかの✨ gagal upload audionya.. 😭')
+    if (!res.data?.data?.url) throw new Error('Duh, AKSZYN gagal upload audionya.. 😭')
 
     return res.data.data.url.replace('tmpfiles.org/', 'tmpfiles.org/dl/')
 }
@@ -150,7 +150,7 @@ async function handler(m, { sock }) {
     if (!audioBuffer) {
         return m.reply(
             `🌟 *Hᴀɪ Hᴀɪ! Iᴛ's Aɪ-ᴄʜᴀɴ!* 🌟\n\n` +
-            `Aduuuh... いつき～なかの✨ nggak dengar apa-apa nih. 🎤\n\n` +
+            `Aduuuh... AKSZYN nggak dengar apa-apa nih. 🎤\n\n` +
             `*Caranya:* \n` +
             `> Reply audio/vn-nya terus ketik \`${m.prefix}${pluginConfig.name}\` ya!`
         )
@@ -171,7 +171,7 @@ async function handler(m, { sock }) {
 
 // 🌸 Proses inti (dipisah biar bisa dibungkus watchdog)
 async function processMusic(m, sock, audioBuffer) {
-    await m.reply('✨ *Sɪᴀᴘ-sɪᴀᴘ!* いつき～なかの✨ sedang mendengarkan melodi indahnya... ✨')
+    await m.reply('✨ *Sɪᴀᴘ-sɪᴀᴘ!* AKSZYN sedang mendengarkan melodi indahnya... ✨')
 
     console.log('[musikapaini] step: converting audio to mp3...')
     let mp3Buffer
@@ -212,7 +212,7 @@ async function processMusic(m, sock, audioBuffer) {
 
     if (!res) {
         m.react('💔')
-        return m.reply('Gomen ne.. 😭 いつき～なかの✨ tidak bisa mengenali lagunya. Mungkin suaranya kurang jelas?')
+        return m.reply('Gomen ne.. 😭 AKSZYN tidak bisa mengenali lagunya. Mungkin suaranya kurang jelas?')
     }
 
     console.log('[musikapaini] step: result found ->', res.title)
@@ -244,7 +244,7 @@ async function processMusic(m, sock, audioBuffer) {
     caption += `*"Lies are the most exquisite love!"* ✨`
 
     const contextInfo = getContextInfo(
-        `🎶 Music Found by いつき～なかの✨-chan`,
+        `🎶 Music Found by AKSZYN-chan`,
         `Song: ${res.title}`,
         thumbUrl
     )

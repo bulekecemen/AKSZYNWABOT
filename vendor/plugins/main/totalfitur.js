@@ -386,7 +386,7 @@ const TEMPLATE = `<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Itsuki - Observatorium Fitur</title>
+<title>AKSZYN - Observatorium Fitur</title>
 <style>
 :root{color-scheme:dark;--bg:#04020a;--card:#0d0718;--p:#ff2d9b;--p2:#ff6ec7;--s:#a020f0;--s2:#c96aff;--t:#ffe44d;--cy:#7df9f9;--gr:#3dffd0;--tx:#fff4fb;--mu:#c9a8e8;--dim:#7a5a9a;--bd:#2a0f45;font-family:ui-rounded,system-ui,sans-serif}
 *{box-sizing:border-box}
@@ -1003,7 +1003,7 @@ function buildFallbackCaption(d) {
     c += `┃ ◦ Kategori  : *${d.totals.category}*\n`
     c += `╰┈┈✦\n\n╭┈┈✦「 📋 *ᴛᴏᴘ ᴋᴀᴛᴇɢᴏʀɪ* 」\n`
     d.categories.slice(0, 10).forEach(x => { c += `┃ ${x.icon} \`${x.name.toUpperCase()}\`: *${x.total}*\n` })
-    c += `╰┈┈✦\n\n> Tampilan rich belum bisa dikirim, jadi いつき～なかの✨ kirim versi teks dulu ya~ 🌸`
+    c += `╰┈┈✦\n\n> Tampilan rich belum bisa dikirim, jadi AKSZYN kirim versi teks dulu ya~ 🌸`
     return c
 }
 
@@ -1057,7 +1057,7 @@ async function handler(m, { sock, args }) {
         try {
             const rich = new AIRich(sock)
                 .setTitle('🌌 TOTAL FITUR')
-                .setFooter('いつき～なかの✨ lagi ngitung bintang~')
+                .setFooter('AKSZYN lagi ngitung bintang~')
             try {
                 await rich.send(m.chat, { quoted: m, bypassDownload: false })
             } catch {
@@ -1086,7 +1086,7 @@ async function handler(m, { sock, args }) {
     } catch (error) {
         console.error('[totalfitur] Error:', error)
         await m.react('❌')
-        await m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error?.message || 'Terjadi kesalahan'}\n\n_Gomen ne~ いつき～なかの✨ coba lagi sebentar lagi ya~ 🌸_`)
+        await m.reply(`❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n> ${error?.message || 'Terjadi kesalahan'}\n\n_Gomen ne~ AKSZYN coba lagi sebentar lagi ya~ 🌸_`)
     }
 }
 

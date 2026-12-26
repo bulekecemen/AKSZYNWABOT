@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aicopilot",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Copilot (/api/v1/ai/copilot).",
+    description: "Endpoint AKSZYN - Copilot (/api/v1/ai/copilot).",
     usage: ".aicopilot <prompt> [text=... q=... lang=...]",
     example: ".aicopilot contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/copilot",
     defaultKey: "prompt",
-    title: "いつき～なかの✨ - Copilot",
+    title: "AKSZYN - Copilot",
     usage: ".aicopilot <prompt> [text=... q=... lang=...]",
     example: ".aicopilot contoh"
 }

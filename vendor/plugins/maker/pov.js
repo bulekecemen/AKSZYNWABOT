@@ -158,7 +158,7 @@ async function handleImage(m, sock, text, align, imgBuffer) {
 
     await sock.sendMessage(m.chat, {
         image: finalBuf,
-        caption: `☆ *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ ᴘᴏᴠ ᴍᴀᴋᴇʀ* ☆\n\n✦ ${text}\n\n_"いつき～なかの✨ wa uso ja nai... hontou no kimochi da yo~ 💫"_`
+        caption: `☆ *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ ᴘᴏᴠ ᴍᴀᴋᴇʀ* ☆\n\n✦ ${text}\n\n_"AKSZYN wa uso ja nai... hontou no kimochi da yo~ 💫"_`
     }, { quoted: m })
 }
 
@@ -213,7 +213,7 @@ async function handleVideo(m, sock, text, align, vidBuffer) {
 
         await sock.sendMessage(m.chat, {
             video: outBuf,
-            caption: `☆ *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ ᴘᴏᴠ ᴍᴀᴋᴇʀ* ☆\n\n✦ ${text}\n\n_"いつき～なかの✨ wa uso ja nai... hontou no kimochi da yo~ 💫"_`
+            caption: `☆ *ɪᴛsᴜᴋɪ ɴᴀᴋᴀɴᴏ ᴘᴏᴠ ᴍᴀᴋᴇʀ* ☆\n\n✦ ${text}\n\n_"AKSZYN wa uso ja nai... hontou no kimochi da yo~ 💫"_`
         }, { quoted: m })
 
     } finally {

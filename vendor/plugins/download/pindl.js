@@ -41,7 +41,7 @@ async function handler(m, { sock }) {
     if (!url) {
         return m.reply(
             `📌 *ᴘɪɴᴛᴇʀᴇsᴛ ᴅᴏᴡɴʟᴏᴀᴅ*\n\n` +
-            `Kyaa~ いつき～なかの✨ suka banget Pinterest! Tapi link-nya mana dulu dong~ 🌸\n\n` +
+            `Kyaa~ AKSZYN suka banget Pinterest! Tapi link-nya mana dulu dong~ 🌸\n\n` +
             `*Cara pakai:*\n` +
             `> \`${m.prefix}pindl https://pin.it/xxx\`\n` +
             `> \`${m.prefix}pindl https://pinterest.com/pin/xxx\`\n` +
@@ -76,7 +76,7 @@ async function handler(m, { sock }) {
     if (!['http:', 'https:'].includes(parsedUrl.protocol) || !isPinterestUrl) {
         return m.reply(
             `❌ *Ara ara~*\n\n` +
-            `> Itu bukan link Pinterest yang didukung いつき～なかの✨~ 🥺\n\n` +
+            `> Itu bukan link Pinterest yang didukung AKSZYN~ 🥺\n\n` +
             `_Gunakan link pinterest.com, pin.it, atau i.pinimg.com ya~_`
         )
     }
@@ -130,7 +130,7 @@ async function handler(m, { sock }) {
                     `╭┈┈⬡「 📁 *ɪɴꜰᴏ ᴍᴇᴅɪᴀ* 」\n` +
                     `┃ 📂 *Tipe:* ${isGif ? '🎞️ GIF' : '🖼️ Gambar'}\n` +
                     `╰┈┈┈┈┈┈┈┈⬡\n\n` +
-                    `_Berhasil いつき～なかの✨ kirim gambarnya~ 💖_`,
+                    `_Berhasil AKSZYN kirim gambarnya~ 💖_`,
                 contextInfo: {
                     forwardingScore: 99,
                     isForwarded: true
@@ -234,7 +234,7 @@ async function handler(m, { sock }) {
         caption += `┃ ❤️ *Reaksi:* ${formatNumber(result.reactionCount)}\n`
         caption += `╰┈┈┈┈┈┈┈┈⬡\n\n`
 
-        caption += `_Udah いつき～なかの✨ download-in buat kamu~ Semoga suka! 💖_`
+        caption += `_Udah AKSZYN download-in buat kamu~ Semoga suka! 💖_`
 
         // Download dan kirim video
         if (isVideo) {
@@ -282,7 +282,7 @@ async function handler(m, { sock }) {
             if (!sent) {
                 const thumbCaption =
                     `⚠️ *ᴘɪɴᴛᴇʀᴇsᴛ ᴅᴏᴡɴʟᴏᴀᴅ*\n\n` +
-                    `Gomen ne~ いつき～なかの✨ udah coba keras tapi videonya susah didownload... 🥺\n\n` +
+                    `Gomen ne~ AKSZYN udah coba keras tapi videonya susah didownload... 🥺\n\n` +
                     (result.title ? `> 🏷️ *Judul:* ${result.title}\n` : '') +
                     `> 🆔 *Pin ID:* ${result.id || '-'}\n` +
                     `> 🔗 *URL Video:*\n${media.url}\n\n` +

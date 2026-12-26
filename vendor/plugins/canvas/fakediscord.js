@@ -2,7 +2,7 @@
  * Sumber asli : Fake Discord Chat — Canvas
  * Creator     : https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w
  * Note asli   : ⚠️ _Note_ ⚠️ jangan hapus wm ini banggg
- * Penyesuaian : by Sea — untuk Itsuki Bot
+ * Penyesuaian : by Sea — untuk AKSZYN Bot
  */
 
 const { createCanvas, loadImage } = require('@napi-rs/canvas')

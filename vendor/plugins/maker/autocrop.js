@@ -76,7 +76,7 @@ async function handler(m, { sock }) {
     const isVideo = m.isVideo || (m.quoted && m.quoted.type === 'videoMessage')
 
     if (!isImage && !isVideo) {
-        return m.reply(`✨ *Itsuki Autocrop*\n\n> Mana gambar/video yang mau di-crop? 🎤`)
+        return m.reply(`✨ *AKSZYN Autocrop*\n\n> Mana gambar/video yang mau di-crop? 🎤`)
     }
 
     const ratioStr = m.args[0] || '1:1'
@@ -98,7 +98,7 @@ async function handler(m, { sock }) {
             m.react('✅')
             return sock.sendMessage(m.chat, {
                 image: outBuffer,
-                caption: `✨ *Itsuki Autocrop*\n\n> Crop rasio ${ratioStr} selesai! 📐`
+                caption: `✨ *AKSZYN Autocrop*\n\n> Crop rasio ${ratioStr} selesai! 📐`
             }, { quoted: m })
         }
 
@@ -117,7 +117,7 @@ async function handler(m, { sock }) {
             m.react('✅')
             await sock.sendMessage(m.chat, {
                 video: { url: outputPath },
-                caption: `✨ *Itsuki Autocrop*\n\n> Crop video rasio ${ratioStr} selesai! 📐🎬`
+                caption: `✨ *AKSZYN Autocrop*\n\n> Crop video rasio ${ratioStr} selesai! 📐🎬`
             }, { quoted: m })
         } finally {
             // Bersihin file temp apapun hasilnya (sukses/gagal)
@@ -130,8 +130,8 @@ async function handler(m, { sock }) {
         m.react('❌')
         m.reply(
             /ffprobe|ffmpeg/i.test(e.message)
-                ? `❌ *Itsuki Error*\n\n> Gagal memotong video. Pastikan \`ffmpeg\`/\`ffprobe\` terinstall di server.`
-                : `❌ *Itsuki Error*\n\n> Gagal memotong media.`
+                ? `❌ *AKSZYN Error*\n\n> Gagal memotong video. Pastikan \`ffmpeg\`/\`ffprobe\` terinstall di server.`
+                : `❌ *AKSZYN Error*\n\n> Gagal memotong media.`
         )
     }
 }

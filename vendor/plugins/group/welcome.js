@@ -25,14 +25,14 @@ const pluginConfig = {
 }
 
 const WELCOME_BUTTON_TEXTS = [
-    '💌 Sapa いつき～なかの✨, yuk kenalan~ ☆',
+    '💌 Sapa AKSZYN, yuk kenalan~ ☆',
     '🌸 Salam Kenal, Bintang Baru ✨',
     '⭐ Yoroshiku ne, Minna~ ☆',
-    '🎐 Gabung Rame Bareng いつき～なかの✨~ ★',
-    '💫 いつき～なかの✨ Seneng Kamu Datang~ 🤍',
+    '🎐 Gabung Rame Bareng AKSZYN~ ★',
+    '💫 AKSZYN Seneng Kamu Datang~ 🤍',
     '✨ Nee, Kenalan Dulu Yuk~ ☆',
     '🌟 Siap Jadi Bintang Grup~ ★',
-    '🤍 Hai-Hai dari いつき～なかの✨~ ☆'
+    '🤍 Hai-Hai dari AKSZYN~ ☆'
 ]
 
 function randomButtonText() {
@@ -51,12 +51,12 @@ function buildWelcomeMessage(participant, groupName, groupDesc, memberCount, cus
     ]
 
     const quotes = [
-        `いつき～なかの✨ selalu bilang... love itu yang paling penting! Dan kamu udah dapet love dari kita semua ☆ 🤍`,
+        `AKSZYN selalu bilang... love itu yang paling penting! Dan kamu udah dapet love dari kita semua ☆ 🤍`,
         `Senyum kamu adalah bintang baru di langit grup ini~ ✨ ★`,
-        `Nee, jangan jadi silent reader ya! いつき～なかの✨ mau denger suaramu juga~ 🌸 ☆`,
+        `Nee, jangan jadi silent reader ya! AKSZYN mau denger suaramu juga~ 🌸 ☆`,
         `Setiap orang yang masuk ke sini... pasti punya cahayanya sendiri. Termasuk kamu 💫 ★`,
-        `いつき～なかの✨ percaya, pertemuan ini bukan kebetulan. Ini udah takdir~ ☆ 🌟`,
-        `Yuk gas! Jangan malu-malu, いつき～なかの✨ ada di sini kok~ 👐 ★`
+        `AKSZYN percaya, pertemuan ini bukan kebetulan. Ini udah takdir~ ☆ 🌟`,
+        `Yuk gas! Jangan malu-malu, AKSZYN ada di sini kok~ 👐 ★`
     ]
 
     const headers = [
@@ -64,16 +64,16 @@ function buildWelcomeMessage(participant, groupName, groupDesc, memberCount, cus
 Hari ini ada bintang baru yang bergabung! ★
 Yuk sambut bareng dengan penuh love~ 🤍`,
 
-`★ Minna, dengerin いつき～なかの✨ dulu~ ✨
+`★ Minna, dengerin AKSZYN dulu~ ✨
 Ada tomodachi baru yang datang hari ini ☆
-いつき～なかの✨ seneng banget bisa ketemu kamu di sini~ 🌟`,
+AKSZYN seneng banget bisa ketemu kamu di sini~ 🌟`,
 
 `☆ Ohayou minna-san~! 🎐
 Grup kita nambah satu cahaya baru hari ini ★
-いつき～なかの✨ udah nunggu kamu dari tadi lho~ 💫`,
+AKSZYN udah nunggu kamu dari tadi lho~ 💫`,
 
 `★ Nee nee~! 🌸
-いつき～なかの✨ mau kenalin seseorang ke minna semua ☆
+AKSZYN mau kenalin seseorang ke minna semua ☆
 Dia bintang baru kita... yuk sambut~ ✨`
     ]
 
@@ -112,10 +112,10 @@ ${header}
     }
 
     msg += `
-✨ *Pesan dari いつき～なかの✨~*
+✨ *Pesan dari AKSZYN~*
 「 ${quote} 」
 
-☆ _Yoroshiku ne~ いつき～なかの✨ tunggu kamu ikut rame bareng ya!_ ★
+☆ _Yoroshiku ne~ AKSZYN tunggu kamu ikut rame bareng ya!_ ★
 `
 
     return msg
@@ -187,7 +187,7 @@ async function sendWelcomeMessage(sock, groupJid, participant, groupMeta) {
                     {
                         image: { url: ppUrl },
                         body: `Nee, selamat datang di ${groupName}~ ★`,
-                        footer: `いつき～なかの✨ seneng kamu di sini ☆`,
+                        footer: `AKSZYN seneng kamu di sini ☆`,
                         buttons: [
                             {
                                 name: 'quick_reply',
@@ -229,7 +229,7 @@ async function sendWelcomeMessage(sock, groupJid, participant, groupMeta) {
                     forwardingScore: 9,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                        newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                        newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                         serverMessageId: Math.floor(Math.random() * 1000000)
                     }
                 }
@@ -357,7 +357,7 @@ async function sendWelcomeMessage(sock, groupJid, participant, groupMeta) {
                                 }
                             },
                             body: { text },
-                            footer: { text: config.bot?.name || 'Itsuki' },
+                            footer: { text: config.bot?.name || 'AKSZYN' },
                             contextInfo: {
                                 mentionedJid: [realParticipant],
                                 isForwarded: true,
@@ -412,7 +412,7 @@ async function sendWelcomeMessage(sock, groupJid, participant, groupMeta) {
                                     text: text
                                 }),
                                 footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                                    text: config.bot?.name || 'Itsuki'
+                                    text: config.bot?.name || 'AKSZYN'
                                 }),
                                 header: proto.Message.InteractiveMessage.Header.fromObject({
                                     hasMediaAttachment: !!headerMedia,
@@ -520,7 +520,7 @@ async function handler(m, { sock }) {
             m.react('✅')
             return m.reply(
                 `★ *ᴡᴇʟᴄᴏᴍᴇ ɢʟᴏʙᴀʟ ᴏɴ* ☆\n\n` +
-                `> ✨ いつき～なかの✨ udah aktifkan Welcome di *${count}* grup! ★\n` +
+                `> ✨ AKSZYN udah aktifkan Welcome di *${count}* grup! ★\n` +
                 `> Semua bintang baru akan disambut dengan love~ 🌸`
             )
         } catch (err) {
@@ -549,8 +549,8 @@ async function handler(m, { sock }) {
             m.react('✅')
             return m.reply(
                 `★ *ᴡᴇʟᴄᴏᴍᴇ ɢʟᴏʙᴀʟ ᴏꜰꜰ* ☆\n\n` +
-                `> 🌙 いつき～なかの✨ udah nonaktifkan Welcome di *${count}* grup~\n` +
-                `> Tapi love いつき～なかの✨ tetap ada buat kalian ya 🤍`
+                `> 🌙 AKSZYN udah nonaktifkan Welcome di *${count}* grup~\n` +
+                `> Tapi love AKSZYN tetap ada buat kalian ya 🤍`
             )
         } catch (err) {
             m.react('❌')
@@ -571,7 +571,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `★ *ᴡᴇʟᴄᴏᴍᴇ ᴀᴋᴛɪꜰ~* ☆\n\n` +
             `> ✨ Welcome message udah hidup! ★\n` +
-            `> Setiap bintang baru akan disambut penuh love dari いつき～なかの✨~ 🌸\n\n` +
+            `> Setiap bintang baru akan disambut penuh love dari AKSZYN~ 🌸\n\n` +
             `_Gunakan \`${m.prefix}setwelcome\` untuk custom pesan ya!_`
         )
     }
@@ -588,7 +588,7 @@ async function handler(m, { sock }) {
         db.setGroup(m.chat, { welcome: false })
         return m.reply(
             `★ *ᴡᴇʟᴄᴏᴍᴇ ɴᴏɴᴀᴋᴛɪꜰ~* ☆\n\n` +
-            `> 🌙 Welcome message udah いつき～なかの✨ matiin~\n` +
+            `> 🌙 Welcome message udah AKSZYN matiin~\n` +
             `> Member baru nggak akan disambut dulu ya 🤍`
         )
     }

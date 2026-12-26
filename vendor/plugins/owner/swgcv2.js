@@ -173,7 +173,7 @@ async function handler(m, { sock }) {
                     newsletterName: botConfig?.saluran?.name
                 },
 },
-            footer: botConfig.bot?.name || 'Itsuki Bot',
+            footer: botConfig.bot?.name || 'AKSZYN Bot',
             interactiveButtons: [
                 {
                     name: 'single_select',

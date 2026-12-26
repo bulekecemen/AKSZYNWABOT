@@ -74,7 +74,7 @@ async function handler(m, { sock }) {
         const saluranLink = result?.invite ? `https://whatsapp.com/channel/${result.invite}` : null
 
         const cfgSaluranId   = config.saluran?.id   || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-        const cfgSaluranName = config.saluran?.name || config.bot?.name || 'Itsuki Bot'
+        const cfgSaluranName = config.saluran?.name || config.bot?.name || 'AKSZYN Bot'
         const cfgSaluranLink = config.saluran?.link || cfgSaluranId
 
         // ── Prepare header media (upload ke WA server) ──
@@ -142,7 +142,7 @@ async function handler(m, { sock }) {
                             text: caption
                         }),
                         footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                            text: `© ${config.bot?.name || 'Itsuki Bot'}`
+                            text: `© ${config.bot?.name || 'AKSZYN Bot'}`
                         }),
                         nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.fromObject({
                             messageParamsJson: JSON.stringify({
@@ -155,7 +155,7 @@ async function handler(m, { sock }) {
                                 bottom_sheet: {
                                     in_thread_buttons_energi: 2,
                                     divider_indices: [1, 2, 999],
-                                    list_title: config.bot?.name || 'Itsuki Bot',
+                                    list_title: config.bot?.name || 'AKSZYN Bot',
                                     button_title: '📢 Detail Saluran'
                                 }
                             }),

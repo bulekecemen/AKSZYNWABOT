@@ -15,13 +15,13 @@ const pluginConfig = {
 async function handler(m, { sock }) {
     // 1. Cek Media
     const isImage = m.isImage || (m.quoted && m.quoted.type === 'imageMessage')
-    if (!isImage) return m.reply(`✨ *Itsuki Collage*\n\n> Reply atau kirim gambar dulu ya! 🎤`)
+    if (!isImage) return m.reply(`✨ *AKSZYN Collage*\n\n> Reply atau kirim gambar dulu ya! 🎤`)
 
     // 2. Cek Args (Wajib Isi)
     const input = m.args.join(' ')
     if (!input) {
         return m.reply(
-            `✨ *Itsuki Collage*\n\n` +
+            `✨ *AKSZYN Collage*\n\n` +
             `╭───〔 📝 *ɪɴsᴛʀᴜᴋsɪ* 〕───⬡\n` +
             `┃ Gunakan format: *${m.prefix}${m.command}* [teks]\n` +
             `┃\n` +
@@ -86,13 +86,13 @@ async function handler(m, { sock }) {
         
         return sock.sendMessage(m.chat, {
             image: outBuffer,
-            caption: `✨ *Itsuki Collage*\n\n> Kolase vertikal berhasil dibuat! 🎤`
+            caption: `✨ *AKSZYN Collage*\n\n> Kolase vertikal berhasil dibuat! 🎤`
         }, { quoted: m })
 
     } catch (error) {
         console.log(error.message)
         m.react('❌')
-        m.reply(`❌ *Itsuki Error*\n\n> ${error.message}`)
+        m.reply(`❌ *AKSZYN Error*\n\n> ${error.message}`)
     }
 }
 

@@ -4,13 +4,13 @@ const pluginConfig = {
     name: 'fakepoll',
     alias: ['fakepolling'],
     category: 'tools',
-    description: '✨ Buat Poll WA palsu ala Itsuki Idol (Maks 10 opsi)',
+    description: '✨ Buat Poll WA palsu ala AKSZYN Idol (Maks 10 opsi)',
     usage: '.fakepoll <pertanyaan>\n<opsi1>|<jumlah1>\n<opsi2>|<jumlah2>\n...\n<opsi10>|<jumlah10>',
-    example: `🌸 *Contoh Poll Itsuki Nakano* 🌸
-.fakepoll Siapa karakter favoritmu di Itsuki Nakano?
-Itsuki|420
-Aqua Itsuki Nakano|380
-Ruby Itsuki Nakano|250
+    example: `🌸 *Contoh Poll AKSZYN* 🌸
+.fakepoll Siapa karakter favoritmu di AKSZYN?
+AKSZYN|420
+Aqua AKSZYN|380
+Ruby AKSZYN|250
 Kana Arima|180
 Himari Uchida|150
 Sarina Tendou|120
@@ -72,7 +72,7 @@ async function handler(m, { sock }) {
                     forwardingScore: 999,
                     isForwarded: true,
                     forwardedNewsletterMessageInfo: {
-                        newsletterName: "✨ Itsuki Nakano Idol Poll ✨",
+                        newsletterName: "✨ AKSZYN Idol Poll ✨",
                         newsletterJid: "https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w"
                     }
                 }
@@ -87,7 +87,7 @@ async function handler(m, { sock }) {
         console.log('[FAKEPOLL HANDLER]', e);
         await m.react('❌');
         // ===== 3️⃣ Fallback/Error =====
-        m.reply(`❌ *Itsuki Error*\n> ${e}\n\n🌸 *Contoh Poll Itsuki Nakano* 🌸\n.fakepoll Siapa karakter favoritmu di Itsuki Nakano?\nItsuki|420\nAqua Itsuki Nakano|380\nRuby Itsuki Nakano|250\nKana Arima|180\nHimari Uchida|150\nSarina Tendou|120\nAkane Kurokawa|90\nHina Kisaragi|70\nRuka Saeki|60\nAoi Kujou|40`);
+        m.reply(`❌ *AKSZYN Error*\n> ${e}\n\n🌸 *Contoh Poll AKSZYN* 🌸\n.fakepoll Siapa karakter favoritmu di AKSZYN?\nItsuki|420\nAqua AKSZYN|380\nRuby AKSZYN|250\nKana Arima|180\nHimari Uchida|150\nSarina Tendou|120\nAkane Kurokawa|90\nHina Kisaragi|70\nRuka Saeki|60\nAoi Kujou|40`);
     }
 }
 

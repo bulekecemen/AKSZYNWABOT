@@ -112,7 +112,7 @@ if (!String(check.headers['content-type'] || '').startsWith('image/')) {
                 `⭐ *ꜰᴀᴋᴇ ᴅᴇᴠ ᴄᴀʀᴅ* ⭐\n\n` +
                 `> 💜 Nama: ${nama}\n` +
                 `> ✨ Status: Kartu Assistent siap tampil!\n\n` +
-                `_"Kebohongan itu juga bentuk cinta~"_ — いつき～なかの✨ 🌟`
+                `_"Kebohongan itu juga bentuk cinta~"_ — AKSZYN 🌟`
         }, { quoted: m })
 
     } catch (error) {

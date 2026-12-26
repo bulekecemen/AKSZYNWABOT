@@ -49,7 +49,7 @@ async function handler(m, { sock, args = [] }) {
         if (!action) {
             await m.reply(
                 `╭┈┈⬡ *sɪsᴛᴇᴍ sʀᴛ* ⬡\n` +
-                `┊ Kon-いつき～なかの✨~ Kak *${m.pushName}*! 🌸\n` +
+                `┊ Kon-AKSZYN~ Kak *${m.pushName}*! 🌸\n` +
                 `┊ Sistem *Shuffle Reply Thumb* bikin balasan bot pakai thumbnail acak dari koleksi gambar yang kamu simpan sendiri.\n` +
                 `┊\n` +
                 `┊ *.srt on* — aktifin shuffle secara global\n` +
@@ -79,7 +79,7 @@ async function handler(m, { sock, args = [] }) {
             db.setting('srtEnabled', false);
             await m.reply(
                 `╭┈┈⬡ *sʀᴛ ɴᴏɴᴀᴋᴛɪғ* ⬡\n` +
-                `┊ Oke~ shuffle thumbnail dimatiin. Balasan bot balik pakai gambar default bawaan いつき～なかの✨ lagi~ 🌙\n` +
+                `┊ Oke~ shuffle thumbnail dimatiin. Balasan bot balik pakai gambar default bawaan AKSZYN lagi~ 🌙\n` +
                 `╰┈┈┈┈┈┈┈┈⬡`
             );
         }
@@ -88,7 +88,7 @@ async function handler(m, { sock, args = [] }) {
             const totalImages = countShuffleImages();
             await m.reply(
                 `╭┈┈⬡ *sᴇsɪ ᴄᴀᴘᴛᴜʀᴇ ᴅɪᴍᴜʟᴀɪ* ⬡\n` +
-                `┊ Kirimin gambar satu-satu ke chat ini ya Kak, nanti いつき～なかの✨ simpen otomatis ke database shuffle~ 📸\n` +
+                `┊ Kirimin gambar satu-satu ke chat ini ya Kak, nanti AKSZYN simpen otomatis ke database shuffle~ 📸\n` +
                 `┊\n` +
                 `┊ Total gambar tersimpan saat ini: *${totalImages}*\n` +
                 `┊ Udah selesai kirim? Ketik \`${m.prefix}srt d\` buat nutup sesinya~\n` +
@@ -108,7 +108,7 @@ async function handler(m, { sock, args = [] }) {
             const totalImages = countShuffleImages();
             await m.reply(
                 `╭┈┈⬡ *sᴇsɪ ᴄᴀᴘᴛᴜʀᴇ sᴇʟᴇsᴀɪ* ⬡\n` +
-                `┊ Sesinya udah いつき～なかの✨ tutup~ ✅\n` +
+                `┊ Sesinya udah AKSZYN tutup~ ✅\n` +
                 `┊ Gambar baru ditambahin sesi ini: *${count}*\n` +
                 `┊ Total keseluruhan di sistem: *${totalImages}*\n` +
                 `╰┈┈┈┈┈┈┈┈⬡`
@@ -124,7 +124,7 @@ async function handler(m, { sock, args = [] }) {
 
             await m.reply(
                 `╭┈┈⬡ *ᴅᴀғᴛᴀʀ ɢᴀᴍʙᴀʀ sʀᴛ* ⬡\n` +
-                `┊ いつき～なかの✨ nemu *${files.length}* gambar tersimpan, lagi nyusun album-nya dulu ya Kak, tunggu bentar~ 💕\n` +
+                `┊ AKSZYN nemu *${files.length}* gambar tersimpan, lagi nyusun album-nya dulu ya Kak, tunggu bentar~ 💕\n` +
                 `╰┈┈┈┈┈┈┈┈⬡`
             );
 
@@ -356,7 +356,7 @@ async function handler(m, { sock, args = [] }) {
         else {
             await m.reply(
                 `╭┈┈⬡ *ᴛɪᴅᴀᴋ ᴅɪᴋᴇɴᴀʟ* ⬡\n` +
-                `┊ Perintah lanjutan "${action}" gak いつき～なかの✨ kenal deh~\n` +
+                `┊ Perintah lanjutan "${action}" gak AKSZYN kenal deh~\n` +
                 `╰┈┈┈┈┈┈┈┈⬡`
             );
         }

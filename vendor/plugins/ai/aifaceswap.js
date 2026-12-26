@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aifaceswap",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Faceswap (/api/v1/ai/faceswap).",
+    description: "Endpoint AKSZYN - Faceswap (/api/v1/ai/faceswap).",
     usage: ".aifaceswap <target> [targetUrl=... base=... image=...]",
     example: ".aifaceswap contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/faceswap",
     defaultKey: "target",
-    title: "いつき～なかの✨ - Faceswap",
+    title: "AKSZYN - Faceswap",
     usage: ".aifaceswap <target> [targetUrl=... base=... image=...]",
     example: ".aifaceswap contoh"
 }

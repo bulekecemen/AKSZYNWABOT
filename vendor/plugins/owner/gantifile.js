@@ -24,8 +24,8 @@ const pluginConfig = {
 }
 
 const AI = {
-    ok:   (msg) => `✨ *${msg}*\n\n> いつき～なかの✨ seneng bisa bantu kamu~ 💖`,
-    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, いつき～なかの✨ tetap di sini! ✨`,
+    ok:   (msg) => `✨ *${msg}*\n\n> AKSZYN seneng bisa bantu kamu~ 💖`,
+    err:  (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, AKSZYN tetap di sini! ✨`,
     warn: (msg) => `🌸 *Hmm~ Perhatiin dulu ya!*\n\n> ${msg}`,
 }
 
@@ -216,8 +216,8 @@ async function executeReplace(m, { targetPath, newContent }) {
 
         replyText += `╰┈┈⬡\n\n`
         replyText += isNewFile
-            ? `> Yeay~ File baru berhasil ditambahkan sama いつき～なかの✨! 💖✨`
-            : `> Yeay~ File lama sudah diganti sama いつき～なかの✨! Backup aman tersimpan~ 💖✨`
+            ? `> Yeay~ File baru berhasil ditambahkan sama AKSZYN! 💖✨`
+            : `> Yeay~ File lama sudah diganti sama AKSZYN! Backup aman tersimpan~ 💖✨`
 
         return m.reply(replyText)
 
@@ -262,7 +262,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `💔 *Aduh~ Path-nya gak boleh nih!*\n\n` +
             `> Path tidak boleh di luar direktori bot!\n` +
-            `> \`${rawPath}\` → ditolak いつき～なかの✨~ 🚫`
+            `> \`${rawPath}\` → ditolak AKSZYN~ 🚫`
         )
     }
 
@@ -368,7 +368,7 @@ async function handler(m, { sock }) {
                 `╰┈┈⬡\n\n` +
                 `\`\`\`${check.error}\`\`\`\n\n` +
                 `> Fix dulu syntax-nya terus kirim lagi ya~\n` +
-                `> いつき～なかの✨ gak mau file rusak masuk ke server! 💖`
+                `> AKSZYN gak mau file rusak masuk ke server! 💖`
             )
         }
     }
@@ -446,7 +446,7 @@ async function confirmAnswerHandler(m, sock) {
         await m.reply(
             `❌ *ᴅɪʙᴀᴛᴀʟᴋᴀɴ*\n\n` +
             `> Oke~ File tidak jadi diganti!\n` +
-            `> いつき～なかの✨ sayang kamu~ 💖`
+            `> AKSZYN sayang kamu~ 💖`
         )
         return true
     }

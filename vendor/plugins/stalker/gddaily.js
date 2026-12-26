@@ -67,9 +67,9 @@ function buildLevelCaption(data, type) {
         (data.demonList ? `│ 👹 *Demon List:* #${data.demonList}\n` : '') +
         `└─────────────────\n\n` +
         `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-        `🌸 *Itsuki Bot* ✨\n` +
-        `> 「 *いつき～なかの✨* 」\n` +
-        `> いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+        `🌸 *AKSZYN Bot* ✨\n` +
+        `> 「 *AKSZYN* 」\n` +
+        `> AKSZYN selalu ada buat kamu~ 💖⭐`
     )
 }
 
@@ -124,7 +124,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

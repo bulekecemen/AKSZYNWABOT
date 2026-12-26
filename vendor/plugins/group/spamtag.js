@@ -1,4 +1,4 @@
-// Plugin Spamtag Itsuki Idol (Bot tidak membalas dirinya sendiri)
+// Plugin Spamtag AKSZYN Idol (Bot tidak membalas dirinya sendiri)
 
 const { getConfig, isSelf } = require('../../config') // ambil config
 

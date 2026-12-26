@@ -1,5 +1,5 @@
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
-// 🌟 Itsuki - Circle Video Sender (PTV)
+// 🌟 AKSZYN - Circle Video Sender (PTV)
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
 
 const pluginConfig = {
@@ -19,7 +19,7 @@ const pluginConfig = {
 }
 
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
-// 🎤 Handler - Itsuki Style
+// 🎤 Handler - AKSZYN Style
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
 
 async function handler(m, { sock }) {

@@ -38,7 +38,7 @@ async function handler(m, { sock, db }) {
 
         await m.reply(
             `✦ *ᴏᴡɴᴇʀ ᴛʏᴘᴇ ᴅɪᴘᴇʀʙᴀʀᴜɪ~* ✦\n\n` +
-            `Yay~ いつき～なかの✨ sudah ganti tampilan owner-nya! ⭐\n\n` +
+            `Yay~ AKSZYN sudah ganti tampilan owner-nya! ⭐\n\n` +
             `> ${VARIANTS[id].emoji} *V${id} — ${VARIANTS[id].name}*\n` +
             `> _${VARIANTS[id].desc}_\n\n` +
             `_Semoga tampilannya makin memukau ya Kak~ 💕_`
@@ -54,8 +54,8 @@ async function handler(m, { sock, db }) {
 
     const bodyText =
         `✦ *sᴇᴛ ᴏᴡɴᴇʀ ᴛʏᴘᴇ* ✦\n\n` +
-        `Kon-いつき～なかの✨~ Kak *${m.pushName}*! 🌟\n` +
-        `Di sini いつき～なかの✨ bisa atur tampilan info owner bot-nya~\n\n` +
+        `Kon-AKSZYN~ Kak *${m.pushName}*! 🌟\n` +
+        `Di sini AKSZYN bisa atur tampilan info owner bot-nya~\n\n` +
         `> Type aktif: *V${current}*\n` +
         `> ${VARIANTS[current]?.emoji || '🌟'} _${VARIANTS[current]?.name || 'Unknown'}_\n\n` +
         `> Pilih variant dari daftar di bawah ya~ 💕`
@@ -86,7 +86,7 @@ async function handler(m, { sock, db }) {
                             text: bodyText
                         }),
                         footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                            text: config.bot?.name || 'Itsuki'
+                            text: config.bot?.name || 'AKSZYN'
                         }),
                         header: proto.Message.InteractiveMessage.Header.fromObject({
                             title: '👑 Owner Type',
@@ -102,7 +102,7 @@ async function handler(m, { sock, db }) {
                             isForwarded: true,
                             forwardedNewsletterMessageInfo: {
                                 newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                                 serverMessageId: 127
                             }
                         }
@@ -114,7 +114,7 @@ async function handler(m, { sock, db }) {
         await sock.relayMessage(m.chat, msg.message, { messageId: msg.key.id })
     } catch {
         let txt = `✦ *sᴇᴛ ᴏᴡɴᴇʀ ᴛʏᴘᴇ* ✦\n\n`
-        txt += `Kon-いつき～なかの✨~! 🌟 Type aktif: *V${current}*\n\n`
+        txt += `Kon-AKSZYN~! 🌟 Type aktif: *V${current}*\n\n`
         for (const [id, val] of Object.entries(VARIANTS)) {
             const mark = parseInt(id) === current ? ' ✓' : ''
             txt += `> ${val.emoji} *V${id}*${mark} — _${val.desc}_\n`

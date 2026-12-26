@@ -516,7 +516,7 @@ h1 { margin: 14px 2px 0; font-size: 19px; line-height: 1.25; font-weight: 800; d
 </style>
 <div class="wrap" id="ttRoot">
 <div class="card">
-<div class="top"><span class="tag"><i>✦</i> TikTok · tanpa watermark</span><span class="brand">Itsuki</span></div>
+<div class="top"><span class="tag"><i>✦</i> TikTok · tanpa watermark</span><span class="brand">AKSZYN</span></div>
 <div class="frame" id="frame"><div class="stage" id="stage">
 <div class="fake"><b>⭐</b><span>Memuat video...</span></div>
 <video id="v" playsinline muted preload="metadata"></video>
@@ -540,7 +540,7 @@ h1 { margin: 14px 2px 0; font-size: 19px; line-height: 1.25; font-weight: 800; d
 <button class="btn main" id="copy" type="button">🔗 Salin link</button>
 <button class="btn" id="like" type="button">🤍 Suka</button>
 </div>
-<div class="foot">🌸 Downloaded with love by<br><b>✨ Itsuki Bot ✨</b><br>「 いつき～なかの✨ 」· いつき～なかの✨ selalu ada buat kamu~ 💖</div>
+<div class="foot">🌸 Downloaded with love by<br><b>✨ AKSZYN Bot ✨</b><br>「 AKSZYN 」· AKSZYN selalu ada buat kamu~ 💖</div>
 <div class="toast" id="toast"></div>
 </div>
 </div>
@@ -715,7 +715,7 @@ async function sendTikTokCard(sock, m, html, videoUrl) {
         {
             source_type: 'THIRD_PARTY',
             source_display_name: 'TikTok Downloader',
-            source_subtitle: 'Itsuki',
+            source_subtitle: 'AKSZYN',
             source_url: WEB_URL
         }
     ]
@@ -809,7 +809,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}tt3 https://vt.tiktok.com/xxx\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap bantu download buat kamu~ 🌸`
+            `> 💖 AKSZYN siap bantu download buat kamu~ 🌸`
         )
     }
 
@@ -822,7 +822,7 @@ async function handler(m, { sock }) {
             `『 💔 *URL Tidak Valid~* 』\n\n` +
             `> Gunakan link TikTok yang valid ya~ ✨\n` +
             `> Contoh: \`https://vt.tiktok.com/xxx\`\n\n` +
-            `> いつき～なかの✨ sayang kamu~ tapi linknya harus bener dulu~ 🌸`
+            `> AKSZYN sayang kamu~ tapi linknya harus bener dulu~ 🌸`
         )
     }
 
@@ -869,7 +869,7 @@ async function handler(m, { sock }) {
                     caption:
                         `『 🎀 *${data.title}* 』\n\n` +
                         `👤 Author: ${data.author.nickname}\n\n` +
-                        `🌸 Downloaded with love by\n✨ Itsuki Bot ✨`
+                        `🌸 Downloaded with love by\n✨ AKSZYN Bot ✨`
                 },
                 { quoted: m }
             )
@@ -882,7 +882,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || err?.toString() || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

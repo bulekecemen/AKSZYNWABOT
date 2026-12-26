@@ -1,5 +1,5 @@
 /**
- * 🌟 Itsuki Bot - Group Cleaner (Instant Mode) 🌟
+ * 🌟 AKSZYN Bot - Group Cleaner (Instant Mode) 🌟
  * * Purge all non-admin members in one single request.
  */
 
@@ -50,7 +50,7 @@ async function handler(m, { sock }) {
             return m.reply('🎤 Tidak ada member non-admin untuk dikick.')
         }
 
-        await m.reply(`🚀 *Itsuki: INSTANT PURGE!*\n\n> 👥 Mengeksekusi ${targets.length} member...`);
+        await m.reply(`🚀 *AKSZYN: INSTANT PURGE!*\n\n> 👥 Mengeksekusi ${targets.length} member...`);
 
         try {
             // MENGIRIM ARRAY TARGET SEKALIGUS (BUKAN PER USER)

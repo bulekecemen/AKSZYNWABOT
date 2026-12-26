@@ -546,7 +546,7 @@ async function handler(m, { sock }) {
     if (!text) {
         return m.reply(
             `🧩 *ʙʀᴀᴛ ᴠɪᴅ ɪᴍᴘᴀᴄᴛ* 🎤\n\n` +
-            `> いつき～なかの✨ butuh teksnya dulu dong~ ✨\n\n` +
+            `> AKSZYN butuh teksnya dulu dong~ ✨\n\n` +
             `> ${m.prefix}bratvid3 <teks>\n` +
             `> ${m.prefix}bratgif3 <teks> (versi gif)\n\n` +
             `*ᴄᴏɴᴛᴏʜ:*\n` +
@@ -558,7 +558,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ᴛᴇᴋsɴʏᴀ ᴋᴀɴᴛᴏʀ ᴋᴇᴘᴀɴᴊᴀɴɢᴀɴ*\n\n` +
             `> Maksimal ${MAX_TEXT_LENGTH} karakter ya~ (kamu: ${text.length})\n\n` +
-            `> Dipendekin dulu ya, いつき～なかの✨ tungguin~ 🎤`
+            `> Dipendekin dulu ya, AKSZYN tungguin~ 🎤`
         )
     }
 
@@ -590,7 +590,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> ${error?.message || error}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`
         )
     }
 }

@@ -1,7 +1,7 @@
 const { vamxGet } = require('../../src/lib/vamx');
 const { uploadImage } = require('../../src/lib/uploader');
 /**
- * 🌟 Itsuki Bot - Manga AI Transformer 🌟
+ * 🌟 AKSZYN Bot - Manga AI Transformer 🌟
  * * Credits: 
  * - Base: SeaPRST || Died100
  * - Author: Kanoo
@@ -44,7 +44,7 @@ async function handler(m, { sock }) {
 
         if (!buffer) throw new Error('Gagal download gambar');
 
-        await m.reply('✨ *いつき～なかの✨ sedang beraksi!* Mohon tunggu sebentar ya, panel mangamu sedang digambar... 🎨💖');
+        await m.reply('✨ *AKSZYN sedang beraksi!* Mohon tunggu sebentar ya, panel mangamu sedang digambar... 🎨💖');
 
         // Upload gambar lalu panggil VamxAPI nanobanana
         const imageUrl = await uploadImage(buffer, 'image.jpg');
@@ -62,7 +62,7 @@ async function handler(m, { sock }) {
                         `✨ *Result for:* ${m.pushName}\n` +
                         `🎨 *Style:* Manga Panel\n\n` +
                         `> "Kebohongan adalah cinta yang paling tulus!"\n` +
-                        `> *– Itsuki Bot*`;
+                        `> *– AKSZYN Bot*`;
 
         // Kirim hasil akhir
         await sock.sendMessage(m.chat, {
@@ -73,7 +73,7 @@ async function handler(m, { sock }) {
                 isForwarded: true,
                 forwardedNewsletterMessageInfo: {
                     newsletterJid: "https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w",
-                    newsletterName: "Itsuki Nakano | SeaPRST",
+                    newsletterName: "AKSZYN | SeaPRST",
                     serverMessageId: 143
                 }
             }

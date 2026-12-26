@@ -308,7 +308,7 @@ async function handler(m, { sock }) {
         if (!prompt) {
             return m.reply(
                 `🎨 *GENERATE IMAGE*\n\n` +
-                `Contoh:\n${m.prefix}deepai gen Itsuki anime`
+                `Contoh:\n${m.prefix}deepai gen AKSZYN anime`
             )
         }
 

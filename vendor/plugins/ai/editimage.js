@@ -580,8 +580,8 @@ async function handler(m, { sock }) {
     if (!prompt) {
         return m.reply(
             `✨ *ᴇᴅɪᴛ ɪᴍᴀɢᴇ* ✨\n\n` +
-            `💕 Haii~ いつき～なかの✨ bisa bantu edit gambarmu dengan AI lho!\n\n` +
-            `> Kasih tahu いつき～なかの✨ mau diapain gambarnya~\n\n` +
+            `💕 Haii~ AKSZYN bisa bantu edit gambarmu dengan AI lho!\n\n` +
+            `> Kasih tahu AKSZYN mau diapain gambarnya~\n\n` +
             `\`Contoh: ${m.prefix}editimage make it anime style\`\n\n` +
             `> Reply gambar atau kirim gambar dengan caption ya~ 🌟`
         )
@@ -592,7 +592,7 @@ async function handler(m, { sock }) {
     if (!isImage) {
         return m.reply(
             `✨ *ᴇᴅɪᴛ ɪᴍᴀɢᴇ* ✨\n\n` +
-            `💔 Ehh~ いつき～なかの✨ tidak lihat gambarnya nih!\n` +
+            `💔 Ehh~ AKSZYN tidak lihat gambarnya nih!\n` +
             `> Reply gambar atau kirim gambar dengan caption ya~ 💕`
         )
     }
@@ -650,7 +650,7 @@ async function handler(m, { sock }) {
                 image: resultBuffer,
                 caption:
                     `✨ *DONE!* ✨\n\n` +
-                    `💕 Gambarnya sudah いつき～なかの✨ edit~\n` +
+                    `💕 Gambarnya sudah AKSZYN edit~\n` +
                     `> Engine: ${source} 🌟`
             },
             { quoted: m }

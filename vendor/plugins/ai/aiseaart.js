@@ -4,7 +4,7 @@ const pluginConfig = {
     name: "aiseaart",
     alias: [],
     category: "ai",
-    description: "Endpoint いつき～なかの✨ - Seaart (/api/v1/ai/seaart). [VIP Silver]",
+    description: "Endpoint AKSZYN - Seaart (/api/v1/ai/seaart). [VIP Silver]",
     usage: ".aiseaart <action> [limit=... prompt=... q=...]",
     example: ".aiseaart contoh",
     isOwner: false,
@@ -20,7 +20,7 @@ const OPTS = {
     method: "GET",
     path: "/api/v1/ai/seaart",
     defaultKey: "action",
-    title: "いつき～なかの✨ - Seaart",
+    title: "AKSZYN - Seaart",
     usage: ".aiseaart <action> [limit=... prompt=... q=...]",
     example: ".aiseaart contoh"
 }

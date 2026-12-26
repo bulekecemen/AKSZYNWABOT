@@ -13,7 +13,7 @@ const pluginConfig = {
     category: 'search',
     description: 'Cari gambar Pinterest dalam bentuk grid Rich HTML yang bisa di-scroll',
     usage: '.pinsrich <query> [jumlah]',
-    example: '.pinsrich Itsuki 30',
+    example: '.pinsrich AKSZYN 30',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -399,10 +399,10 @@ async function handler(m, { sock }) {
     if (!raw) {
         return m.reply(
             '📌 *ᴘɪɴsʀɪᴄʜ* 🎤\n\n' +
-            '> いつき～なかの✨ butuh kata kunci dulu dong~ ✨\n\n' +
+            '> AKSZYN butuh kata kunci dulu dong~ ✨\n\n' +
             '> ' + prefix + 'pinsrich <query> [jumlah]\n\n' +
             '*ᴄᴏɴᴛᴏʜ:*\n' +
-            '> ' + prefix + 'pinsrich Itsuki\n' +
+            '> ' + prefix + 'pinsrich AKSZYN\n' +
             '> ' + prefix + 'pinsrich wallpaper pc 30'
         )
     }
@@ -496,7 +496,7 @@ try {
         return m.reply(
             '❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n' +
             '> ' + (error?.message || error) + '\n\n' +
-            '> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~'
+            '> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~'
         )
     }
 }

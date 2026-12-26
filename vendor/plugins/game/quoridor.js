@@ -725,7 +725,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ ɴɢɪʀɪᴍ ǫᴜᴏʀɪᴅᴏʀ*\n\n` +
             `> ${error?.message || 'Unknown error'}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~ 🧩`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~ 🧩`
         )
     }
 }

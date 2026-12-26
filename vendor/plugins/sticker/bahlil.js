@@ -21,7 +21,7 @@ const pluginConfig = {
 async function handler(m, { sock }) {
     const text = m.args.join(' ')
     if (!text) {
-        return m.reply(`🌸 *ʏᴀʜʜᴏᴏ! sᴛɪᴄᴋᴇʀ ʙᴀʜʟɪʟ* 🌸\n\n> Masukkan teks yang mau いつき～なかの✨ tulis di papan ya!\n\n\`Contoh: ${m.prefix}bahlil Halo Sayang!\``)
+        return m.reply(`🌸 *ʏᴀʜʜᴏᴏ! sᴛɪᴄᴋᴇʀ ʙᴀʜʟɪʟ* 🌸\n\n> Masukkan teks yang mau AKSZYN tulis di papan ya!\n\n\`Contoh: ${m.prefix}bahlil Halo Sayang!\``)
     }
     
     m.react('🕕')
@@ -80,7 +80,7 @@ async function handler(m, { sock }) {
         // Kirim sebagai stiker tanpa API luar
         await sock.sendImageAsSticker(m.chat, buffer, m, {
             packname: config.sticker.packname,
-            author: "Itsuki ✨"
+            author: "AKSZYN ✨"
         })
         
         m.react('✅')
@@ -88,7 +88,7 @@ async function handler(m, { sock }) {
     } catch (error) {
         console.error(error)
         m.react('❌')
-        m.reply(`❌ *ᴇʀʀᴏʀ*\n\n> Duh, panggungnya kacau! いつき～なかの✨ gagal ngerender stikernya secara lokal...`)
+        m.reply(`❌ *ᴇʀʀᴏʀ*\n\n> Duh, panggungnya kacau! AKSZYN gagal ngerender stikernya secara lokal...`)
     }
 }
 

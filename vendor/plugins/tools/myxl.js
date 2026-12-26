@@ -27,7 +27,7 @@ const sessions = new Map()
 
 function getContextInfo(title = '📡 *ᴍʏxʟ*', body = 'Info Kuota XL') {
     const saluranId = config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki'
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN'
     const ctx = {
         forwardingScore: 9999,
         isForwarded: true,

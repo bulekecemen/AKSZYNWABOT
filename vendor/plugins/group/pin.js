@@ -4,7 +4,7 @@ const pluginConfig = {
     name: 'pin',
     alias: ['pinmsg', 'pinpesan'],
     category: 'group',
-    description: 'Itsuki Pin Message System',
+    description: 'AKSZYN Pin Message System',
     usage: '.pin add/liat/send/del',
     example: '.pin add 24',
     isGroup: true,
@@ -45,7 +45,7 @@ async function handler(m, { sock }) {
     if (sub === 'add') {
         if (!m.quoted || !m.quoted.id) {
             return m.reply(
-                `🎤✨ *いつき～なかの✨ bilang...*\n\n` +
+                `🎤✨ *AKSZYN bilang...*\n\n` +
                 `> "Kalau mau aku simpan kenangan ini... reply dulu ya~ 💖"\n\n` +
                 `📌 Gunakan:\n${prefix}pin add`
             )
@@ -100,7 +100,7 @@ async function handler(m, { sock }) {
             )
         }
 
-        let teks = `🌸 *Itsuki Pin List* 🌸\n\n`
+        let teks = `🌸 *AKSZYN Pin List* 🌸\n\n`
 
         pins.forEach((p, i) => {
             let short = p.fullText || ''
@@ -123,7 +123,7 @@ async function handler(m, { sock }) {
     if (sub === 'send') {
         if (!args[1]) {
             return m.reply(
-                `⚠️ *いつき～なかの✨ bingung...*\n\n` +
+                `⚠️ *AKSZYN bingung...*\n\n` +
                 `> "Kamu mau aku kirim yang mana? bilang nomor ya~ 💭"\n\n` +
                 `Contoh: ${prefix}pin send 1`
             )
@@ -144,7 +144,7 @@ async function handler(m, { sock }) {
             text:
                 `🌟 *PIN #${index + 1}*\n\n` +
                 `${p.fullText}\n\n` +
-                `💫 *Disimpan oleh いつき～なかの✨*`
+                `💫 *Disimpan oleh AKSZYN*`
         }, { quoted: m })
     }
 
@@ -210,7 +210,7 @@ async function handler(m, { sock }) {
 
     // ================= DEFAULT =================
     return m.reply(
-        `🎤✨ *Itsuki Pin System* ✨\n\n` +
+        `🎤✨ *AKSZYN Pin System* ✨\n\n` +
         `💖 ${prefix}pin add (reply pesan)\n` +
         `💖 ${prefix}pin liat\n` +
         `💖 ${prefix}pin send 1\n` +

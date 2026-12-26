@@ -1,7 +1,7 @@
 /**
  * Sumber asli : Fake TikTok DM (ESM)
  * Scraper asli: @zenaveline/scraper
- * Penyesuaian : by Sea — untuk Itsuki Bot
+ * Penyesuaian : by Sea — untuk AKSZYN Bot
  */
 
 const fs = require('fs')

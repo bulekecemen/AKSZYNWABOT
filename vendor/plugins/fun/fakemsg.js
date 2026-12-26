@@ -1,5 +1,5 @@
 /**
- * ✦ Itsuki — Fake Message
+ * ✦ AKSZYN — Fake Message
  * ✦ Category: Owner
  */
 
@@ -11,7 +11,7 @@ const pluginConfig = {
     category: 'owner',
     description: 'Fake status-styled message — reply pesan + teks pengganti',
     usage: '.fakemsg <teks baru> (reply pesan)',
-    example: '.fakemsg いつき～なかの✨ sayang Senpai~',
+    example: '.fakemsg AKSZYN sayang Senpai~',
     isOwner: true,
     isPremium: false,
     isGroup: true,

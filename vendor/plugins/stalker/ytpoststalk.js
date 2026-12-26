@@ -80,7 +80,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}ytpoststalk https://www.youtube.com/post/Ugkx...\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ stalk info post, gak download lampiran apapun~ 🌸`
+            `> 💖 AKSZYN stalk info post, gak download lampiran apapun~ 🌸`
         )
     }
 
@@ -100,7 +100,7 @@ async function handler(m, { sock }) {
         const data = extractJsonVar(res.data, 'ytInitialData')
         if (!data) {
             m.react('❌')
-            return m.reply(`『 💔 』\n> いつき～なかの✨ gagal parsing halaman post~\n> Coba lagi nanti ya~ 🌸`)
+            return m.reply(`『 💔 』\n> AKSZYN gagal parsing halaman post~\n> Coba lagi nanti ya~ 🌸`)
         }
 
         const postRenderers = deepFind(data, 'backstagePostRenderer')
@@ -163,9 +163,9 @@ async function handler(m, { sock }) {
             `└─────────────────\n` +
             pollInfo +
             `\n✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨\n` +
-            `> 「 *いつき～なかの✨* 」\n` +
-            `> いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+            `🌸 *AKSZYN Bot* ✨\n` +
+            `> 「 *AKSZYN* 」\n` +
+            `> AKSZYN selalu ada buat kamu~ 💖⭐`
 
         m.react('✅')
         await m.reply(caption)
@@ -175,7 +175,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${error.message || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

@@ -1,7 +1,7 @@
 /**
  * Sumber asli : codesnap — Maker
  * API asli    : global.APIs.faa /faa/codesnap
- * Penyesuaian : by Sea — untuk Itsuki Bot
+ * Penyesuaian : by Sea — untuk AKSZYN Bot
  */
 
 const pluginConfig = {

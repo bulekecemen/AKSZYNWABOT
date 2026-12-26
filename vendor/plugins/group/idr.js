@@ -448,7 +448,7 @@ async function handler(m, { sock }) {
     if (!/^\d{4,12}$/.test(id)) {
         return m.reply(
             `🎮 *ɪᴅ ʀᴏᴏᴍ ᴍʟ* ⚔️\n\n` +
-            `> いつき～なかの✨ butuh ID Room-nya dulu ya~ 💕\n` +
+            `> AKSZYN butuh ID Room-nya dulu ya~ 💕\n` +
             `> Format: \`${m.prefix}idr <id room> [password]\`\n` +
             `> Contoh: \`${m.prefix}idr 968859\`\n` +
             `> Pakai password: \`${m.prefix}idr 968859 mabar\``
@@ -473,7 +473,7 @@ async function handler(m, { sock }) {
                 ? `┊ 🔑 ᴘᴀssᴡᴏʀᴅ: *${pass}*\n`
                 : `┊ 🔓 ᴘᴀssᴡᴏʀᴅ: _tanpa password_\n`) +
             `╰┈┈┈┈┈┈┈┈⬡\n\n` +
-            `> Ayo gabung mabar, いつき～なかの✨ tungguin di room~ 🌸✨\n` +
+            `> Ayo gabung mabar, AKSZYN tungguin di room~ 🌸✨\n` +
             `> Ketuk tombol di bawah buat salin ya~ 💖`
 
         const mkBtn = (label, value) => ({
@@ -524,7 +524,7 @@ async function handler(m, { sock }) {
                         interactiveMessage: {
                             header,
                             body: { text: body },
-                            footer: { text: '© Itsuki Bot • ketuk tombol untuk copy' },
+                            footer: { text: '© AKSZYN Bot • ketuk tombol untuk copy' },
                             nativeFlowMessage: {
                                 buttons,
                                 messageParamsJson: ''

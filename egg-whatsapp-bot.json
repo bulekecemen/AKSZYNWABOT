@@ -1,12 +1,12 @@
 {
-    "_comment": "Egg untuk bot WhatsApp Itsu Lite (Baileys). Impor lewat Admin Panel > Nests > Import Egg.",
+    "_comment": "Egg untuk bot WhatsApp AKSZYN (Baileys). Impor lewat Admin Panel > Nests > Import Egg.",
     "meta": {
         "version": "PTDL_v2",
         "update_url": null
     },
     "exported_at": "2026-12-25T00:00:00+00:00",
-    "name": "WhatsApp Bot (Baileys)",
-    "author": "itsu-lite@example.com",
+    "name": "AKSZYN WhatsApp Bot (Baileys)",
+    "author": "AKSZYN",
     "description": "Bot WhatsApp berbasis @whiskeysockets/baileys dengan 1.401 perintah plugin (46 bawaan + 1.355 pindahan). Plugin bisa dimatikan/diaktifkan tanpa hapus file lewat perintah owner .plugin on/off.\n\nFitur: manajemen grup, RPG, game, AI, canvas, downloader, sticker, tools, dan lainnya.\n\nInstalasi mengambil kode dari GIT_ADDRESS (sudah diisi repo bot) atau memakai file yang diupload lewat File Manager, lalu menjalankan npm install (butuh internet, sekitar 800 MB).\n\nSetelah server jalan, scan QR di console atau isi PAIRING_NUMBER untuk kode pairing. Jika PAIRING_NUMBER kosong, nilai dari config.js yang dipakai. Sesi tersimpan di folder AUTH_DIR.",
     "features": null,
     "docker_images": {
@@ -73,7 +73,7 @@
             "name": "Nama Bot",
             "description": "Nama bot di menu dan info.",
             "env_variable": "BOT_NAME",
-            "default_value": "Itsu Lite",
+            "default_value": "AKSZYN",
             "user_viewable": true,
             "user_editable": true,
             "rules": "required|string|max:40",
@@ -103,7 +103,7 @@
             "name": "Nama Owner",
             "description": "Nama owner untuk menu dan plugin pindahan. Kosong = pakai nilai di config.js.",
             "env_variable": "OWNER_NAME",
-            "default_value": "",
+            "default_value": "AKSZYN",
             "user_viewable": true,
             "user_editable": true,
             "rules": "nullable|string|max:40",

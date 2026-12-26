@@ -443,7 +443,7 @@ async function handler(m, { sock }) {
                 `⏱️ *Durasi:* ${duration}\n` +
                 `🔗 *URL:* ${targetUrl}\n` +
                 (info?.resolusi ? `📺 *Resolusi:* ${info.resolusi}p\n` : '') +
-                `\n_via Itsuki Bot_`
+                `\n_via AKSZYN Bot_`
 
             await sock.sendMessage(m.chat, {
                 image: { url: thumb },
@@ -473,7 +473,7 @@ async function handler(m, { sock }) {
             const buffer = await remuxVideoBuffer(rawBuffer)
             await sock.sendMessage(m.chat, {
                 video: buffer,
-                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via Itsuki Bot_`,
+                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via AKSZYN Bot_`,
                 mimetype: 'video/mp4'
             }, { quoted: m })
             return m.react('✅')
@@ -490,7 +490,7 @@ async function handler(m, { sock }) {
             const buffer = await remuxVideoBuffer(rawBuffer)
             await sock.sendMessage(m.chat, {
                 video: buffer,
-                caption: `🎬 *${title}*\n\n_via Itsuki Bot_`,
+                caption: `🎬 *${title}*\n\n_via AKSZYN Bot_`,
                 mimetype: 'video/mp4'
             }, { quoted: m })
             return m.react('✅')
@@ -519,7 +519,7 @@ async function handler(m, { sock }) {
             const buffer = await remuxVideoBuffer(rawBuffer)
             await sock.sendMessage(m.chat, {
                 video: buffer,
-                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via Itsuki Bot_`,
+                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via AKSZYN Bot_`,
                 mimetype: 'video/mp4'
             }, { quoted: m })
             return m.react('✅')
@@ -548,7 +548,7 @@ async function handler(m, { sock }) {
             const buffer = await remuxVideoBuffer(rawBuffer)
             await sock.sendMessage(m.chat, {
                 video: buffer,
-                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via Itsuki Bot_`,
+                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via AKSZYN Bot_`,
                 mimetype: 'video/mp4'
             }, { quoted: m })
             return m.react('✅')
@@ -577,7 +577,7 @@ async function handler(m, { sock }) {
             const buffer = await remuxVideoBuffer(rawBuffer)
             await sock.sendMessage(m.chat, {
                 video: buffer,
-                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via Itsuki Bot_`,
+                caption: `🎬 *${title || 'YouTube Video'}*\n\n_via AKSZYN Bot_`,
                 mimetype: 'video/mp4'
             }, { quoted: m })
             m.react('✅')

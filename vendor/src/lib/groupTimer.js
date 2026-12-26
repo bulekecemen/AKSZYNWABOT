@@ -23,7 +23,7 @@ const ACTIONS = {
             `> Grupnya udah \`terbuka\` dari tadi, ya~\n` +
             `> Semua member udah bisa kirim pesan 🌸`,
         doneTitle: `🔓 *ɢʀᴜᴘ ᴅɪʙᴜᴋᴀ~* 🎤✨`,
-        doneBody: n => `Waktunya udah habis, いつき～なかの✨ buka grupnya sesuai timer @${n}, ya~`,
+        doneBody: n => `Waktunya udah habis, AKSZYN buka grupnya sesuai timer @${n}, ya~`,
         doneAfter: `Sekarang kalian udah bisa chat lagi 💖`
     },
     close: {
@@ -37,7 +37,7 @@ const ACTIONS = {
             `> Grupnya udah \`tertutup\` dari tadi, ya~\n` +
             `> Cuma admin yang bisa kirim pesan 🌸`,
         doneTitle: `🔒 *ɢʀᴜᴘ ᴅɪᴛᴜᴛᴜᴘ~* 🎤✨`,
-        doneBody: n => `Waktunya udah habis, いつき～なかの✨ tutup grupnya sesuai timer @${n}, ya~`,
+        doneBody: n => `Waktunya udah habis, AKSZYN tutup grupnya sesuai timer @${n}, ya~`,
         doneAfter: `Sekarang cuma admin yang bisa chat 💖`
     }
 };
@@ -152,7 +152,7 @@ async function execute(key, t) {
                     await sock.sendMessage(t.chat, {
                         text:
                             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
-                            `> いつき～なかの✨ gagal ${A.verb} grup otomatis.\n` +
+                            `> AKSZYN gagal ${A.verb} grup otomatis.\n` +
                             `> _${msg}_\n\n` +
                             `Gomen ne~ ${A.verb} manual pakai \`${A.manual}\` dulu ya 🌸`
                     });
@@ -180,7 +180,7 @@ async function execute(key, t) {
                 `${A.doneTitle}\n\n` +
                 `> ${A.doneBody(senderNum)}\n` +
                 `> ${A.doneAfter}` +
-                (late > 60000 ? `\n\n> _Telat ${formatDuration(late)} karena いつき～なかの✨ sempet offline, gomen ne~_` : ``),
+                (late > 60000 ? `\n\n> _Telat ${formatDuration(late)} karena AKSZYN sempet offline, gomen ne~_` : ``),
             mentions: t.by ? [t.by] : []
         });
     } catch (e) {
@@ -227,14 +227,14 @@ async function runCommand(action, m, ctx) {
                 await m.reply(
                     `⚠️ *ᴀɪ ʙɪɴɢᴜɴɢ ɴɪʜ~* 🎤\n\n` +
                     `> Gak ada timer ${A.verb} grup yang lagi jalan, ya~\n` +
-                    `> いつき～なかの✨ gak nemu apa-apa yang perlu dibatalin 🌸`
+                    `> AKSZYN gak nemu apa-apa yang perlu dibatalin 🌸`
                 );
                 return;
             }
             await m.react('✅');
             await m.reply(
                 `✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n` +
-                `> Timer ${A.verb} grup udah いつき～なかの✨ batalin, ya~ 💖`
+                `> Timer ${A.verb} grup udah AKSZYN batalin, ya~ 💖`
             );
             return;
         }
@@ -251,7 +251,7 @@ async function runCommand(action, m, ctx) {
             const rem = Math.max(0, t.endAt - Date.now());
             await m.reply(
                 `⏳ *sᴛᴀᴛᴜs ᴛɪᴍᴇʀ* 🎤\n\n` +
-                `> Grup bakal いつき～なかの✨ ${A.verb} dalam *${formatDuration(Math.ceil(rem / 1000) * 1000)}* lagi, ya~ 💖`
+                `> Grup bakal AKSZYN ${A.verb} dalam *${formatDuration(Math.ceil(rem / 1000) * 1000)}* lagi, ya~ 💖`
             );
             return;
         }
@@ -283,7 +283,7 @@ async function runCommand(action, m, ctx) {
         if (ms > MAX_MS) {
             await m.reply(
                 `⚠️ *ᴀɪ ʙɪɴɢᴜɴɢ ɴɪʜ~* 🎤\n\n` +
-                `> Maksimal \`7 hari\` aja ya, kelamaan nanti いつき～なかの✨ lupa~ 🌸`
+                `> Maksimal \`7 hari\` aja ya, kelamaan nanti AKSZYN lupa~ 🌸`
             );
             return;
         }
@@ -306,8 +306,8 @@ async function runCommand(action, m, ctx) {
         await m.react('✅');
         await m.reply(
             `✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n` +
-            `> @${senderNum} nyetel timer, grup bakal いつき～なかの✨ ${A.verb} dalam *${formatDuration(ms)}* ya~ 💖` +
-            (replaced ? `\n> _Timer sebelumnya いつき～なかの✨ ganti_` : ``) +
+            `> @${senderNum} nyetel timer, grup bakal AKSZYN ${A.verb} dalam *${formatDuration(ms)}* ya~ 💖` +
+            (replaced ? `\n> _Timer sebelumnya AKSZYN ganti_` : ``) +
             `\n\n╭┈┈⬡「 🎀 ᴘᴇsᴀɴ ᴅᴀʀɪ ᴀɪ 」\n` +
             `┊ Timer tetap jalan walau bot restart~\n` +
             `┊ Cek sisa: \`${prefix}${A.cmd} status\`\n` +
@@ -323,7 +323,7 @@ async function runCommand(action, m, ctx) {
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> Gagal nyetel timer ${A.verb} grup.\n` +
             `> _${error.message}_\n\n` +
-            `Gomen ne~ coba lagi ya, いつき～なかの✨ tungguin 🌸`
+            `Gomen ne~ coba lagi ya, AKSZYN tungguin 🌸`
         );
     }
 }

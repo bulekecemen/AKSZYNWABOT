@@ -476,7 +476,7 @@ sock.ws.on("CB:message", (node) => {
 
     n && config.setBotNumber(n)
 
-    colors.logger.info('bot', `${config.bot?.name || 'Itsuki'} (${n || '?'}) · WA v${version.join('.')}`)
+    colors.logger.info('bot', `${config.bot?.name || 'AKSZYN'} (${n || '?'}) · WA v${version.join('.')}`)
 
     setTimeout(async () => {
       try {
@@ -627,11 +627,11 @@ sock.ws.on("CB:message", (node) => {
           const saluranId =
             config.saluran?.id || "https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w";
           const saluranName =
-            config.saluran?.name || config.bot?.name || "Itsuki";
+            config.saluran?.name || config.bot?.name || "AKSZYN";
 
           const welcomeText =
             `🌸 *ʜᴀɪ~ sᴀʟᴀᴍ ᴋᴇɴᴀʟ!*\n\n` +
-            `Aku *${config.bot?.name || "Itsuki"}* nee~~ ⭐\n\n` +
+            `Aku *${config.bot?.name || "AKSZYN"}* nee~~ ⭐\n\n` +
             `Makasih banyak ya udah ngundang aku ke *${groupName}*! Seneng banget~ 💕\n` +
             `Yang ngundang aku ${inviterMention}, arigatou~ ✨\n\n` +
             `╭┈┈⬡「 📋 *ɪɴꜰᴏ* 」\n` +

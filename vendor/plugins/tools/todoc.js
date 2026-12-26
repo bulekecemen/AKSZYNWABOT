@@ -91,7 +91,7 @@ async function handler(m, { sock }) {
 
         } else {
             // fallback terakhir
-            fileName = `ItsukiNakano_${Date.now()}.${ext}`
+            fileName = `AKSZYN_${Date.now()}.${ext}`
         }
 
         // ===== KIRIM =====

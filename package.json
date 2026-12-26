@@ -1,8 +1,8 @@
 {
-  "name": "wa-bot-baileys",
+  "name": "akszyn-wabot",
   "version": "3.0.0",
   "private": true,
-  "description": "Bot WhatsApp berbasis plugin dengan @whiskeysockets/baileys",
+  "description": "AKSZYN WhatsApp Bot berbasis plugin dengan @whiskeysockets/baileys",
   "type": "module",
   "main": "index.js",
   "scripts": {

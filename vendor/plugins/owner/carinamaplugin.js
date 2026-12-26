@@ -70,14 +70,14 @@ async function handler(m, { sock }) {
 
     if (!keyword) {
         return m.reply(
-            `⭐ *Itsuki - Cari Nama Plugin*\n\n` +
+            `⭐ *AKSZYN - Cari Nama Plugin*\n\n` +
             `Fufu~ Kasih keyword-nya dulu ya senpai~\n` +
-            `Biar いつき～なかの✨ bisa bantu cariin nama file plugin-nya ♡\n\n` +
+            `Biar AKSZYN bisa bantu cariin nama file plugin-nya ♡\n\n` +
             `*Cara pakai:*\n` +
             `*.cnp <nama command atau alias>*\n\n` +
             `_Contoh: .cnp rvoown_\n` +
             `_Contoh: .cnp sticker_\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
     }
 
@@ -112,15 +112,15 @@ async function handler(m, { sock }) {
         if (matches.length === 0) {
             m.react('❌')
             return m.reply(
-                `⭐ *Itsuki - Cari Nama Plugin*\n\n` +
+                `⭐ *AKSZYN - Cari Nama Plugin*\n\n` +
                 `Muu~ Gak ketemu plugin dengan keyword *"${keyword}"* senpai~\n` +
                 `Mungkin nama atau alias-nya beda~ Coba keyword lain ya ♡\n\n` +
-                `> _"いつき～なかの✨ loves you~!"_ ⭐`
+                `> _"AKSZYN loves you~!"_ ⭐`
             )
         }
 
-        let text = `⭐ *Itsuki - Hasil Cari Plugin*\n\n`
-        text += `Fufu~ いつき～なかの✨ ketemu *${matches.length}* plugin untuk keyword *"${keyword}"*~\n`
+        let text = `⭐ *AKSZYN - Hasil Cari Plugin*\n\n`
+        text += `Fufu~ AKSZYN ketemu *${matches.length}* plugin untuk keyword *"${keyword}"*~\n`
         text += `Ini dia info lengkapnya senpai ♡\n\n`
 
         for (let i = 0; i < matches.length; i++) {
@@ -155,7 +155,7 @@ async function handler(m, { sock }) {
         }
 
         text += `_Ditemukan ${matches.length} plugin ~ Semoga membantu senpai!_\n\n`
-        text += `> _"Tidak ada yang tersembunyi dari いつき～なかの✨~"_ ⭐`
+        text += `> _"Tidak ada yang tersembunyi dari AKSZYN~"_ ⭐`
 
         m.react('💛')
         await sock.sendMessage(m.chat, { text }, { quoted: m })
@@ -164,11 +164,11 @@ async function handler(m, { sock }) {
         console.log('[cnp] error:', error.message)
         m.react('❌')
         m.reply(
-            `❌ *Itsuki Sedih...*\n\n` +
-            `Muu~ いつき～なかの✨ gagal cariin plugin-nya senpai~\n` +
+            `❌ *AKSZYN Sedih...*\n\n` +
+            `Muu~ AKSZYN gagal cariin plugin-nya senpai~\n` +
             `Ada yang salah nih ♡\n\n` +
             `*Error:* _${error.message}_\n\n` +
-            `> _"いつき～なかの✨ loves you~!"_ ⭐`
+            `> _"AKSZYN loves you~!"_ ⭐`
         )
     }
 }

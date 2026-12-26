@@ -62,7 +62,7 @@ async function fetchArticleText(url) {
 
 // ── Panggil AI buat rangkum ───────────────────────────────────────────────────
 async function callAI(content, sourceType) {
-    const prompt = `Kamu adalah Itsuki, Assistent cerdas yang bisa merangkum konten dengan baik~
+    const prompt = `Kamu adalah AKSZYN, Assistent cerdas yang bisa merangkum konten dengan baik~
 
 Rangkum ${sourceType} berikut dalam format yang menarik:
 - 📌 Topik utama (1 kalimat)
@@ -125,7 +125,7 @@ async function handler(m, { sock }) {
             sourceType = 'artikel'
             sourceInfo = `🔗 *URL:* ${url}`
 
-            await m.reply(`🌐 *Mengambil konten artikel...*\n\n> Sabar ya~ いつき～なかの✨ lagi baca artikelnya dulu! 💖`)
+            await m.reply(`🌐 *Mengambil konten artikel...*\n\n> Sabar ya~ AKSZYN lagi baca artikelnya dulu! 💖`)
 
             try {
                 content = await fetchArticleText(url)
@@ -151,7 +151,7 @@ async function handler(m, { sock }) {
             if (!quotedText || quotedText.length < 50) {
                 return m.reply(
                     `⚠️ *Pesan yang di-reply terlalu pendek~*\n\n` +
-                    `> Minimal 50 karakter biar いつき～なかの✨ bisa rangkum dengan baik~`
+                    `> Minimal 50 karakter biar AKSZYN bisa rangkum dengan baik~`
                 )
             }
             content    = quotedText
@@ -167,7 +167,7 @@ async function handler(m, { sock }) {
             if (content.length < 50) {
                 return m.reply(
                     `⚠️ *Teks terlalu pendek~*\n\n` +
-                    `> Minimal 50 karakter biar いつき～なかの✨ bisa rangkum dengan baik~\n` +
+                    `> Minimal 50 karakter biar AKSZYN bisa rangkum dengan baik~\n` +
                     `> Atau kirim URL artikel~`
                 )
             }
@@ -181,7 +181,7 @@ async function handler(m, { sock }) {
             `📝 *ʀᴀɴɢᴋᴜᴍᴀɴ ᴀɪ*\n` +
             `${sourceInfo}\n\n` +
             `${result}\n\n` +
-            `> ✨ *Dirangkum oleh Itsuki~ 💖*`
+            `> ✨ *Dirangkum oleh AKSZYN~ 💖*`
         )
 
     } catch (err) {

@@ -308,7 +308,7 @@ async function renderHeaderVideo(srcBuf, outFile, botName) {
     let bgImg = null
     try { bgImg = await loadImage(srcBuf) } catch { }
 
-    const BOT = String(botName || 'Itsuki').toUpperCase()
+    const BOT = String(botName || 'AKSZYN').toUpperCase()
     const canvas = createCanvas(HEADER_W, HEADER_H)
     const x = canvas.getContext('2d')
     const scene = createHeaderScene({
@@ -412,7 +412,7 @@ async function getHeaderVideoUrl(srcUrl, botName) {
 async function handler(m, { sock, config: botConfig }) {
     const db        = getDatabase()
     const ownerType = db.setting('ownerType') || 1
-    const botName   = botConfig.bot?.name || 'Itsuki'
+    const botName   = botConfig.bot?.name || 'AKSZYN'
 
     function getOwnerName(cleanNumber) {
         const names  = db.setting('ownerNames') || {}

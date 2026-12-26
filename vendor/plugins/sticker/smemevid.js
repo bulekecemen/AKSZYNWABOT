@@ -145,7 +145,7 @@ function buildWatermarkLayer(size, customLeft = null) {
     ctx.textBaseline  = 'bottom'
 
     const leftText  = customLeft || 'SeaPRST || Died100'
-    const rightText = 'Itsuki Bot'
+    const rightText = 'AKSZYN Bot'
     const rightW    = ctx.measureText(rightText).width
 
     ctx.shadowColor   = 'rgba(0,0,0,0.9)'
@@ -257,7 +257,7 @@ async function handler(m, { sock }) {
         const stickerConfig = config.sticker || {}
 
         await sock.sendVideoAsSticker(m.chat, outputVideo, m, {
-            packname: stickerConfig.packname || '💖 Itsuki Bot 💖',
+            packname: stickerConfig.packname || '💖 AKSZYN Bot 💖',
             author:   stickerConfig.author   || 'B-Komachi Production'
         })
 

@@ -28,12 +28,12 @@ const pluginConfig = {
 const GOODBYE_BUTTON_TEXTS = [
     '★ Mata ne~ ☆',
     '🌙 Sampai Jumpa Lagi~ ☆',
-    '🌸 Sayonara, Bintang いつき～なかの✨~ ★',
-    '💫 いつき～なかの✨ Bakal Kangen~ 🤍',
+    '🌸 Sayonara, Bintang AKSZYN~ ★',
+    '💫 AKSZYN Bakal Kangen~ 🤍',
     '🎐 Jaa ne, Hati-hati~ ☆',
     '✨ Semoga Kita Ketemu Lagi~ ★',
     '🤍 Makasih Udah Mampir~ ☆',
-    '👋 Dadah dari いつき～なかの✨~ ★'
+    '👋 Dadah dari AKSZYN~ ★'
 ]
 
 function randomButtonText() {
@@ -54,27 +54,27 @@ function buildGoodbyeMessage(participant, groupName, memberCount, customMsg = nu
     const quotes = [
         `Cinta itu... bukan hanya soal bertemu. Tapi juga soal melepaskan dengan ikhlas ☆ 🤍`,
         `Setiap perpisahan menyimpan kenangan yang tak akan pudar, seperti cahaya bintang~ ✨`,
-        `いつき～なかの✨ selalu percaya... orang baik akan selalu menemukan jalannya kembali ☆ 🌸`,
+        `AKSZYN selalu percaya... orang baik akan selalu menemukan jalannya kembali ☆ 🌸`,
         `Walau kamu pergi, cahayamu tetap bersinar di hati kami, minna 💫 ☆`,
         `Ini bukan akhir. Ini hanya jeda sebelum bintang kita bertemu lagi~ 🌙`,
         `Love itu nyata. Dan salah satu buktinya adalah kenangan bersamamu ☆ 🤍`
     ]
 
     const headers = [
-`☆ Minna... dengerin いつき～なかの✨ sebentar~ 🌙
+`☆ Minna... dengerin AKSZYN sebentar~ 🌙
 Hari ini, satu bintang dari grup kita berpindah langit.
 Tapi cahayanya... nggak akan pernah padam. ☆`,
 
 `★ Nee, minna-san... 💫
-Ada yang pergi hari ini. Hati いつき～なかの✨ sedikit sedih~
-Tapi いつき～なかの✨ percaya, ini bukan perpisahan yang sesungguhnya ☆`,
+Ada yang pergi hari ini. Hati AKSZYN sedikit sedih~
+Tapi AKSZYN percaya, ini bukan perpisahan yang sesungguhnya ☆`,
 
-`☆ Minna, いつき～なかの✨ mau bilang sesuatu~ 🌸
+`☆ Minna, AKSZYN mau bilang sesuatu~ 🌸
 Setiap orang yang masuk ke hidup kita adalah anugerah ★
 Dan hari ini, kita melepas salah satu dari mereka dengan penuh cinta~`,
 
 `★ Nee nee, minna-san! ✨
-いつき～なかの✨ selalu bilang... love itu yang terpenting ☆
+AKSZYN selalu bilang... love itu yang terpenting ☆
 Dan hari ini, kita kirimkan love kita buat yang akan pergi~ 🤍`
     ]
 
@@ -103,10 +103,10 @@ ${header}
         .format('DD/MM/YYYY')}
 ╰──────────────────────✦
 
-💌 *Pesan dari いつき～なかの✨~*
+💌 *Pesan dari AKSZYN~*
 「 ${quote} 」
 
-☆ _Mata ne, bintangku. いつき～なかの✨ akan selalu ingat kamu~_ ★
+☆ _Mata ne, bintangku. AKSZYN akan selalu ingat kamu~_ ★
 `
 }
 
@@ -176,7 +176,7 @@ async function sendGoodbyeMessage(sock, groupJid, participant, groupMeta) {
                         image: { url: ppUrl },
                         title: `★ Mata ne, ${userName}~`,
                         body: `Makasih udah jadi bagian dari ${groupName} ☆`,
-                        footer: `いつき～なかの✨ akan selalu ingat kamu~ ★`,
+                        footer: `AKSZYN akan selalu ingat kamu~ ★`,
                         buttons: [
                             {
                                 name: 'quick_reply',
@@ -224,7 +224,7 @@ async function sendGoodbyeMessage(sock, groupJid, participant, groupMeta) {
                     forwardingScore: 9,
                     forwardedNewsletterMessageInfo: {
                         newsletterJid: config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w',
-                        newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                        newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                         serverMessageId: Math.floor(Math.random() * 1000000)
                     }
                 }
@@ -351,7 +351,7 @@ async function sendGoodbyeMessage(sock, groupJid, participant, groupMeta) {
                                 }
                             },
                             body: { text },
-                            footer: { text: config.bot?.name || 'Itsuki' },
+                            footer: { text: config.bot?.name || 'AKSZYN' },
                             contextInfo: {
                                 mentionedJid: [realParticipant],
                                 isForwarded: true,
@@ -406,7 +406,7 @@ async function sendGoodbyeMessage(sock, groupJid, participant, groupMeta) {
                                     text: text
                                 }),
                                 footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                                    text: config.bot?.name || 'Itsuki'
+                                    text: config.bot?.name || 'AKSZYN'
                                 }),
                                 header: proto.Message.InteractiveMessage.Header.fromObject({
                                     hasMediaAttachment: !!headerMedia,
@@ -514,7 +514,7 @@ async function handler(m, { sock }) {
             m.react('✅')
             return m.reply(
                 `★ *ɢᴏᴏᴅʙʏᴇ ɢʟᴏʙᴀʟ ᴏɴ* ☆\n\n` +
-                `> ✨ いつき～なかの✨ udah aktifkan Goodbye di *${count}* grup! ★\n` +
+                `> ✨ AKSZYN udah aktifkan Goodbye di *${count}* grup! ★\n` +
                 `> Semua perpisahan akan selalu berkesan~ 🌸`
             )
         } catch (err) {
@@ -543,7 +543,7 @@ async function handler(m, { sock }) {
             m.react('✅')
             return m.reply(
                 `★ *ɢᴏᴏᴅʙʏᴇ ɢʟᴏʙᴀʟ ᴏꜰꜰ* ☆\n\n` +
-                `> 🌙 いつき～なかの✨ udah nonaktifkan Goodbye di *${count}* grup~\n` +
+                `> 🌙 AKSZYN udah nonaktifkan Goodbye di *${count}* grup~\n` +
                 `> Tapi kenangan tetap ada ya, minna 🤍`
             )
         } catch (err) {
@@ -565,7 +565,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `★ *ɢᴏᴏᴅʙʏᴇ ᴀᴋᴛɪꜰ~* ☆\n\n` +
             `> ✨ Goodbye message udah hidup! ★\n` +
-            `> Setiap perpisahan akan penuh cinta dari いつき～なかの✨~ 🌸\n\n` +
+            `> Setiap perpisahan akan penuh cinta dari AKSZYN~ 🌸\n\n` +
             `_Gunakan \`${m.prefix}setgoodbye\` untuk custom pesan ya!_`
         )
     }
@@ -582,7 +582,7 @@ async function handler(m, { sock }) {
         db.setGroup(m.chat, { goodbye: false, leave: false })
         return m.reply(
             `★ *ɢᴏᴏᴅʙʏᴇ ɴᴏɴᴀᴋᴛɪꜰ~* ☆\n\n` +
-            `> 🌙 Goodbye message udah いつき～なかの✨ matiin~\n` +
+            `> 🌙 Goodbye message udah AKSZYN matiin~\n` +
             `> Member yang pergi nggak akan dapet pesan dulu ya 🤍`
         )
     }

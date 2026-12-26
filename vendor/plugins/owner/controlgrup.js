@@ -33,7 +33,7 @@ async function handler(m, { sock }) {
 
         if (!text) {
             return m.reply(
-`🌸 *Itsuki Control*
+`🌸 *AKSZYN Control*
 
 ╭┈┈⬡「 📖 CARA PAKAI 」
 ┃ .ctrlgc <id/index> <aksi>
@@ -71,7 +71,7 @@ async function handler(m, { sock }) {
         }
 
         const makeNotif = (msg) => {
-            return `🌸 *Itsuki Notification*\n\n╭┈┈⬡「 📢 INFO 」\n┃ Pesan dari owner:\n┃\n┃ "${msg}" 💌\n╰┈┈⬡`
+            return `🌸 *AKSZYN Notification*\n\n╭┈┈⬡「 📢 INFO 」\n┃ Pesan dari owner:\n┃\n┃ "${msg}" 💌\n╰┈┈⬡`
         }
 
         // ================= AKSI IGNORE =================

@@ -205,24 +205,24 @@ async function handler(m, { sock }) {
 
     if (!isVideo) {
         return m.reply(
-            `『 ✦ Itsuki ✦ 』\n` +
+            `『 ✦ AKSZYN ✦ 』\n` +
             `✦✦✦ ʙᴜʀɪᴋ ᴠɪᴅᴇᴏ ᴍᴀᴋᴇʀ ✦✦✦\n\n` +
-            `いつき～なかの✨ bakal bikin video-mu jadi burik dulu ya~ 🌸\n\n` +
+            `AKSZYN bakal bikin video-mu jadi burik dulu ya~ 🌸\n\n` +
             `╭┈┈⬡「 📋 ᴄᴀʀᴀ ᴘᴀᴋᴀɪ 」\n` +
             `┃ ◦ Reply video: \`${m.prefix}burikvid <level/resolusi>\`\n` +
-            `┃ ◦ Reply video yang dikirim sebagai dokumen? いつき～なかの✨ juga bisa~\n` +
+            `┃ ◦ Reply video yang dikirim sebagai dokumen? AKSZYN juga bisa~\n` +
             `┃ ◦ Level: \`ringan\` / \`sedang\` / \`parah\` (default: sedang)\n` +
             `┃ ◦ Atau resolusi custom: satu angka aja, contoh \`840\`\n` +
             `┃   (bukan format 840x840 ya, cukup \`${m.prefix}burikvid 840\`)\n` +
             `┃ ◦ Tambahin \`--doc\` / \`--dokumen\` / \`--dok\` di PALING AKHIR\n` +
-            `┃   biar hasilnya いつき～なかの✨ kirim sebagai dokumen, bukan video\n` +
+            `┃   biar hasilnya AKSZYN kirim sebagai dokumen, bukan video\n` +
             `┃ ◦ Fitur ini cuma buat NURUNIN kualitas. Mau HD-in? Pakai \`.hdvid\` ya\n` +
             `╰┈┈⬡\n\n` +
             `『 ᴄᴏɴᴛᴏʜ 』\n` +
             `✧ \`${m.prefix}burikvid parah\`\n` +
             `✧ \`${m.prefix}burikvid 840\`\n` +
             `✧ \`${m.prefix}burikvid parah --doc\`\n\n` +
-            `いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+            `AKSZYN selalu ada buat kamu~ 💖⭐`
         )
     }
 
@@ -231,13 +231,13 @@ async function handler(m, { sock }) {
 
     if (parsed.invalidFormat) {
         return m.reply(
-            `『 ✦ Itsuki ✦ 』\n` +
-            `✧ いつき～なかの✨ bingung sama formatnya nih~ 🌸\n\n` +
+            `『 ✦ AKSZYN ✦ 』\n` +
+            `✧ AKSZYN bingung sama formatnya nih~ 🌸\n\n` +
             `╭┈┈⬡\n` +
             `┃ Cukup satu angka aja ya, jangan format RESOLxRESOL\n` +
             `┃ Contoh yang bener: \`${m.prefix}burikvid 840\`\n` +
             `╰┈┈⬡\n\n` +
-            `Coba lagi ya, いつき～なかの✨ tunggu~ 💖`
+            `Coba lagi ya, AKSZYN tunggu~ 💖`
         )
     }
 
@@ -254,8 +254,8 @@ async function handler(m, { sock }) {
         if (!videoBuffer || videoBuffer.length === 0) {
             m.react('❌')
             return m.reply(
-                `『 ✦ Itsuki ✦ 』\n` +
-                `✧ いつき～なかの✨ gagal ngunduh videonya, maaf ya~ 🌸\n\n` +
+                `『 ✦ AKSZYN ✦ 』\n` +
+                `✧ AKSZYN gagal ngunduh videonya, maaf ya~ 🌸\n\n` +
                 `Coba kirim ulang atau reply videonya lagi ya 💖`
             )
         }
@@ -275,13 +275,13 @@ async function handler(m, { sock }) {
         await degradeVideo(sourcePath, outputPath, parsed.downscale, parsed.crf)
 
         const caption =
-            `『 ✦ Itsuki ✦ 』\n` +
-            `✧ Video-nya udah selesai いつき～なかの✨ burikin~ 🌸💖\n\n` +
+            `『 ✦ AKSZYN ✦ 』\n` +
+            `✧ Video-nya udah selesai AKSZYN burikin~ 🌸💖\n\n` +
             `╭┈┈⬡\n` +
             `┃ Level : ${parsed.label}\n` +
             `┃ Mode  : ${asDocument ? 'dokumen' : 'video'}\n` +
             `╰┈┈⬡\n\n` +
-            `Semoga suka sama hasilnya ya~ ⭐「いつき～なかの✨」`
+            `Semoga suka sama hasilnya ya~ ⭐「AKSZYN」`
 
         if (asDocument) {
             await sock.sendMessage(m.chat, {
@@ -304,8 +304,8 @@ async function handler(m, { sock }) {
 
         if (err.reason === 'upscale_rejected') {
             m.reply(
-                `『 ✦ Itsuki ✦ 』\n` +
-                `✧ Maaf, permintaannya いつき～なかの✨ tolak dulu ya~ 🌸\n\n` +
+                `『 ✦ AKSZYN ✦ 』\n` +
+                `✧ Maaf, permintaannya AKSZYN tolak dulu ya~ 🌸\n\n` +
                 `╭┈┈⬡\n` +
                 `┃ ${err.message}\n` +
                 `╰┈┈⬡\n\n` +
@@ -314,8 +314,8 @@ async function handler(m, { sock }) {
         } else {
             m.reply(
                 err.code === 'ENOENT' && /ff(mpeg|probe)/i.test(err.message)
-                    ? `『 ✦ Itsuki ✦ 』\n✧ いつき～なかの✨ gagal proses videonya~ 🌸\n\nPastikan \`ffmpeg\` terinstall di server ya, いつき～なかの✨ gak bisa kerja tanpa itu 💖`
-                    : `『 ✦ Itsuki ✦ 』\n✧ いつき～なかの✨ gagal proses videonya~ 🌸\n\n╭┈┈⬡\n┃ ${err.message.slice(-500)}\n╰┈┈⬡`
+                    ? `『 ✦ AKSZYN ✦ 』\n✧ AKSZYN gagal proses videonya~ 🌸\n\nPastikan \`ffmpeg\` terinstall di server ya, AKSZYN gak bisa kerja tanpa itu 💖`
+                    : `『 ✦ AKSZYN ✦ 』\n✧ AKSZYN gagal proses videonya~ 🌸\n\n╭┈┈⬡\n┃ ${err.message.slice(-500)}\n╰┈┈⬡`
             )
         }
     } finally {

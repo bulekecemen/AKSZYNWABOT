@@ -123,7 +123,7 @@ function validatePresetLink(link) {
     const ok = patterns.some((re) => re.test(link.trim()));
     return ok
         ? { valid: true }
-        : { valid: false, reason: 'Format link preset-nya gak いつき～なかの✨ kenal (dukung alight.link, alightcreative.com/am/share, Drive .xml, atau direct .xml).' };
+        : { valid: false, reason: 'Format link preset-nya gak AKSZYN kenal (dukung alight.link, alightcreative.com/am/share, Drive .xml, atau direct .xml).' };
 }
 
 function validateAudioLink(link) {
@@ -134,7 +134,7 @@ function validateAudioLink(link) {
         /^https?:\/\/.+\.(mp3|wav|m4a|ogg)(\?.*)?$/i,
     ];
     const ok = patterns.some((re) => re.test(link.trim()));
-    return ok ? { valid: true } : { valid: false, reason: 'Format link audio-nya gak いつき～なかの✨ kenal (dukung TikTok, Drive, atau direct mp3/wav/m4a/ogg).' };
+    return ok ? { valid: true } : { valid: false, reason: 'Format link audio-nya gak AKSZYN kenal (dukung TikTok, Drive, atau direct mp3/wav/m4a/ogg).' };
 }
 
 // ============================================================
@@ -369,7 +369,7 @@ async function renderAndSend({ page, sock, m, audioSource, renderOptions }) {
             buffer = await mergeAudioWithFfmpeg(buffer, audioBuffer, audioExt);
         } catch (err) {
             console.error('[amrender] gagal gabung audio:', err);
-            throw new Error(`Videonya udah jadi, tapi いつき～なかの✨ gagal masangin audio-nya :(\n${err.message}`);
+            throw new Error(`Videonya udah jadi, tapi AKSZYN gagal masangin audio-nya :(\n${err.message}`);
         }
     }
 
@@ -431,7 +431,7 @@ async function runQuickRender(job, sock) {
 
 function helpText() {
     return box('ᴀᴍ ʀᴇɴᴅᴇʀ', [
-        'いつき～なかの✨ bantuin render preset Alight Motion jadi MP4 yaa~ 🎀',
+        'AKSZYN bantuin render preset Alight Motion jadi MP4 yaa~ 🎀',
         '',
         '.amrender load <link> — mulai sesi',
         '.amrender media <index> — reply gambar/video buat isi slot',
@@ -507,7 +507,7 @@ async function handler(m, { sock }) {
             const lines = ['Preset-nya udah ke-load, Kak~ ✨'];
             if (projects && projects.length > 1) {
                 const active = (projects.find((p) => p.selected) || projects[0]).title;
-                lines.push(`Multi-project (${projects.length}), いつき～なかの✨ pakein "${active}"`);
+                lines.push(`Multi-project (${projects.length}), AKSZYN pakein "${active}"`);
             }
             if (slots && slots.length > 0) {
                 lines.push(`Slot media: ${slots.length}`);
@@ -620,7 +620,7 @@ async function handler(m, { sock }) {
         const session = state.sessions[key];
         if (!session) return reply(sock, m, box('ɢᴀɢᴀʟ', ['Gak ada sesi aktif, Kak.']));
         await killSession(key);
-        return reply(sock, m, box('ᴅɪʙᴀᴛᴀʟɪɴ', ['Sesi-nya udah いつき～なかの✨ batalin ya~']));
+        return reply(sock, m, box('ᴅɪʙᴀᴛᴀʟɪɴ', ['Sesi-nya udah AKSZYN batalin ya~']));
     }
 
     if (sub === 'go') {

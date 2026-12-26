@@ -137,7 +137,7 @@ async function handler(m, { sock }) {
                 `┃\n` +
                 `┃ 🔗 ${watchUrl}\n` +
                 `╰┈┈┈┈┈┈┈┈⬡\n\n` +
-                `Itsuki Nakano nemuin videonya, ne~! Ketik .ytmp4 buat download 🎤`
+                `AKSZYN nemuin videonya, ne~! Ketik .ytmp4 buat download 🎤`
             )
             return m.react('✅')
         }
@@ -186,7 +186,7 @@ async function handler(m, { sock }) {
 ┃ 📝 ${info.text || '(tanpa teks)'}
 ╰┈┈┈┈┈┈┈┈⬡
 
-_via Itsuki Bot_ ⭐`
+_via AKSZYN Bot_ ⭐`
 
             const messages = await Promise.all(
                 mediaList.map(async (content, index) => {
@@ -236,7 +236,7 @@ _via Itsuki Bot_ ⭐`
                 `┃\n` +
                 `┃ 🗳️ ᴛᴏᴛᴀʟ sᴜᴀʀᴀ: ${info.poll.total}\n` +
                 `╰┈┈┈┈┈┈┈┈⬡\n\n` +
-                `Yuk vote, Itsuki Nakano penasaran hasilnya~ 🎀`
+                `Yuk vote, AKSZYN penasaran hasilnya~ 🎀`
             )
             return m.react('✅')
         }
@@ -246,14 +246,14 @@ _via Itsuki Bot_ ⭐`
             `┃ 👤 ${info.author}\n` +
             `┃ 📝 ${info.text || '(post tanpa konten media)'}\n` +
             `╰┈┈┈┈┈┈┈┈⬡\n\n` +
-            `_via Itsuki Bot_ ⭐`
+            `_via AKSZYN Bot_ ⭐`
         )
         m.react('✅')
     } catch (err) {
         m.react('❌')
         m.reply(
             `╭┈┈⬡「 ❌ ɢᴀɢᴀʟ 」\n` +
-            `┃ Itsuki Nakano gagal ambil post-nya, gomen~ 🎀\n` +
+            `┃ AKSZYN gagal ambil post-nya, gomen~ 🎀\n` +
             `┃\n` +
             `┃ _${err.message}_\n` +
             `╰┈┈┈┈┈┈┈┈⬡`

@@ -54,7 +54,7 @@ async function fetchImageBuffer(url) {
         const res = await axios.get(url, {
             responseType: 'arraybuffer',
             timeout: 8000,
-            headers: { 'User-Agent': 'ItsukiBot/1.0' },
+            headers: { 'User-Agent': 'AKSZYN/1.0' },
             validateStatus: s => s === 200
         })
         const type = String(res.headers['content-type'] || '')
@@ -136,7 +136,7 @@ async function fetchViaGDBrowser(username) {
         `${GDBROWSER_URL}/api/profile/${encodeURIComponent(username)}`,
         {
             timeout: 10000,
-            headers: { 'User-Agent': 'ItsukiBot/1.0', 'Accept': 'application/json' },
+            headers: { 'User-Agent': 'AKSZYN/1.0', 'Accept': 'application/json' },
             validateStatus: () => true
         }
     )
@@ -195,7 +195,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}stalkgd Died100\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap cek profil GD kamu~ 🌸`
+            `> 💖 AKSZYN siap cek profil GD kamu~ 🌸`
         )
     }
 
@@ -268,9 +268,9 @@ async function handler(m, { sock }) {
             `🌐 *Profil Lengkap:*\n` +
             `${GDBROWSER_URL}/u/${encodeURIComponent(p.username || username)}\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨\n` +
-            `> 「 *いつき～なかの✨* 」\n` +
-            `> いつき～なかの✨ selalu ada buat kamu~ 💖⭐`
+            `🌸 *AKSZYN Bot* ✨\n` +
+            `> 「 *AKSZYN* 」\n` +
+            `> AKSZYN selalu ada buat kamu~ 💖⭐`
 
         m.react('✅')
 
@@ -297,7 +297,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> Server Geometry Dash lagi gak bisa diakses~\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

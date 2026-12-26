@@ -64,7 +64,7 @@ async function handler(m, { sock }) {
             `*Mode 3 — Reply + teks baru:*\n` +
             `Reply pesan lalu \`${m.prefix}qwa <teks>\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap buatin quote WA keren buat kamu~ 🌸`
+            `> 💖 AKSZYN siap buatin quote WA keren buat kamu~ 🌸`
         )
     }
 
@@ -138,8 +138,8 @@ async function handler(m, { sock }) {
                     `💬 *${mainMsg.pushName || 'User'}*\n` +
                     `_"${textToQuote.slice(0, 100)}${textToQuote.length > 100 ? '...' : ''}"_\n\n` +
                     `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-                    `🌸 *Itsuki Bot* ✨\n` +
-                    `> 「 *いつき～なかの✨* 」\n` +
+                    `🌸 *AKSZYN Bot* ✨\n` +
+                    `> 「 *AKSZYN* 」\n` +
                     `> Ini quote WA-nya~ semoga suka! 💖⭐`
             },
             { quoted: m }
@@ -153,7 +153,7 @@ async function handler(m, { sock }) {
         m.reply(
             `『 💥 *E R R O R* 』\n\n` +
             `> ${err?.message || err?.toString() || 'Unknown error'}\n\n` +
-            `> 💔 Maaf ya~ いつき～なかの✨ gagal bikin quote-nya...\n` +
+            `> 💔 Maaf ya~ AKSZYN gagal bikin quote-nya...\n` +
             `> Coba lagi nanti ya~ 🌸`
         )
     }

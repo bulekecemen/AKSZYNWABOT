@@ -3,7 +3,7 @@ const { addExpWithLevelCheck } = require('../../src/lib/levelHelper')
 const { getRpgContextInfo } = require('../../src/lib/contextHelper')
 
 // ============================================================
-// idol.js — Itsuki Idol Career layer (v2)
+// idol.js — AKSZYN Idol Career layer (v2)
 // Numpang di sistem RPG yang sudah ada (koin, exp, level, stamina),
 // TIDAK bikin currency/level baru. Semua progress idol disimpan
 // terpisah di user.rpg.idol supaya tidak bentrok dengan plugin lain.
@@ -27,7 +27,7 @@ const pluginConfig = {
     name: 'idolku',
     alias: ['oshi', 'panggung', 'karirai'],
     category: 'rpg',
-    description: 'Karir idol ala Itsuki — stage, rank, showdown, dan lainnya',
+    description: 'Karir idol ala AKSZYN — stage, rank, showdown, dan lainnya',
     usage: '.idolku <profile/stage/rank/showdown/help>',
     example: '.idolku stage school',
     isOwner: false,
@@ -113,7 +113,7 @@ const RANDOM_EVENTS = [
 // Song Collection
 const SONGS = {
     starlight: { name: 'Star Light', bonusPerStar: 4 },
-    ainomelody: { name: 'いつき～なかの✨ no Melody', bonusPerStar: 4 },
+    ainomelody: { name: 'AKSZYN no Melody', bonusPerStar: 4 },
     dreamsky: { name: 'Dream Sky', bonusPerStar: 4 }
 }
 
@@ -126,7 +126,7 @@ const COSTUMES = {
 
 // Oshi System — buff kecil, dipilih sekali (bisa ganti kapan saja)
 const OSHI_LIST = {
-    ai: { name: 'いつき～なかの✨', buff: 'fans', percent: 8 },
+    ai: { name: 'AKSZYN', buff: 'fans', percent: 8 },
     ruby: { name: 'Ruby', buff: 'exp', percent: 8 },
     kana: { name: 'Kana', buff: 'performance', percent: 8 },
     akane: { name: 'Akane', buff: 'showdown', percent: 8 }
@@ -377,7 +377,7 @@ async function handler(m, { sock }) {
             }
             txt += `╰┈┈┈┈┈┈┈┈⬡\n\n`
             txt += `> Ketik \`${m.prefix}idolku help\` buat lihat semua command!`
-            return m.reply(txt, { contextInfo: getRpgContextInfo('🎤 Itsuki Idol', 'Career profile') })
+            return m.reply(txt, { contextInfo: getRpgContextInfo('🎤 AKSZYN Idol', 'Career profile') })
         }
 
         case 'stage':
@@ -432,9 +432,9 @@ async function handler(m, { sock }) {
             txt += `┃ ⚡ Stamina: *-${stage.stamina}*\n`
             txt += `╰┈┈┈┈┈┈┈┈⬡`
             if (result.eventText) txt += `\n\n📰 *ɪᴅᴏʟ ɴᴇᴡs*\n${result.eventText}`
-            txt += `\n\n💬 _"${quote}"_\n> — Itsuki`
+            txt += `\n\n💬 _"${quote}"_\n> — AKSZYN`
             txt += achievementText(unlocked)
-            return m.reply(txt, { contextInfo: getRpgContextInfo('🎤 Itsuki Idol', 'Stage result') })
+            return m.reply(txt, { contextInfo: getRpgContextInfo('🎤 AKSZYN Idol', 'Stage result') })
         }
 
         case 'audition':

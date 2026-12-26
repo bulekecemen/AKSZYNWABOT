@@ -3,7 +3,7 @@
  * Creator     : Rin imup
  * Link        : https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w
  * Note asli   : Jangan hapus wm ya ,kalo ketauan hapus otw viral😂
- * Penyesuaian : by Sea — untuk Itsuki Bot
+ * Penyesuaian : by Sea — untuk AKSZYN Bot
  */
 
 const { createCanvas, loadImage, GlobalFonts } = require('@napi-rs/canvas')
@@ -16,7 +16,7 @@ const pluginConfig = {
     category: 'canvas',
     description: 'Buat gambar fake grup iOS dari teks dan foto profil',
     usage: 'reply foto + .fakegc <nama grup>|<jumlah anggota>',
-    example: '.fakegc Itsuki Bot Information | 2 anggota',
+    example: '.fakegc AKSZYN Bot Information | 2 anggota',
     isOwner: false,
     isPremium: false,
     isGroup: false,
@@ -76,7 +76,7 @@ async function handler(m, { sock }) {
             `> Reply/kirim foto profil grup lalu beri teks:\n` +
             `> \`${m.prefix}${m.command} Nama Grup | Jumlah Anggota\`\n\n` +
             `*Contoh:*\n` +
-            `> \`${m.prefix}${m.command} Itsuki Bot Information | 2 anggota\``
+            `> \`${m.prefix}${m.command} AKSZYN Bot Information | 2 anggota\``
         )
     }
 
@@ -85,7 +85,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `*Format Teks Kosong!*\n\n` +
             `> \`${m.prefix}${m.command} Nama Grup | Jumlah Anggota\`\n` +
-            `> _Contoh: ${m.prefix}${m.command} Itsuki Bot Information | 2 anggota_`
+            `> _Contoh: ${m.prefix}${m.command} AKSZYN Bot Information | 2 anggota_`
         )
     }
 
@@ -94,7 +94,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `*Input Tidak Lengkap!*\n\n` +
             `> Wajib pakai pemisah \`|\`\n` +
-            `> _Contoh: ${m.prefix}${m.command} Itsuki Bot Information | 2 anggota_`
+            `> _Contoh: ${m.prefix}${m.command} AKSZYN Bot Information | 2 anggota_`
         )
     }
 

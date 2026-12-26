@@ -13,7 +13,7 @@ const pluginConfig = {
     category: 'sticker',
     description: 'Sticker anime dengan 3 kotak teks',
     usage: '.bratfilter <atas>|<kiri>|<kanan>',
-    example: '.bratfilter Itsuki|skip|claim',
+    example: '.bratfilter AKSZYN|skip|claim',
     cooldown: 10,
     energi: 1,
     isEnabled: true
@@ -142,7 +142,7 @@ async function handler(m, { sock }) {
 ${m.prefix}bratfilter atas|kiri|kanan
 
 Contoh:
-${m.prefix}bratfilter Itsuki|skip|claim`
+${m.prefix}bratfilter AKSZYN|skip|claim`
         )
     }
 

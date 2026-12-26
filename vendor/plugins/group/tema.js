@@ -8,7 +8,7 @@ jangan hapus watermark ini yah sayang
 yang hapus gay
 */
 
-// Versi 1 file (CJS) untuk Itsuki Bot: helper + plugin .tema jadi satu.
+// Versi 1 file (CJS) untuk AKSZYN Bot: helper + plugin .tema jadi satu.
 
 const { createCipheriv, createHash, createHmac, hkdfSync, randomBytes } = require('node:crypto');
 const { createReadStream } = require('node:fs');
@@ -834,7 +834,7 @@ async function publishGroupTheme(sock, groupJid, payload, metadata, { ackTimeout
 }
 
 // ============================================================
-// Plugin .tema (Itsuki Bot)
+// Plugin .tema (AKSZYN Bot)
 // ============================================================
 
 const pluginConfig = {

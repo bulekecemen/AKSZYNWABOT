@@ -96,7 +96,7 @@ async function sendV1(sock, targetJid, caption, code, m) {
 
 async function sendV2(sock, targetJid, caption, code, config, m) {
     const saluranId   = config.saluran?.id   || 'xxx@newsletter'
-    const saluranName = config.saluran?.name  || config.bot?.name || 'Itsuki'
+    const saluranName = config.saluran?.name  || config.bot?.name || 'AKSZYN'
 
     const buttons = [{
         name: 'cta_copy',
@@ -116,7 +116,7 @@ async function sendV2(sock, targetJid, caption, code, config, m) {
                 interactiveMessage: proto.Message.InteractiveMessage.fromObject({
                     body: proto.Message.InteractiveMessage.Body.fromObject({ text: caption }),
                     footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                        text: `© ${config.bot?.name || 'Itsuki'}`
+                        text: `© ${config.bot?.name || 'AKSZYN'}`
                     }),
                     nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.fromObject({
                         buttons
@@ -146,7 +146,7 @@ async function sendV3(sock, targetJid, caption, code, m) {
         code,
         'javascript',
         m,
-        { footer: `© ${config.bot?.name || 'Itsuki'}` }
+        { footer: `© ${config.bot?.name || 'AKSZYN'}` }
     )
 }
 
@@ -212,8 +212,8 @@ async function handler(m, { sock, db }) {
 
     if (isGroup && !sendNow) {
         await m.reply(
-            `Ssstt~ kodenya udah いつき～なかの✨ kirim ke PM kamu ya~ ✨\n` +
-            `Cek sana deh, いつき～なかの✨ udah kirim dengan penuh cinta~ ♡\n\n` +
+            `Ssstt~ kodenya udah AKSZYN kirim ke PM kamu ya~ ✨\n` +
+            `Cek sana deh, AKSZYN udah kirim dengan penuh cinta~ ♡\n\n` +
             `_Mau langsung di grup? Pake \`-now\` abis nama plugin~_`
         )
     }

@@ -1,7 +1,7 @@
 /**
  * Sumber asli : SpongeBob Brat Meme (ESM)
  * WM asli     : 'ʀyᴏ ʏᴀᴍᴀᴅᴀ - ᴍᴅ' | 'ʙʏ ʜɪʟᴍᴀɴ'
- * Penyesuaian : by Sea — untuk Itsuki Bot
+ * Penyesuaian : by Sea — untuk AKSZYN Bot
  */
 
 const { createCanvas, loadImage } = require('@napi-rs/canvas')
@@ -106,7 +106,7 @@ async function handler(m, { sock }) {
             .toBuffer()
 
         webpBuffer = await addExifToWebp(webpBuffer, {
-            packname: config.bot?.name || 'Itsuki',
+            packname: config.bot?.name || 'AKSZYN',
             author: config.owner?.name || 'SeaPRST'
         })
 

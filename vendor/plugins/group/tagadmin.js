@@ -50,7 +50,7 @@ async function handler(m, { sock }) {
             })
             .join('\n')
 
-        // Style Itsuki Idol
+        // Style AKSZYN Idol
         const message = `╭──  🌟 *ADMINISTRATOR CALL* ──\n` +
                         `│\n` +
                         `│ 📢 *Pesan:* ${text}\n` +

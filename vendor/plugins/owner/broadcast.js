@@ -27,8 +27,8 @@ const bcState = {
 }
 
 const AI = {
-    ok:      (msg) => `✨ *${msg}*\n\n> いつき～なかの✨ seneng bisa bantu kamu~ 💖`,
-    err:     (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, いつき～なかの✨ tetap di sini! ✨`,
+    ok:      (msg) => `✨ *${msg}*\n\n> AKSZYN seneng bisa bantu kamu~ 💖`,
+    err:     (msg) => `💔 *Aduh~ Ada yang salah nih!*\n\n> ${msg}\n\n> Jangan nyerah ya, AKSZYN tetap di sini! ✨`,
     warn:    (msg) => `🌸 *Hmm~ Perhatiin dulu ya!*\n\n> ${msg}`,
     loading: (msg) => `⏳ *Sabar ya~*\n\n> ${msg} 💫`,
 }
@@ -50,7 +50,7 @@ async function handler(m, { sock }) {
             `🛑 *ʙʀᴏᴀᴅᴄᴀsᴛ ᴅɪsᴛᴏᴘ*\n\n` +
             `> Progress: *${bcState.progress}/${bcState.total}* terkirim\n` +
             `> Type: *${bcState.type}*\n\n` +
-            `> いつき～なかの✨ udah hentiin broadcast-nya ya~ 🌸`
+            `> AKSZYN udah hentiin broadcast-nya ya~ 🌸`
         )
     }
 
@@ -152,7 +152,7 @@ async function handler(m, { sock }) {
     )
 
     // ── BUILD PESAN ───────────────────────────────────────────────────────────
-    const footer = `\n\n_— 🌸 Itsuki Bot_`
+    const footer = `\n\n_— 🌸 AKSZYN Bot_`
     const fullText = text + footer
 
     // Download media kalau ada
@@ -220,7 +220,7 @@ async function handler(m, { sock }) {
                 `> ✅ Terkirim: *${successCount}*\n` +
                 `> ❌ Gagal: *${failCount}*\n` +
                 `> 📦 Total: *${bcState.progress}/${bcState.total}*\n\n` +
-                `> _Sabar ya~ いつき～なかの✨ lagi kerja keras! 💪✨_`
+                `> _Sabar ya~ AKSZYN lagi kerja keras! 💪✨_`
             )
         }
 

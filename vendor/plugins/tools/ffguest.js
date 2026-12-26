@@ -53,7 +53,7 @@ async function post(path, body, headers = {}) {
         signal: AbortSignal.timeout(20000)
     })
     const text = await res.text()
-    if (text.trim().startsWith('<')) throw new Error('Rate limit, server lagi nahan いつき～なかの✨~')
+    if (text.trim().startsWith('<')) throw new Error('Rate limit, server lagi nahan AKSZYN~')
     return JSON.parse(text)
 }
 
@@ -142,7 +142,7 @@ async function handler(m, { sock }) {
             throw new Error('Semua percobaan gagal, kemungkinan kena rate limit')
         }
 
-        let out = `✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n> いつき～なかの✨ udah bikinin ${accounts.length} akun guest!\n`
+        let out = `✅ *ʙᴇʀʜᴀsɪʟ~* 🎤✨\n\n> AKSZYN udah bikinin ${accounts.length} akun guest!\n`
         if (failed > 0) out += `> (${failed} akun gagal dibuat)\n`
         out += '\n'
 
@@ -176,7 +176,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> ${error.message}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`
         )
     }
 }

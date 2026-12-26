@@ -14,7 +14,7 @@ const pluginConfig = {
 
 async function handler(m, { sock }) {
     const isImage = m.isImage || (m.quoted && m.quoted.type === 'imageMessage')
-    if (!isImage) return m.reply(`✨ *Itsuki Rotate*\n\n> Reply atau kirim gambar dulu ya! 🎤`)
+    if (!isImage) return m.reply(`✨ *AKSZYN Rotate*\n\n> Reply atau kirim gambar dulu ya! 🎤`)
 
     const degrees = parseFloat(m.args[0])
     if (isNaN(degrees)) return m.reply(`❌ Masukkan angka derajatnya! Contoh: \`.rotate 45\``)
@@ -33,11 +33,11 @@ async function handler(m, { sock }) {
         m.react('✨')
         await sock.sendMessage(m.chat, {
             image: outBuffer,
-            caption: `✨ *Itsuki Rotate*\n\n> Berhasil diputar ${degrees}°! 💫`
+            caption: `✨ *AKSZYN Rotate*\n\n> Berhasil diputar ${degrees}°! 💫`
         }, { quoted: m })
     } catch (e) {
         m.react('❌')
-        m.reply(`❌ *Itsuki Error*\n\n> Gagal memutar gambar.`)
+        m.reply(`❌ *AKSZYN Error*\n\n> Gagal memutar gambar.`)
     }
 }
 

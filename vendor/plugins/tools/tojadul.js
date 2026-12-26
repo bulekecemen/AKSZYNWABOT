@@ -80,7 +80,7 @@ async function handler(m, { sock }) {
     if (!isImage) {
         return m.reply(
             `📦 *ᴛᴏᴊᴀᴅᴜʟ* 🎤\n\n` +
-            `> いつき～なかの✨ mau bantu, tapi kirim atau reply fotonya dulu ya~ 💖\n\n` +
+            `> AKSZYN mau bantu, tapi kirim atau reply fotonya dulu ya~ 💖\n\n` +
             `> ${m.prefix}tojadul (reply gambar)`
         )
     }
@@ -92,7 +92,7 @@ async function handler(m, { sock }) {
 
         if (!buffer) {
             await m.react('❌')
-            return m.reply(`❌ *Ara ara~*\n\n> いつき～なかの✨ gagal download gambarnya nih... coba lagi ya~ 🥺`)
+            return m.reply(`❌ *Ara ara~*\n\n> AKSZYN gagal download gambarnya nih... coba lagi ya~ 🥺`)
         }
 
         const resultBuffer = await applyJadulEffect(buffer)
@@ -100,7 +100,7 @@ async function handler(m, { sock }) {
         await m.react('✅')
         return sock.sendMessage(m.chat, {
             image: resultBuffer,
-            caption: '『』✦ Nih hasilnya, burik-burik jadul gitu~ 「いつき～なかの✨」💖⭐'
+            caption: '『』✦ Nih hasilnya, burik-burik jadul gitu~ 「AKSZYN」💖⭐'
         }, { quoted: m })
     } catch (error) {
         console.error('[tojadul] Error:', error)
@@ -108,7 +108,7 @@ async function handler(m, { sock }) {
         return m.reply(
             `❌ *ᴀᴅᴜʜ, ɢᴀɢᴀʟ*\n\n` +
             `> ${error.message}\n\n` +
-            `> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`
+            `> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`
         )
     }
 }

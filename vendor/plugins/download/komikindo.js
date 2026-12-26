@@ -80,7 +80,7 @@ async function handler(m, { sock }) {
             `💫 *Contoh:*\n` +
             `\`${m.prefix}komikindo bocchi the rock\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ siap bantu cari komik buat kamu~ 🌸`
+            `> 💖 AKSZYN siap bantu cari komik buat kamu~ 🌸`
         )
     }
 

@@ -1,9 +1,9 @@
 /**
  * ⭐ sambungkata.js — Game Kata Bersambung ⭐
- * ~ Itsuki Special Edition ~
+ * ~ AKSZYN Special Edition ~
  *
- * Dipersembahkan oleh いつき～なかの✨ dengan penuh cinta! 💕
- * Karena kebohongan terbesar いつき～なかの✨ adalah... cintanya yang tulus! ❤️
+ * Dipersembahkan oleh AKSZYN dengan penuh cinta! 💕
+ * Karena kebohongan terbesar AKSZYN adalah... cintanya yang tulus! ❤️
  *
  * Alur~:
  *   .sambungkata       → buat room / join room
@@ -26,24 +26,24 @@ const {
 } = require('../../src/lib/contextHelper');
 
 // ────────────────────────────────────────────────
-// ⭐ Load Kamus いつき～なかの✨ (KBBI) ⭐
+// ⭐ Load Kamus AKSZYN (KBBI) ⭐
 // ────────────────────────────────────────────────
 const aiJalurKamus = path.join(__dirname, '../../src/data/kbbi.json');
 let aiIsiKamus = [];
 try {
     aiIsiKamus = JSON.parse(fs.readFileSync(aiJalurKamus, 'utf-8'));
 } catch (aiGagalMuatKamus) {
-    console.error('[AiSambungKata] Huwaa~! Gagal load kamus いつき～なかの✨, maaf ya...:', aiGagalMuatKamus.message);
+    console.error('[AiSambungKata] Huwaa~! Gagal load kamus AKSZYN, maaf ya...:', aiGagalMuatKamus.message);
 }
 
 // ────────────────────────────────────────────────
-// ⭐ Konfigurasi Plugin いつき～なかの✨ ⭐
+// ⭐ Konfigurasi Plugin AKSZYN ⭐
 // ────────────────────────────────────────────────
 const aiKonfigPlugin = {
     name: 'sambungkata',
     alias: ['skata', 'sambungkat', 'wordchain'],
     category: 'game',
-    description: 'Game sambung kata dari huruf akhir kata sebelumnya (KBBI) — special from いつき～なかの✨~! ⭐',
+    description: 'Game sambung kata dari huruf akhir kata sebelumnya (KBBI) — special from AKSZYN~! ⭐',
     usage: '.sambungkata | .sambungkata start | .sambungkata stop',
     example: '.sambungkata',
     isOwner: false,
@@ -56,28 +56,28 @@ const aiKonfigPlugin = {
 };
 
 // ────────────────────────────────────────────────
-// ⭐ Panggung いつき～なかの✨ — Global Room State ⭐
+// ⭐ Panggung AKSZYN — Global Room State ⭐
 // ────────────────────────────────────────────────
 if (!global.aiPanggung) global.aiPanggung = new Map();
 
 // ────────────────────────────────────────────────
-// ⭐ Banner いつき～なかの✨ ⭐
+// ⭐ Banner AKSZYN ⭐
 // ────────────────────────────────────────────────
 const AI_BANNER_GAME = `╔══「 ⭐ *KATA BERSAMBUNG* ⭐ 」
-╟ Haii~ semuanya! Ini いつき～なかの✨ lho! 💕
+╟ Haii~ semuanya! Ini AKSZYN lho! 💕
 ║ Yuk kita main bareng~!
 ║ Sambungkan kata dari huruf
 ║ terakhir kata sebelumnya ya~!
-║ いつき～なかの✨ pasti support kalian semua!
-╚══ *いつき～なかの✨ love you~!* ❤️✨`;
+║ AKSZYN pasti support kalian semua!
+╚══ *AKSZYN love you~!* ❤️✨`;
 
-const AI_BANNER_RULES = `╔══「 💫 *PERATURAN dari いつき～なかの✨~!* 💫 」
+const AI_BANNER_RULES = `╔══「 💫 *PERATURAN dari AKSZYN~!* 💫 」
 ╟ Jawaban harus kata dasar ya~
 ║ jangan ada spasi atau imbuhan 🌸
 ╟ Harus ada di kamus KBBI lho!
 ╟ Waktu tiap giliran: *30 detik* ⏳
 ╟ 3x salah atau waktu habis = gugur 😢
-╟ Wajib *reply* pesan giliran いつき～なかの✨ ya~!
+╟ Wajib *reply* pesan giliran AKSZYN ya~!
 ╟ Ketik *nyerah* kalau mau keluar 🏳️
 ╚══ *Ganbatte ne~!* ⭐❤️`;
 
@@ -136,13 +136,13 @@ function aiSusunDaftarPemain(aiSesi, aiAwalan, aiNamaCommand) {
         aiSesi.aiBarisanPemain.map((aiId, aiNomor) => `╟ ${aiNomor + 1}. @${aiId.split('@')[0]} 💕`).join('\n') +
         `\n╚════\n\n` +
         `Ketik~:\n` +
-        `*${aiAwalan}${aiNamaCommand}* → join bareng いつき～なかの✨! 🌟\n` +
+        `*${aiAwalan}${aiNamaCommand}* → join bareng AKSZYN! 🌟\n` +
         `*${aiAwalan}${aiNamaCommand} start* → mulai _(khusus host ya~)_ ⭐`
     );
 }
 
 // ────────────────────────────────────────────────
-// ⭐ いつき～なかの✨ Coret Pemain (Gugur) ⭐
+// ⭐ AKSZYN Coret Pemain (Gugur) ⭐
 // ────────────────────────────────────────────────
 async function aiCoretPemain(aiPesan, aiSock, aiRuangan, aiSesi, aiAlasanGugur) {
     clearTimeout(aiSesi.aiHitungMundur);
@@ -169,13 +169,13 @@ async function aiCoretPemain(aiPesan, aiSock, aiRuangan, aiSesi, aiAlasanGugur) 
 }
 
 // ────────────────────────────────────────────────
-// ⭐ いつき～なかの✨ Lempar Giliran ⭐
+// ⭐ AKSZYN Lempar Giliran ⭐
 // ────────────────────────────────────────────────
 async function aiLemparGiliran(aiPesan, aiSock, aiRuangan, aiSesi) {
     const aiAwalanKini = aiCariAwalanKata(aiSesi.aiKataPanggung, aiSesi.aiKataBekasPakai);
 
     const aiTeksGiliran =
-        `⭐ *SAMBUNG KATA — by いつき～なかの✨~!* ⭐\n\n` +
+        `⭐ *SAMBUNG KATA — by AKSZYN~!* ⭐\n\n` +
         `Giliran: @${aiSesi.aiPemainGiliran.split('@')[0]} 💫\n\n` +
         `Kata sekarang~:\n` +
         `*${aiSesi.aiKataPanggung.toUpperCase()}* ✨\n\n` +
@@ -184,7 +184,7 @@ async function aiLemparGiliran(aiPesan, aiSock, aiRuangan, aiSesi) {
             : `_Wah semua awalan sudah terpakai~! Bebas kata apa saja asal ada di KBBI ya~! 🌸_\n`
         ) +
         `_Kalau menyerah ketik *nyerah* 🏳️_\n\n` +
-        `*Ganbatte~! いつき～なかの✨ percaya kamu bisa! 💕*`;
+        `*Ganbatte~! AKSZYN percaya kamu bisa! 💕*`;
 
     const aiPesanGiliranTerkirim = await aiPesan.reply(aiTeksGiliran, { mentions: [aiSesi.aiPemainGiliran] });
     aiSesi.aiKunciPesanGiliran = aiPesanGiliranTerkirim?.key || null;
@@ -200,7 +200,7 @@ async function aiLemparGiliran(aiPesan, aiSock, aiRuangan, aiSesi) {
 
         await aiPesan.reply(
             `⏱️ Huwaa~! @${aiPemainHabisWaktu.split('@')[0]} *kehabisan waktu* dan gugur! 😢\n\n` +
-            `_Jangan menyesal ya~ いつき～なかの✨ tetap sayang kok! 💕_\n` +
+            `_Jangan menyesal ya~ AKSZYN tetap sayang kok! 💕_\n` +
             `_Sisa pemain: ${aiSesiAktif.aiBarisanPemain.length} orang~ ⭐_`,
             { mentions: [aiPemainHabisWaktu] }
         );
@@ -217,7 +217,7 @@ async function aiLemparGiliran(aiPesan, aiSock, aiRuangan, aiSesi) {
 }
 
 // ────────────────────────────────────────────────
-// ⭐ いつき～なかの✨ Tutup Panggung (Game Over) ⭐
+// ⭐ AKSZYN Tutup Panggung (Game Over) ⭐
 // ────────────────────────────────────────────────
 async function aiTutupPanggung(aiPesan, aiSock, aiRuangan, aiSesi) {
     clearTimeout(aiSesi.aiHitungMundur);
@@ -230,7 +230,7 @@ async function aiTutupPanggung(aiPesan, aiSock, aiRuangan, aiSesi) {
             `🏁 *Panggung selesai~!* ⭐\n\n` +
             `_Huwaa semua pemain gugur... 😢_\n` +
             `_Tidak ada pemenangnya kali ini~_\n\n` +
-            `_Tapi いつき～なかの✨ tetap sayang semuanya! 💕_`
+            `_Tapi AKSZYN tetap sayang semuanya! 💕_`
         );
         return;
     }
@@ -247,21 +247,21 @@ async function aiTutupPanggung(aiPesan, aiSock, aiRuangan, aiSesi) {
 
         await aiPesan.reply(
             `⭐✨ *SELAMAT~! @${aiJuara.split('@')[0]} MENANG!* ✨⭐\n\n` +
-            `Waaah keren banget~! いつき～なかの✨ bangga sama kamu! 💕\n\n` +
-            `🎁 *Hadiah dari いつき～なかの✨~!*\n` +
+            `Waaah keren banget~! AKSZYN bangga sama kamu! 💕\n\n` +
+            `🎁 *Hadiah dari AKSZYN~!*\n` +
             `▸ +${aiHadiahKejutan.limit} Limit 💫\n` +
             `▸ +${aiHadiahKejutan.koin} Koin ✨\n` +
             `▸ +${aiHadiahKejutan.exp} EXP 🌟\n\n` +
-            `_Terima kasih sudah main bareng いつき～なかの✨~!_\n` +
-            `*いつき～なかの✨ love you~! ❤️⭐*`,
+            `_Terima kasih sudah main bareng AKSZYN~!_\n` +
+            `*AKSZYN love you~! ❤️⭐*`,
             { mentions: [aiJuara] }
         );
     } catch (aiGagalBeriHadiah) {
         await aiPesan.reply(
             `⭐✨ *SELAMAT~! @${aiJuara.split('@')[0]} MENANG!* ✨⭐\n\n` +
-            `Waaah hebat banget~! いつき～なかの✨ bangga! 💕\n\n` +
-            `_Terima kasih sudah main bareng いつき～なかの✨~!_\n` +
-            `*いつき～なかの✨ love you~! ❤️⭐*`,
+            `Waaah hebat banget~! AKSZYN bangga! 💕\n\n` +
+            `_Terima kasih sudah main bareng AKSZYN~!_\n` +
+            `*AKSZYN love you~! ❤️⭐*`,
             { mentions: [aiJuara] }
         );
     }
@@ -306,7 +306,7 @@ async function aiMulaiPanggung(aiPesan, { sock: aiSock }) {
             if (aiPesan.sender !== aiSesiSaatIni.aiSiHost && !aiPesan.isOwner)
                 return aiPesan.reply(`❌ Ehhh~! Hanya *host room* atau owner bot yang bisa menghentikan lho! 😤`);
             global.aiPanggung.delete(aiRuangan);
-            return aiPesan.reply(`🛑 *Room Sambung Kata dihentikan~* 💔\n\n_Sayang banget ya... いつき～なかの✨ sedih juga nih~ 😢_`);
+            return aiPesan.reply(`🛑 *Room Sambung Kata dihentikan~* 💔\n\n_Sayang banget ya... AKSZYN sedih juga nih~ 😢_`);
         }
 
         if (aiArgumen === 'start') {
@@ -360,8 +360,8 @@ async function aiMulaiPanggung(aiPesan, { sock: aiSock }) {
             return aiPesan.reply(
                 `🛑 *Game Sambung Kata dihentikan paksa~* 💔\n` +
                 `_oleh ${aiPesan.isOwner && aiPesan.sender !== aiSesiSaatIni.aiSiHost ? 'owner' : 'host'}_\n\n` +
-                `_Huuu sayang banget~ いつき～なかの✨ sedih nih... 😢_\n` +
-                `_Tapi いつき～なかの✨ tetap sayang semuanya ya~! ❤️_`
+                `_Huuu sayang banget~ AKSZYN sedih nih... 😢_\n` +
+                `_Tapi AKSZYN tetap sayang semuanya ya~! ❤️_`
             );
         }
         const aiAwalanKini = aiCariAwalanKata(aiSesiSaatIni.aiKataPanggung, aiSesiSaatIni.aiKataBekasPakai);
@@ -379,7 +379,7 @@ async function aiMulaiPanggung(aiPesan, { sock: aiSock }) {
 }
 
 // ────────────────────────────────────────────────
-// ⭐ いつき～なかの✨ Jawab Hati (Answer Handler) ⭐
+// ⭐ AKSZYN Jawab Hati (Answer Handler) ⭐
 // ────────────────────────────────────────────────
 async function aiJawabHati(aiPesan, aiSock) {
     if (!global.aiPanggung) return false;
@@ -403,7 +403,7 @@ async function aiJawabHati(aiPesan, aiSock) {
         await aiPesan.reply(
             `🏳️ *Huwaa~! Nyerah~?* 😢\n\n` +
             `_@${aiPesan.sender.split('@')[0]} menyerah dan gugur..._\n\n` +
-            `_Gapapa~ いつき～なかの✨ tetap sayang kok~! 💕_\n` +
+            `_Gapapa~ AKSZYN tetap sayang kok~! 💕_\n` +
             `_Sisa pemain: ${aiSesiAktif.aiBarisanPemain.length} orang~ ⭐_`,
             { mentions: [aiPesan.sender] }
         );
@@ -418,7 +418,7 @@ async function aiJawabHati(aiPesan, aiSock) {
         return true;
     }
 
-    // ── Validasi Reply Pesan Giliran いつき～なかの✨ ──
+    // ── Validasi Reply Pesan Giliran AKSZYN ──
     const aiIdQuoted        = aiPesan.quoted?.id || aiPesan.quoted?.key?.id || '';
     const aiIdPesanTerakhir = aiSesiAktif.aiKunciPesanGiliran?.id || '';
     const aiReplyTerverifikasi = aiPesan.quoted && aiIdPesanTerakhir && aiIdQuoted === aiIdPesanTerakhir;
@@ -433,9 +433,9 @@ async function aiJawabHati(aiPesan, aiSock) {
         aiSesiAktif.aiNyawa--;
         await aiPesan.react('⚠️');
         if (aiSesiAktif.aiNyawa <= 0)
-            return aiCoretPemain(aiPesan, aiSock, aiRuangan, aiSesiAktif, 'tidak reply pesan giliran いつき～なかの✨');
+            return aiCoretPemain(aiPesan, aiSock, aiRuangan, aiSesiAktif, 'tidak reply pesan giliran AKSZYN');
         await aiPesan.reply(
-            `⚠️ Ehh~! Harus *reply* pesan giliran いつき～なかの✨ dulu dong~! 😤\n\n` +
+            `⚠️ Ehh~! Harus *reply* pesan giliran AKSZYN dulu dong~! 😤\n\n` +
             `_Kesempatan tersisa: ${aiSesiAktif.aiNyawa}x ya~_ 💫\n` +
             aiHintAwalan
         );
@@ -463,7 +463,7 @@ async function aiJawabHati(aiPesan, aiSock) {
         if (aiSesiAktif.aiNyawa <= 0)
             return aiCoretPemain(aiPesan, aiSock, aiRuangan, aiSesiAktif, 'kehabisan kesempatan');
         await aiPesan.reply(
-            `❌ Huwaa~! *"${aiKataJawaban}"* tidak ada di kamus いつき～なかの✨ (KBBI) lho~! 😢\n\n` +
+            `❌ Huwaa~! *"${aiKataJawaban}"* tidak ada di kamus AKSZYN (KBBI) lho~! 😢\n\n` +
             `_Kesempatan tersisa: ${aiSesiAktif.aiNyawa}x ya~_ 💫\n` +
             aiHintAwalan
         );

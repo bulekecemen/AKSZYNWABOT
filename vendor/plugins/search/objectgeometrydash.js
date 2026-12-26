@@ -22,7 +22,7 @@ const LIST_CACHE_TTL_MS = 10 * 60 * 1000 // 10 menit
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000 // 6 jam
 const IMG_BASE = 'https://geometrydash.wiki.gg/images/'
 const HEADERS = {
-    'User-Agent': 'ItsukiBot/1.0 (+https://github.com/itsuki-bot)',
+    'User-Agent': 'AKSZYN/1.0 (+https://github.com/itsuki-bot)',
     'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8'
 }
 
@@ -216,7 +216,7 @@ function errorReply(m, error) {
     return m.reply(
         `『 💥 *E R R O R* 』\n\n` +
         `> ${error.message || 'Unknown error'}\n\n` +
-        `> 💔 Maaf ya~ いつき～なかの✨ gagal kali ini...\n` +
+        `> 💔 Maaf ya~ AKSZYN gagal kali ini...\n` +
         `> Coba lagi nanti ya~ 🌸`
     )
 }
@@ -228,7 +228,7 @@ function noIndexReply(m) {
         : ''
     return m.reply(
         `『 💥 *E R R O R* 』\n\n` +
-        `> いつき～なかの✨ gagal ambil daftar objek dari wiki 😢\n` +
+        `> AKSZYN gagal ambil daftar objek dari wiki 😢\n` +
         `> Coba lagi beberapa saat ya~${detail}`
     )
 }
@@ -299,7 +299,7 @@ async function handleListCase(m, page) {
             `• Ambil objek langsung pakai nomor: \`${m.prefix}objgd ${start + 1}\`\n` +
             `• Lihat halaman lain: \`${m.prefix}objgd --list ${clampedPage + 1}\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨`
+            `🌸 *AKSZYN Bot* ✨`
         )
     } catch (error) {
         errorReply(m, error)
@@ -375,7 +375,7 @@ async function handleSearch(m, sock, query) {
             `💡 *Tips:* Pilih pakai nomor, contoh: \`${m.prefix}objgd 1\`\n` +
             `atau ketik ulang pakai nama yang lebih spesifik~\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `🌸 *Itsuki Bot* ✨`
+            `🌸 *AKSZYN Bot* ✨`
         )
     } catch (error) {
         errorReply(m, error)
@@ -397,7 +397,7 @@ async function handler(m, { sock }) {
             `\`${m.prefix}objgd regular block 01\`\n` +
             `\`${m.prefix}objgd --list 2\`\n\n` +
             `✦✦✦✦✦✦✦✦✦✦✦✦✦✦✦\n` +
-            `> 💖 いつき～なかの✨ bantu cariin objek GD-nya~ 🌸`
+            `> 💖 AKSZYN bantu cariin objek GD-nya~ 🌸`
         )
     }
 

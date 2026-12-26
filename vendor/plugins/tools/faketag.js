@@ -10,7 +10,7 @@ const pluginConfig = {
     category: 'tools',
     description: 'Fake tag dengan isi pesan custom, support media/stiker',
     usage: '.faketag @user|pesan tag|pesan\n.faketag @user|pesan tag|image|caption\n.faketag @user|pesan tag|#sticker\n.faketag @user|pesan tag|#audio\n.faketag @user|pesan tag|#voice',
-    example: '.faketag @628xxx|Itsuki|Hmm??\n.faketag @628xxx|Itsuki|image|Caption ini~\n.faketag @628xxx|Itsuki|#sticker',
+    example: '.faketag @628xxx|AKSZYN|Hmm??\n.faketag @628xxx|AKSZYN|image|Caption ini~\n.faketag @628xxx|AKSZYN|#sticker',
     cooldown: 5,
     isGroup: true
 }

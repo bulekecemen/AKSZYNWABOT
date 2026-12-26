@@ -5,7 +5,7 @@ const pluginConfig = {
     name: 'gantiidsaluran',
     alias: ['setidsaluran'],
     category: 'owner',
-    description: 'Ganti semua ID saluran di seluruh SC (Itsuki style)',
+    description: 'Ganti semua ID saluran di seluruh SC (AKSZYN style)',
     usage: '.gantiidsaluran <idch>',
     example: '.gantiidsaluran 120363xxxx@newsletter',
     isOwner: true,
@@ -52,7 +52,7 @@ async function handler(m) {
     scan("./") // mulai scan dari root SC
 
     await m.reply(
-`╭━━〔 💖 Itsuki System 💖 〕━━⬣
+`╭━━〔 💖 AKSZYN System 💖 〕━━⬣
 ┃ ✅ Semua ID Saluran berhasil diganti!
 ┃
 ┃ 🌸 ID Baru :

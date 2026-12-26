@@ -1,6 +1,6 @@
 /**
  * wordle.js — Wordle Indonesia
- * ~ Itsuki Special Edition ~
+ * ~ AKSZYN Special Edition ~
  * Solo + Room Multiplayer (max 5 orang, giliran, 1 menit/giliran)
  */
 
@@ -395,7 +395,7 @@ async function handler(m, { sock }) {
             txt += `┃ ${i + 1}. @${jid.split('@')[0]}${jid === room.host ? ' 👑' : ''}\n`
         })
         txt += `╰┈┈┈┈┈┈┈┈⬡\n\n`
-        txt += `> Kata rahasia sudah いつき～なかの✨ pilihkan~ ✨\n`
+        txt += `> Kata rahasia sudah AKSZYN pilihkan~ ✨\n`
         txt += `> Giliran pertama: @${firstPlayer.split('@')[0]}\n`
         txt += `> Setiap orang punya *1 menit* per giliran\n\n`
         txt += `> ✅ Benar & posisi tepat | 🟨 Ada tapi salah posisi | ❌ Tidak ada`
@@ -472,7 +472,7 @@ async function handler(m, { sock }) {
 
         return m.reply(
             `🔤 *ᴡᴏʀᴅʟᴇ ɪɴᴅᴏɴᴇsɪᴀ — sᴏʟᴏ*\n\n` +
-            `Haii~! いつき～なかの✨ udah pilihkan kata rahasia buat kamu~ ✨\n\n` +
+            `Haii~! AKSZYN udah pilihkan kata rahasia buat kamu~ ✨\n\n` +
             `╭┈┈⬡「 📋 *ᴀᴛᴜʀᴀɴ* 」\n` +
             `┃ 🔤 Tebak kata *5 huruf* bahasa Indonesia\n` +
             `┃ 🎯 *${MAX_ATTEMPTS}x* kesempatan\n` +

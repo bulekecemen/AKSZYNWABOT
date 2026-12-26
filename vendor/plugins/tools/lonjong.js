@@ -1,5 +1,5 @@
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
-// 🌟 Itsuki - Lonjong Image Magic
+// 🌟 AKSZYN - Lonjong Image Magic
 // ✦━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━✦
 
 const fs = require('fs')
@@ -10,7 +10,7 @@ const pluginConfig = {
     name: 'lonjong',
     alias: ['stretch', 'melar'],
     category: 'tools',
-    description: '✨ いつき～なかの✨ akan mengubah gambarmu jadi tinggi elegan~',
+    description: '✨ AKSZYN akan mengubah gambarmu jadi tinggi elegan~',
     usage: '.lonjong (reply gambar)',
     example: '.lonjong',
     isOwner: false,
@@ -28,15 +28,15 @@ async function handler(m, { sock }) {
     // ❌ Tidak ada gambar
     if (!isImage) {
         return m.reply(
-`🎤 *Itsuki Stage Notice~*
+`🎤 *AKSZYN Stage Notice~*
 
-Hmm~ kamu mau いつき～なかの✨ sulap apa nih? 💫  
+Hmm~ kamu mau AKSZYN sulap apa nih? 💫  
 Coba reply *gambar* dulu ya~
 
 ✨ Gunakan:
 > \`.lonjong\`
 
-Nanti いつき～なかの✨ bikin gambarnya jadi lebih... *tinggi dan menarik perhatian~* ♡`
+Nanti AKSZYN bikin gambarnya jadi lebih... *tinggi dan menarik perhatian~* ♡`
         )
     }
 
@@ -49,12 +49,12 @@ Nanti いつき～なかの✨ bikin gambarnya jadi lebih... *tinggi dan menarik
         } else if (m.isMedia) {
             buffer = await m.download()
         } else {
-            throw new Error('いつき～なかの✨ tidak bisa melihat gambarnya...')
+            throw new Error('AKSZYN tidak bisa melihat gambarnya...')
         }
     } catch (e) {
         await m.react('❌')
         return m.reply(
-`💔 *いつき～なかの✨ sedikit sedih...*
+`💔 *AKSZYN sedikit sedih...*
 
 Aku gagal ambil gambarnya 😢  
 > ${e.message}`
@@ -76,7 +76,7 @@ Aku gagal ambil gambarnya 😢
 
         const caption =
 `╭━━━〔 🌟 AI TRANSFORMATION 〕━━━╮
-┃ 🎤 Idol: Itsuki
+┃ 🎤 Idol: AKSZYN
 ┃ 📸 Status: *Berhasil~*
 ┃
 ┃ 📏 Tinggi Asli : ${oldHeight}px
@@ -99,7 +99,7 @@ Aku gagal ambil gambarnya 😢
         console.error(e)
         await m.react('❌')
         return m.reply(
-`💔 *Oops... いつき～なかの✨ melakukan kesalahan*
+`💔 *Oops... AKSZYN melakukan kesalahan*
 
 Sepertinya transformasinya gagal 😣  
 Coba lagi ya?

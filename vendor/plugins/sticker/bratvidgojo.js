@@ -12,7 +12,7 @@ const pluginConfig = {
     name: 'bratvidgojo',
     alias: ['bratvgojo', 'gojovbrat', 'vidbratgojo', 'bratvideogojo'],
     category: 'sticker',
-    description: 'Itsuki membuat video stiker Gojo style Brat dengan teks custom ✨',
+    description: 'AKSZYN membuat video stiker Gojo style Brat dengan teks custom ✨',
     usage: '.bratvidgojo <teks>',
     example: '.bratvidgojo Nah, I\'d win',
     isOwner: false,
@@ -343,7 +343,7 @@ async function handler(m, { sock }) {
         `.bratvidgojo Nah, I'd win\n` +
         `.bratvidgojo Throughout heaven and earth\n\n` +
         `✨ Yahhoo~!\n` +
-        `いつき～なかの✨ akan membuat stiker spesial untukmu~ ⭐\n\n` +
+        `AKSZYN akan membuat stiker spesial untukmu~ ⭐\n\n` +
         `🎤 Saa~ mau menulis apa hari ini?`
     )
     return
@@ -370,8 +370,8 @@ async function handler(m, { sock }) {
         // KIRIM STIKER AJA! GAK ADA CAPTION, GAK ADA APAPUN
         await sock.sendMessage(m.chat, {
         sticker: stickerBuffer,
-        packname: 'Itsuki Bot',
-        author: 'Team Itsuki Bot',
+        packname: 'AKSZYN Bot',
+        author: 'Team AKSZYN Bot',
         mimetype: 'image/webp'
     }, { quoted: m })
         
@@ -387,10 +387,10 @@ async function handler(m, { sock }) {
         await m.react('❌')
         await m.reply(
     `😭 Gomen ne...\n\n` +
-    `いつき～なかの✨ mengalami sedikit masalah saat membuat stikernya.\n\n` +
+    `AKSZYN mengalami sedikit masalah saat membuat stikernya.\n\n` +
     `📌 Error:\n${err.message}\n\n` +
     `💻 Pastikan FFmpeg sudah terinstall yaa~\n` +
-    `✨ Setelah itu coba lagi, いつき～なかの✨ akan ganbatte! ⭐`
+    `✨ Setelah itu coba lagi, AKSZYN akan ganbatte! ⭐`
 )
     }
 }

@@ -456,7 +456,7 @@ async function handler(m, { sock }) {
             return m.reply(
                 `🎩 *ᴀᴋɪɴᴀᴛᴏʀ ᴅɪᴍᴜʟᴀɪᴋᴀɴ!* 🧞‍♂️\n\n` +
                 `> Pikirkan satu karakter di kepala kamu.\n` +
-                `> Jangan kasih tahu いつき～なかの✨ siapa orangnya~ 👀\n\n` +
+                `> Jangan kasih tahu AKSZYN siapa orangnya~ 👀\n\n` +
                 `❓ *${game.question}*\n\n` +
                 `╭┈┈⬡「 *ᴊᴀᴡᴀʙᴀɴ* 」\n` +
                 `┃ 🟢 *ya*\n` +
@@ -614,7 +614,7 @@ async function handler(m, { sock }) {
             }
 
             caption +=
-                `> Apakah tebakan いつき～なかの✨ benar? 👀`
+                `> Apakah tebakan AKSZYN benar? 👀`
 
             if (result.photo) {
                 try {

@@ -11,7 +11,7 @@ async function req(url, opts = {}, tries = 3) {
         try {
             return await axios.get(url, {
                 timeout: 15000,
-                headers: { 'User-Agent': 'ItsukiBot/1.0 (https://github.com/hsnai)' },
+                headers: { 'User-Agent': 'AKSZYN/1.0 (https://github.com/hsnai)' },
                 ...opts
             })
         } catch (e) {
@@ -105,7 +105,7 @@ async function handler(m, { sock }) {
         await m.react('❌')
         await m.reply(
             `╭┈┈⬡「 ❌ ᴇʀʀᴏʀ 」\n` +
-            `│ いつき～なかの✨ gagal nemuin liriknya~ 🌸\n` +
+            `│ AKSZYN gagal nemuin liriknya~ 🌸\n` +
             `│ ${error.message}\n` +
             `╰┈┈⬡`
         )

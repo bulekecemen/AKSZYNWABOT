@@ -16,7 +16,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Buat fake quote di atas gambar aesthetic',
     usage: '.fakequote <teks> | --seaitsukiwm=<nama>',
-    example: '.fakequote Hidup adalah [pilihan] --seaitsukiwm=Ruby Itsuki Nakano',
+    example: '.fakequote Hidup adalah [pilihan] --seaitsukiwm=Ruby AKSZYN',
     cooldown: 5,
     energi: 1,
     isEnabled: true
@@ -126,28 +126,28 @@ async function handler(m, { sock }) {
 
     if (!raw) {
         return m.reply(
-            `⭐ *Itsuki Quote Maker*\n\n` +
+            `⭐ *AKSZYN Quote Maker*\n\n` +
             `Fufu~ Mau bikin quote cantik? Kasih teksnya ya~\n\n` +
             `*Cara pakai:*\n` +
             `*.fakequote <teks>*\n\n` +
             `Gunakan [kata] untuk highlight kata tertentu!\n` +
             `_Contoh: .fakequote Hidup adalah [pilihan] yang kamu buat_\n\n` +
             `Mau ganti nama di bawah quote?\n` +
-            `_Contoh: .fakequote Kebohongan Adalah Cinta --seaitsukiwm=Ruby Itsuki Nakano_\n` +
+            `_Contoh: .fakequote Kebohongan Adalah Cinta --seaitsukiwm=Ruby AKSZYN_\n` +
             `_Maksimal 18 karakter ya~_\n\n` +
-            `> "いつき～なかの✨ loves you~!" ⭐`
+            `> "AKSZYN loves you~!" ⭐`
         )
     }
 
     const wmMatch = raw.match(/--seaitsukiwm=(.+)$/)
-    const rawWm = wmMatch ? wmMatch[1].trim() : 'Itsuki'
+    const rawWm = wmMatch ? wmMatch[1].trim() : 'AKSZYN'
 
     if (rawWm.length > 18) {
         return m.reply(
-            `⭐ *Itsuki Quote Maker*\n\n` +
+            `⭐ *AKSZYN Quote Maker*\n\n` +
             `Muu~ Nama watermark-nya kepanjangan senpai~\n` +
             `Maksimal 18 karakter termasuk spasi ya!\n\n` +
-            `> "いつき～なかの✨ loves you~!" ⭐`
+            `> "AKSZYN loves you~!" ⭐`
         )
     }
 
@@ -156,10 +156,10 @@ async function handler(m, { sock }) {
 
     if (!text) {
         return m.reply(
-            `⭐ *Itsuki Quote Maker*\n\n` +
+            `⭐ *AKSZYN Quote Maker*\n\n` +
             `Fufu~ Teksnya kosong senpai~\n` +
             `Jangan lupa kasih teks sebelum --seaitsukiwm ya!\n\n` +
-            `> "いつき～なかの✨ loves you~!" ⭐`
+            `> "AKSZYN loves you~!" ⭐`
         )
     }
 
@@ -199,17 +199,17 @@ async function handler(m, { sock }) {
         await sock.sendMessage(m.chat, {
             image: buffer,
             caption:
-                `⭐ *Itsuki Quote*\n\n` +
+                `⭐ *AKSZYN Quote*\n\n` +
                 `Fufu~ Quote kamu udah jadi~\n` +
                 `Semoga kata-katamu sampai ke hati semua orang ya~\n\n` +
-                `> _"いつき～なかの✨ loves you~!"_ ⭐`
+                `> _"AKSZYN loves you~!"_ ⭐`
         }, { quoted: m })
 
     } catch (e) {
         console.log('[fakequote] error:', e.message)
         m.react('❌')
         m.reply(
-            `❌ *Itsuki Sedih...*\n\n` +
+            `❌ *AKSZYN Sedih...*\n\n` +
             `Muu~ Gagal bikin quote nya, senpai...\n` +
             `> ${e.message}`
         )

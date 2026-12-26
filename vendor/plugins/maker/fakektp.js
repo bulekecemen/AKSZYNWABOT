@@ -11,7 +11,7 @@ const pluginConfig = {
     category: 'maker',
     description: 'Membuat identitas KTP virtual dengan desain premium',
     usage: '.fakektp provinsi|kota|nik|nama|ttl|jk|goldar|alamat|rt/rw|desa|kec|agama|status|kerja|kewarganegaraan|berlaku|dibuat',
-    example: '.fakektp Tokyo Prefecture|Tokyo|0000000000000000|Itsuki|Tokyo, 17-04-2003|Perempuan|A|Apartemen Pribadi (Dirahasiakan)|000/000|Shibuya Area|Shibuya|-|Belum Kawin|Idol/Entertainer|Jepang|Seumur Hidup|Tokyo',
+    example: '.fakektp Tokyo Prefecture|Tokyo|0000000000000000|AKSZYN|Tokyo, 17-04-2003|Perempuan|A|Apartemen Pribadi (Dirahasiakan)|000/000|Shibuya Area|Shibuya|-|Belum Kawin|Idol/Entertainer|Jepang|Seumur Hidup|Tokyo',
     cooldown: 10,
     energi: 3,
     isGroup: false,
@@ -30,7 +30,7 @@ async function handler(m, { sock }) {
                 `╭───〔 📝 *ɪɴsᴛʀᴜᴋsɪ* 〕───⬡\n` +
                 `┃ Silakan isi data dengan format:\n` +
                 `┃ *${m.prefix}fakektp* provinsi|kota|nik|nama|ttl|jk|goldar|alamat|rt/rw|desa|kec|agama|status|kerja|kewarganegaraan|berlaku|dibuat\n` +
-                `┃ *${m.prefix}fakektp* Tokyo Prefecture|Tokyo|0000000000000000|Itsuki|Tokyo, 17-04-2003|Perempuan|A|Apartemen Pribadi (Dirahasiakan)|000/000|Shibuya Area|Shibuya|-|Belum Kawin|Idol/Entertainer|Jepang|Seumur Hidup|Tokyo\n` +
+                `┃ *${m.prefix}fakektp* Tokyo Prefecture|Tokyo|0000000000000000|AKSZYN|Tokyo, 17-04-2003|Perempuan|A|Apartemen Pribadi (Dirahasiakan)|000/000|Shibuya Area|Shibuya|-|Belum Kawin|Idol/Entertainer|Jepang|Seumur Hidup|Tokyo\n` +
                 `┃\n` +
                 `┃ *Format Lengkap:*\n` +
                 `┃ 🏛️ Provinsi\n` +

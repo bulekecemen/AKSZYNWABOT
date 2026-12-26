@@ -541,7 +541,7 @@ await sock.sendButton(
                 newsletterName: botConfig.saluran?.name
             }
         },
-        footer: botConfig.bot?.name || 'Itsuki',
+        footer: botConfig.bot?.name || 'AKSZYN',
         buttons: [
             {
                 name: 'single_select',

@@ -33,7 +33,7 @@ async function handler(m, { sock }) {
             `📦 *ᴄʜᴀᴛɢᴏᴛ* 🎤
 
 ` +
-            `> いつき～なかの✨ butuh input dulu dong~ ✨
+            `> AKSZYN butuh input dulu dong~ ✨
 
 ` +
             `> ${m.prefix}chatgot [model] <pertanyaan>
@@ -76,7 +76,7 @@ async function handler(m, { sock }) {
 
 > ${error.message}
 
-> Coba lagi ya, いつき～なかの✨ janji next take bakal lebih bagus~`)
+> Coba lagi ya, AKSZYN janji next take bakal lebih bagus~`)
     }
 }
 

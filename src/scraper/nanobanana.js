@@ -28,7 +28,7 @@ async function uploadToGithubTemp(buffer, filename) {
             headers: {
                 'Authorization': `Bearer ${token}`,
                 'Accept': 'application/vnd.github+json',
-                'User-Agent': 'nakano-nanobanana'
+                'User-Agent': 'akszyn-nanobanana'
             },
             timeout: 60000
         }
@@ -49,7 +49,7 @@ async function deleteFromGithubTemp(filePath, sha) {
                 headers: {
                     'Authorization': `Bearer ${token}`,
                     'Accept': 'application/vnd.github+json',
-                    'User-Agent': 'nakano-nanobanana'
+                    'User-Agent': 'akszyn-nanobanana'
                 },
                 data: { message: `cleanup: hapus ${filePath}`, sha, branch },
                 timeout: 30000

@@ -30,14 +30,14 @@ const VARIANTS = {
     v10: { id: 10, name: 'Product Catalog',       desc: 'Header productMessage (katalog) + footer info + quick_reply' },
     v11: { id: 11, name: 'Document Interactive',  desc: 'Document + limited_time_offer + bottom_sheet + select kategori + tombol Kunjungi Saluran, Owner Kami & Lihat Semua Menu' },
     v12: { id: 12, name: 'Document Quick Reply',  desc: 'Document + quick_reply per kategori (huruf mono bold) + select + Lihat Semua Menu' },
-    v13: { id: 13, name: 'Canvas Profile Card',   desc: 'Kartu profil canvas 1280x560 tema Itsuki + thumbnail link preview 300x300' },
+    v13: { id: 13, name: 'Canvas Profile Card',   desc: 'Kartu profil canvas 1280x560 tema AKSZYN + thumbnail link preview 300x300' },
     v14: { id: 14, name: 'Location Interactive',  desc: 'Header lokasi + quick_reply per kategori (huruf mono bold) + select + Lihat Semua Menu' },
     v15: { id: 15, name: 'Document Ftroli',       desc: 'Document + quoted ftroli (orderMessage) + 2 select + tombol Lihat Semua Menu & Siapa yang bikin aku? + limited_time_offer' },
     v16: { id: 16, name: 'NativeFlow Catalog',    desc: 'Header katalog produk + quoted order katalog + CTA saluran + quick_reply Lihat Semua Menu + select kategori' },
     v17: { id: 17, name: 'Buttons Location',      desc: 'buttonsMessage + header lokasi + tombol Owner, Allmenu & Buka Kategori (select)' },
     v18: { id: 18, name: 'Readmore + Category Tap', desc: 'Readmore trick + header video/gambar + select per kategori (command bisa di-tap) + Lihat Semua Menu + daftar command lengkap' },
     v19: { id: 19, name: 'Sticker + Video Combo', desc: 'Sticker fake-quoted + foto menu + video nempel via messageAssociation (ala status)' },
-    v20: { id: 20, name: 'Menu いつき～なかの✨ Rich',          desc: 'Kartu AI Rich Response (AIRich): gambar + tabel kategori + saran command + sumber' },
+    v20: { id: 20, name: 'Menu AKSZYN Rich',          desc: 'Kartu AI Rich Response (AIRich): gambar + tabel kategori + saran command + sumber' },
     v21: { id: 21, name: 'Location Button',       desc: 'Header lokasi + fake order quoted + info user + tombol Copy, Saluran & quick_reply per kategori' },
     v22: { id: 22, name: 'Idol Stage Rich HTML',  desc: 'Kartu rich HTML interaktif: avatar cincin, dialog idol, search command, accordion kategori, tap-to-copy' }
 };
@@ -52,8 +52,8 @@ async function handler(m, { sock, db }) {
         const selected = VARIANTS[variant];
         if (!selected) {
             await m.reply(
-                `✦ *Kon-いつき～なかの✨~* ✦\n\n` +
-                `Eeh~ \`${variant}\` bukan variant yang いつき～なかの✨ kenal deh~ 🌸\n` +
+                `✦ *Kon-AKSZYN~* ✦\n\n` +
+                `Eeh~ \`${variant}\` bukan variant yang AKSZYN kenal deh~ 🌸\n` +
                 `Gunakan: \`v1\` s/d \`v${MAX_VARIANT}\` ya Kak~`
             );
             return;
@@ -64,7 +64,7 @@ async function handler(m, { sock, db }) {
 
         await m.reply(
             `✦ *ᴍᴇɴᴜ ᴅɪᴘᴇʀʙᴀʀᴜɪ~* ✦\n\n` +
-            `Yay~ いつき～なかの✨ sudah ganti tampilan menu-nya! ⭐\n\n` +
+            `Yay~ AKSZYN sudah ganti tampilan menu-nya! ⭐\n\n` +
             `> 🎨 *V${selected.id} — ${selected.name}*\n` +
             `> _${selected.desc}_\n\n` +
             `_Semoga menunya makin cantik ya Kak~ 💕_`
@@ -82,8 +82,8 @@ async function handler(m, { sock, db }) {
 
     const bodyText =
         `✦ *sᴇᴛ ᴍᴇɴᴜ ᴠᴀʀɪᴀɴᴛ* ✦\n\n` +
-        `Kon-いつき～なかの✨~ Kak *${m.pushName}*! 🌟\n` +
-        `Di sini いつき～なかの✨ bisa atur tampilan menu bot-nya~\n\n` +
+        `Kon-AKSZYN~ Kak *${m.pushName}*! 🌟\n` +
+        `Di sini AKSZYN bisa atur tampilan menu bot-nya~\n\n` +
         `> Variant aktif: *V${current}*\n` +
         `> _${VARIANTS[`v${current}`]?.name || 'Unknown'}_\n\n` +
         `> Pilih variant dari daftar di bawah ya~ 💕`;
@@ -114,7 +114,7 @@ async function handler(m, { sock, db }) {
                             text: bodyText
                         }),
                         footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                            text: config.bot?.name || 'Itsuki'
+                            text: config.bot?.name || 'AKSZYN'
                         }),
                         header: proto.Message.InteractiveMessage.Header.fromObject({
                             title: '🎨 Menu Variant',
@@ -130,7 +130,7 @@ async function handler(m, { sock, db }) {
                             isForwarded: true,
                             forwardedNewsletterMessageInfo: {
                                 newsletterJid: config.saluran?.id || '120363412274875891@newsletter',
-                                newsletterName: config.saluran?.name || config.bot?.name || 'Itsuki',
+                                newsletterName: config.saluran?.name || config.bot?.name || 'AKSZYN',
                                 serverMessageId: 127
                             }
                         }
@@ -142,7 +142,7 @@ async function handler(m, { sock, db }) {
         await sock.relayMessage(m.chat, msg.message, { messageId: msg.key.id });
     } catch {
         let txt = `✦ *sᴇᴛ ᴍᴇɴᴜ ᴠᴀʀɪᴀɴᴛ* ✦\n\n`;
-        txt += `Kon-いつき～なかの✨~! 🌟 Variant aktif: *V${current}*\n\n`;
+        txt += `Kon-AKSZYN~! 🌟 Variant aktif: *V${current}*\n\n`;
         for (const [key, val] of Object.entries(VARIANTS)) {
             const mark = val.id === current ? ' ✓' : '';
             txt += `> *${key.toUpperCase()}*${mark} — _${val.desc}_\n`;

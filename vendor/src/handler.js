@@ -1053,7 +1053,7 @@ if (deleted) {
         text:
           `🚫 *ᴀɴᴛɪsᴡɢᴄ*\n\n` +
           `> ${tag} dilarang posting story grup di sini~\n` +
-          `> Story kamu sudah いつき～なかの✨ hapus ya ✦\n\n` +
+          `> Story kamu sudah AKSZYN hapus ya ✦\n\n` +
           `_Hanya admin yang boleh posting story grup~ 🌸_`,
         mentions: [m.sender],
       });
@@ -1070,7 +1070,7 @@ if (deleted) {
           text:
             `🚫 *ᴀɴᴛɪsᴡɢᴄ*\n\n` +
             `> ${tag} sudah ${LIMIT}x posting story grup~\n` +
-            `> いつき～なかの✨ keluarkan dari grup ya ✦`,
+            `> AKSZYN keluarkan dari grup ya ✦`,
           mentions: [m.sender],
         });
         await sock.groupParticipantsUpdate(m.chat, [m.sender], "remove");
@@ -1082,7 +1082,7 @@ if (deleted) {
             `🚫 *ᴀɴᴛɪsᴡɢᴄ*\n\n` +
             `> ${tag} dilarang posting story grup di sini~\n` +
             `> Warn: *${count}/${LIMIT}*\n\n` +
-            `_Story kamu sudah いつき～なかの✨ hapus ya~ 🌸_`,
+            `_Story kamu sudah AKSZYN hapus ya~ 🌸_`,
           mentions: [m.sender],
         });
       }

@@ -1,6 +1,6 @@
 /*
  * TempMail Lib ( Token Support )
- * Sumber logic: temp-mail.io (Ryusei Itsuki Nakano)
+ * Sumber logic: temp-mail.io (Ryusei AKSZYN)
  */
 
 const fs = require('fs/promises')

@@ -84,7 +84,7 @@ async function sendWithCopyButtons(m, sock, entries, headerText, refreshCmd) {
     ]
 
     const saluranId   = config.saluran?.id || config.info?.website
-    const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki'
+    const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN'
 
     const msg = generateWAMessageFromContent(
         m.chat,
@@ -100,7 +100,7 @@ async function sendWithCopyButtons(m, sock, entries, headerText, refreshCmd) {
                             text: headerText,
                         }),
                         footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                            text: `© ${config.bot?.name || 'Itsuki'}`,
+                            text: `© ${config.bot?.name || 'AKSZYN'}`,
                         }),
                         nativeFlowMessage: proto.Message.InteractiveMessage.NativeFlowMessage.fromObject({
                             messageParamsJson: JSON.stringify({

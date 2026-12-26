@@ -122,7 +122,7 @@ async function handler(m, { sock }) {
             `https://youtube.com/results?search_query=${encodeURIComponent(query)}`
 
         const saluranId = config.saluran?.id || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
-        const saluranName = config.saluran?.name || config.bot?.name || 'Itsuki-Bot'
+        const saluranName = config.saluran?.name || config.bot?.name || 'AKSZYN-Bot'
         const saluranLink = config.saluran?.link || 'https://whatsapp.com/channel/0029VbDytkmBqbrF0rFKr12w'
 
         const buttons = [
@@ -174,7 +174,7 @@ async function handler(m, { sock }) {
                                 text: caption
                             }),
                             footer: proto.Message.InteractiveMessage.Footer.fromObject({
-                                text: `© ${config.bot?.name || 'Itsuki-Bot'} v${config.bot?.version || '1.0.0'}`
+                                text: `© ${config.bot?.name || 'AKSZYN-Bot'} v${config.bot?.version || '1.0.0'}`
                             }),
                             header: proto.Message.InteractiveMessage.Header.fromObject({
                                 hasMediaAttachment: !!headerMedia,
