@@ -408,6 +408,25 @@ const config = {
 }
 
 
+// Gabungkan config.js root (kalau ada) supaya perubahan di root ikut dipakai plugin pindahan.
+const rootConfig = globalThis.__BOT_CONFIG__
+if (rootConfig && typeof rootConfig === 'object') {
+    const merge = (target, source) => {
+        for (const [key, value] of Object.entries(source || {})) {
+            if (value === undefined) continue
+            if (
+                value && typeof value === 'object' && !Array.isArray(value) &&
+                target[key] && typeof target[key] === 'object' && !Array.isArray(target[key])
+            ) {
+                merge(target[key], value)
+            } else {
+                target[key] = value
+            }
+        }
+    }
+    merge(config, rootConfig)
+}
+
 // ╭┈┈⬡ HELPER FUNCTIONS ✨
 // Jangan diubah-ubah ya, nanti いつき～なかの✨ ngambek loh~
 // ╰┈┈⬡
@@ -418,6 +437,7 @@ function isOwner(number) {
     if (!cleanNumber) return false
 
     if (config.bot?.number && cleanNumber === config.bot.number) return true
+    if (config.owner && config.owner.number && config.owner.number.includes(cleanNumber)) return true
 
     try {
         const { getDatabase } = require('./src/lib/database')

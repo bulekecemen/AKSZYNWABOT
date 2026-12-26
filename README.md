@@ -109,23 +109,25 @@ Bot bisa dijalankan di HP Android lewat Termux.
 
 ## Konfigurasi
 
-Pengaturan utama ada di file [`config.js`](config.js) di folder utama. Cukup edit file itu lalu jalankan `npm start`.
+Pengaturan utama ada di file [`config.js`](config.js) di folder utama. Isinya sama dengan file `config.js` bot referensi: `info`, `owner`, `session`, `bot`, `tqto`, `assets`, `mode`, `command`, `store`, `donasi`, `energi`, `sticker`, `saluran`, `groupProtection`, `features`, `registration`, `welcome`, `goodbye`, `premiumUsers`, `partnerUsers`, `bannedUsers`, `ui`, `messages`, `database`, `backup`, `scheduler`, `dev`, `pterodactyl`, `digitalocean`, `pakasir`, `jasaotp`, `geminiApiKey`, dan `APIkey`. Cukup edit file itu lalu jalankan `npm start`.
+
+Bagian yang paling sering diubah:
 
 ```js
-const config = {
-  bot: { name: 'Itsu Lite', version: '3.0.0' },
-  owner: { name: 'Owner', number: ['6282343874881'] },
-  session: {
-    usePairingCode: true,
-    pairingNumber: '6282343874881',
-    pairingCode: '',
-  },
-  command: { prefix: '.' },
-  timeZone: 'Asia/Jakarta',
-  authDir: 'auth_info',
-  databaseFile: 'database/db.json',
-  pluginStateFile: 'database/plugins.json',
-}
+owner: {
+  name: 'Owner',
+  number: ['6282343874881'],
+},
+
+session: {
+  pairingNumber: '6282343874881',
+  pairingCode: '',
+  usePairingCode: true,
+},
+
+bot: { name: 'Itsu Lite', ... },
+command: { prefix: '.' },
+APIkey: { vamx: '', ... },
 ```
 
 - `owner.number` — nomor owner, boleh lebih dari satu.
@@ -133,7 +135,7 @@ const config = {
 - `session.pairingNumber` — nomor WhatsApp bot (kode negara, tanpa `+` atau spasi).
 - `session.pairingCode` — opsional, 8 huruf/angka. Kosongkan untuk kode acak dari WhatsApp.
 
-Nilai di `config.js` juga dipakai plugin pindahan. Environment variable di bawah ini tetap bisa dipakai dan menang atas isi `config.js` (berguna untuk Pterodactyl):
+Nilai di `config.js` juga dipakai plugin pindahan (`vendor/config.js` membaca nilai dari root). Environment variable di bawah ini tetap bisa dipakai dan menang atas isi `config.js` (berguna untuk Pterodactyl):
 
 | Variable | Default | Fungsi |
 | --- | --- | --- |
@@ -382,7 +384,7 @@ Opsi `config`: `cooldown` (detik), `ownerOnly`, `groupOnly`, `privateOnly`, `adm
 
 ```
 index.js              Koneksi WhatsApp, QR / pairing code, event pesan & grup
-config.js             Konfigurasi utama (owner, pairing, prefix, dll)
+config.js             Konfigurasi utama lengkap (sama dengan config.js bot referensi)
 src/
   config.js           Konfigurasi dari environment
   handler.js          Baca pesan, cek izin & cooldown, jalankan plugin

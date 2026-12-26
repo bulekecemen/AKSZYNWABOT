@@ -1,5 +1,8 @@
 import rootConfig from '../config.js'
 
+// Config root dipakai juga oleh plugin pindahan (dibaca vendor/config.js).
+globalThis.__BOT_CONFIG__ = rootConfig
+
 const digits = (value) => String(value || '').replace(/\D/g, '')
 const cleanList = (value) =>
   (Array.isArray(value) ? value.join(',') : String(value || ''))
