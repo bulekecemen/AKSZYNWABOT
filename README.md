@@ -56,6 +56,55 @@ Sesi tersimpan di folder `auth_info/`. Setelah berhasil tertaut, bot tersambung 
 
 Jika nomor keluar dari perangkat tertaut, hapus folder `auth_info/` lalu jalankan bot lagi untuk pairing ulang.
 
+## Menjalankan di Termux
+
+Bot bisa dijalankan di HP Android lewat Termux.
+
+1. Pasang Termux dari **F-Droid** (jangan dari Play Store), lalu buka.
+
+2. Pasang paket dasar:
+
+   ```bash
+   pkg update && pkg upgrade -y
+   pkg install -y git nodejs python make clang ffmpeg
+   ```
+
+3. Ambil bot dan pasang dependensi:
+
+   ```bash
+   git clone https://github.com/bulekecemen/AKSZYNWABOT.git
+   cd AKSZYNWABOT
+   npm install --legacy-peer-deps
+   ```
+
+   Proses ini besar (sekitar 800 MB) dan bisa lama.
+
+4. Jalankan bot dengan nomor owner (ganti dengan nomormu, pakai kode negara tanpa `+`):
+
+   ```bash
+   OWNER_NUMBER=6281234567890 npm start
+   ```
+
+5. Tautkan perangkat lewat QR, atau pakai kode pairing:
+
+   ```bash
+   OWNER_NUMBER=6281234567890 PAIRING_NUMBER=6281234567890 npm start
+   ```
+
+   Lalu masukkan 8 karakter yang muncul di WhatsApp → **Perangkat tertaut** → **Tautkan dengan nomor telepon**.
+
+6. Supaya bot tetap jalan saat layar HP mati, pakai tmux dan kunci wake:
+
+   ```bash
+   pkg install -y tmux
+   termux-wake-lock
+   tmux new -s bot
+   ```
+
+   Jalankan bot di dalam tmux. Keluar dengan `Ctrl+B` lalu `D`, kembali dengan `tmux attach -t bot`.
+
+> Beberapa paket gambar/kanvas (`sharp`, `skia-canvas`) sering gagal dipasang di Android. Jika `npm install` gagal di bagian itu, jalankan `npm install --legacy-peer-deps --ignore-scripts`. Bot inti dan perintah teks tetap jalan, tetapi plugin sticker/canvas dan beberapa downloader bisa gagal. Matikan juga optimasi baterai untuk Termux agar proses tidak dibunuh sistem.
+
 ## Konfigurasi
 
 Atur lewat environment variable:
